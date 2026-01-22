@@ -1,0 +1,49 @@
+import { Box, Typography } from "@mui/material";
+
+import "../../Pages/HomePage/HomePage.css";
+import AnimateButton from "../../Components/CommonComponents/AnimateButton";
+import ScrollManualLinesHeadings from "../../Components/CommonComponents/ScrollMaskHeadings";
+import { useTranslation } from "react-i18next";
+import BlogHover from "../Insights/BlogHover";
+
+const WhatsNew = () => {
+  const { t } = useTranslation();
+
+  const handleBlogClick = () => {
+    window.open("https://blog.vendinaf.com/de", "_blank");
+  };
+
+  return (
+    <Box sx={{ position: "relative" }} className='section-container'>
+      {/* Title Section */}
+      <Box className='whatsnewcontainer' sx={{
+        mb: {xs:2 ,sm:4,md:8},
+        display: 'flex',
+        alignItems: 'center',
+        gap: 1,
+        flexWrap: { xs: 'nowrap', md: 'nowrap' }
+      }}>
+       
+        <Box
+          sx={{
+            flexGrow: 1,
+            minWidth: 180, 
+            color: '#FCFCFC',
+            maxWidth: { xs: '180px', sm: '100%' },
+            overflow: 'hidden',
+            textOverflow: 'ellipsis',
+            whiteSpace: 'nowrap !important',
+          }}
+        >
+          <ScrollManualLinesHeadings text={t('Home.WhatsNew')} />
+        </Box>
+        <Box className="animate-div" onClick={() => handleBlogClick()}>
+          <AnimateButton text1={t('AnimateBtn.view')} text2={t('AnimateBtn.more')} />
+        </Box>
+      </Box>
+      <BlogHover />
+    </Box>
+  );
+};
+
+export default WhatsNew;
