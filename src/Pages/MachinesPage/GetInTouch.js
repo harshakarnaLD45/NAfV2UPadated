@@ -6,7 +6,7 @@ import { useTranslation } from "react-i18next";
 
 const GetinTouch = () => {
   const { t } = useTranslation();
-  const marqueeText = "NEHMEN SIE KONTAKT MIT UNS AUF";
+  const marqueeText = t('machines.contactUs');
 
   // Create content for both marquees
   const marqueeContent = (

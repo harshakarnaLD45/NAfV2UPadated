@@ -777,6 +777,7 @@ function ContactPage() {
                                             height: '16px',
                                         }}
                                     />
+                                 
 
                                     <label htmlFor="privacyConsent" className='bodyRegularText4' style={{ color: '#FCFCFC', fontSize: '14px' }}>
                                         {t('contactus.privacypolicy1')}{' '}

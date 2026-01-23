@@ -178,7 +178,7 @@ const MachinesPage = () => {
   return (
     <Box>
       <Helmet>
-        <title>NAF Germany: AI-Powered Vending Machines & Solutions</title>
+        <title>NAF : AI-Powered Vending Machines & Solutions</title>
         <link rel="canonical" href="https://vendinaf.com/en/machine" />
         <meta
           name="description"

@@ -228,6 +228,7 @@
   },
   "machines": {
     "with": "with Heating",
+    "contactUs": "Contact Us",
     "without": "without Heating",
     "machineTitle": "High-Performance Vending Machines for Every Need",
     "machineSubTitle": "Increase revenue and streamline operations with our range of customizable vending machines.",

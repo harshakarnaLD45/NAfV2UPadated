@@ -196,7 +196,7 @@ function PartnersForm() {
                 });
             }
         } catch (error) {
-            setSnackbar({ open: true, message: 'Submission failed. Please try again.', severity: 'error' });
+            setSnackbar({ open: true, message: t('validation.submissionFailed'), severity: 'error' });
         } finally {
             setIsSubmitting(false); // ✅ Stop loading
         }
