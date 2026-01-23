@@ -12,7 +12,7 @@ import logoUrl from '../../assets/NAF-logo.png'; // Replace with actual logo URL
 import SoftwareHeroImg from '../../assets/Solutions/Real-time-sales-analytics.svg'; // Replace with actual logo URL
 //import SolutionProductForm from '../HomePage/solutionpages/SolutionProductForm';
 
-function SolutionsPage() {
+function NafCloud() {
     const { t } = useTranslation();
 
     useEffect(() => {
@@ -142,4 +142,4 @@ function SolutionsPage() {
     )
 }
 
-export default SolutionsPage;
+export default NafCloud;

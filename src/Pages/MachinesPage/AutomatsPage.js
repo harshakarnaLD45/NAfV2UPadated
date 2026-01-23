@@ -111,7 +111,7 @@ const LazyComponent = ({ component: Component, fallback = <SectionSkeleton />, p
   );
 };
 
-const MachinesPage = () => {
+const AutomatsPage = () => {
   const { t } = useTranslation();
   const location = useLocation();
   const theme = useTheme();
@@ -398,4 +398,4 @@ const MachinesPage = () => {
   );
 };
 
-export default React.memo(MachinesPage);
+export default React.memo(AutomatsPage);

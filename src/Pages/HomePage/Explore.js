@@ -391,7 +391,7 @@ function Explore() {
           </Box>
         </Box>
         <Box sx={{ alignSelf: 'flex-end' }} className="explorebutton">
-          <AnimateButton text1={t('AnimateBtn.learn')} text2={t('AnimateBtn.more')} route={`/${lang}/machine`} />
+          <AnimateButton text1={t('AnimateBtn.learn')} text2={t('AnimateBtn.more')} route={`/${lang}/Automats`} />
         </Box>
       </Box>
 

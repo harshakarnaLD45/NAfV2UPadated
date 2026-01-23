@@ -68,16 +68,17 @@ const Header = () => {
   };
 
   const handleLanguageHoverClose = () => {
-     if (languageTimeoutRef.current) {
+    if (languageTimeoutRef.current) {
       clearTimeout(languageTimeoutRef.current);
     }
     
+    // Set timeout to close if not moving to dropdown
     languageTimeoutRef.current = setTimeout(() => {
       if (!isMouseInDropdown) {
         setLanguageAnchorEl(null);
         setIsMouseInDropdown(false);
       }
-    }, 1000);
+    }, 150); // Brief delay to allow movement to dropdown
   };
 
   const handleDropdownMouseEnter = () => {
@@ -94,13 +95,9 @@ const Header = () => {
       clearTimeout(languageTimeoutRef.current);
     }
     
-    if (languageAnchorEl) {
-      languageTimeoutRef.current = setTimeout(() => {
-        setLanguageAnchorEl(null);
-        setIsMouseInDropdown(false);
-      }, 500);
-    }
- 
+    // Close immediately when leaving the dropdown menu
+    setLanguageAnchorEl(null);
+    setIsMouseInDropdown(false);
   };
 
 
@@ -113,10 +110,10 @@ const Header = () => {
   ];
   // Add these mapping objects after languageOptions
   const automatsNavigation = {
-    [t("Header.automatsDropdown.gourmetHeating")]: `/${currentLang}/products/gourmet-machine`,
+    [t("Header.automatsDropdown.gourmetHeating")]: `/${currentLang}/products/gourmetVendingMachine`,
     [t("Header.automatsDropdown.gourmetNoHeating")]: `/${currentLang}/gourmet-no-heating`,
     [t("Header.automatsDropdown.return")]: `/${currentLang}/return-automats`,
-    [t("Header.automatsDropdown.pizza")]: `/${currentLang}/products/pizza-machine`,
+    [t("Header.automatsDropdown.pizza")]: `/${currentLang}/products/pizzaVendingMachine`,
     [t("Header.automatsDropdown.snack")]: `/${currentLang}/snack-automats`,
   };
 
@@ -128,7 +125,7 @@ const Header = () => {
 
 
   const solutionsNavigation = {
-    [t("Header.solutionsDropdown.nafCloud")]: `/${currentLang}/solutions`,
+    [t("Header.solutionsDropdown.nafCloud")]: `/${currentLang}/nafCloud`,
     [t("Header.solutionsDropdown.aiDashboard")]: `/${currentLang}/nafai`,
     [t("Header.solutionsDropdown.telemetry")]: `/${currentLang}/telemetry-monitoring`,
     [t("Header.solutionsDropdown.payment")]: `/${currentLang}/payment`,
@@ -138,7 +135,7 @@ const Header = () => {
   };
 
   const homeNavigation = {
-    [t("Header.homeDropdown.home")]: `/${currentLang}`,
+    [t("Header.homeDropdown.home")]: `/${currentLang}/`,
     [t("Header.homeDropdown.about")]: `/${currentLang}/company/about`,
   };
 
@@ -408,7 +405,7 @@ const Header = () => {
               }}
               onMouseEnter={() => setHoveredMenu('automats')}
               onMouseLeave={() => setHoveredMenu(null)}
-              onClick={() => handleNavigation(`/${currentLang}/machine`)}
+              onClick={() => handleNavigation(`/${currentLang}/Automats`)}
             >
               {t("Header.menuAutomats")}
               {/* Automats */}
@@ -503,7 +500,7 @@ const Header = () => {
               }}
               onMouseEnter={() => setHoveredMenu('solutions')}
               onMouseLeave={() => setHoveredMenu(null)}
-              onClick={() => handleNavigation(`/${currentLang}/solutions`)}
+              // onClick={() => handleNavigation(`/${currentLang}/solutions`)}
             >
               {t("Header.menuSolutions")}
               {/* Solutions */}

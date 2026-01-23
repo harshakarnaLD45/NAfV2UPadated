@@ -5,8 +5,12 @@ import Suitlady from '../../assets/Machines/Odette-lamkhizni.svg'
 import { useTranslation } from "react-i18next";
 
 const GetinTouch = () => {
-  const { t } = useTranslation();
+  const { t,i18n } = useTranslation();
   const marqueeText = t('machines.contactUs');
+
+    React.useEffect(() => {
+   
+  }, [i18n.language]);
 
   // Create content for both marquees
   const marqueeContent = (

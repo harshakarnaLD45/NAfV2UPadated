@@ -32,14 +32,24 @@ import ReuseReturn from './Pages/HomePage/solutionpages/ReuseReturnPage';
 import CloudKitchen from './Pages/HomePage/solutionpages/CloudKitchen';
 import SoftwareIntegrationPage from './Pages/HomePage/solutionpages/SoftwareIntegrationpage';
 
+
+
+import GourmetVendingMachine from './Pages/ProductsPage/GourmetVendingMachine';
+import SoftIceVendingMachine from './Pages/ProductsPage/SoftIceVendingMachine';
+import PizzaVendingMachine from './Pages/ProductsPage/PizzaVendingMachine';
+
+
+
+
+
 import Support from './Pages/Membership/Support';
 
 const HomePage = React.lazy(() => import('./Pages/HomePage/HomePage'));
-const SolutionsPage = React.lazy(() => import('./Pages/SolutionsPage/SolutionsPage'));
+const NAFCloud = React.lazy(() => import('./Pages/NafCloudPage/NafCloud'));
 const AboutPage = React.lazy(() => import('./Pages/Company/AboutPage/AboutPage'));
 const ContactPage = React.lazy(() => import('./Pages/ContactPage/ContactPage'));
 const Menu = React.lazy(() => import('./Pages/Company/Menu/Menu'));
-const MachinesPage = React.lazy(() => import('./Pages/MachinesPage/MachinesPage'));
+const AutomatsPage = React.lazy(() => import('./Pages/MachinesPage/AutomatsPage'));
 
 
 // const preloadHeavyPages = () => {
@@ -77,7 +87,6 @@ const LanguageWrapper = React.memo(() => {
         <Route path='offices' element={<OfficesPage/>}/>
 
 
-        {/* <Route path="software" element={<NafCloud/>}/> */}
         <Route path="nafai" element={<NafAi/>}/>
         <Route path="telemetry-monitoring" element={<Telemetry />}/>
         <Route path="payment" element={<Payment />}/>
@@ -85,12 +94,12 @@ const LanguageWrapper = React.memo(() => {
         <Route path="cloudKitchenPayments" element={<CloudKitchen/>}/>
         <Route path='software-integration' element={<SoftwareIntegrationPage/>}/>
 
-        <Route path="machine" element={<MachinesPage />} />
-        {/* <Route path="maintaince" element={<MantaincePage />} / >
-        <Route path="products/gourmet-machine" element={<GourmetVendingMachine />} />
-        <Route path="products/ice-cream-machine" element={<SoftIceVendingMachine />} />
-        <Route path="products/pizza-machine" element={<PizzaVendingMachine />} /> */}
-        <Route path="solutions" element={<SolutionsPage />} />
+        <Route path="Automats" element={<AutomatsPage />} />
+        {/* <Route path="maintaince" element={<MantaincePage />} / > */}
+        <Route path="products/gourmetVendingMachine" element={<GourmetVendingMachine />} />
+        <Route path="products/softIceVendingMachine" element={<SoftIceVendingMachine />} />
+        <Route path="products/pizzaVendingMachine" element={<PizzaVendingMachine />} />
+        <Route path="Nafcloud" element={<NAFCloud/>} />
         <Route path="company/about" element={<AboutPage />} />
         <Route path="company/menu" element={<Menu />} />
         <Route path="contact" element={<ContactPage />} />
