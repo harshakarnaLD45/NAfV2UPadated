@@ -2208,7 +2208,12 @@
     "messageRequired": "Wiadomość jest wymagana.",
     "specifyCategory": "Proszę określić swoją kategorię.",
     "acceptPrivacy": "Musisz zaakceptować politykę prywatności.",
-    "supportIssueSubmitted": "Zgłoszenie wsparcia zostało pomyślnie przesłane!"
+    "supportIssueSubmitted": "Zgłoszenie wsparcia zostało pomyślnie przesłane!",
+    "selectCategory": "Proszę wybrać co najmniej jedną kategorię.",
+    "submitting": "Wysyłanie...",
+    "submissionFailed": "Wysyłanie nie powiodło się. Proszę spróbować ponownie.",
+    "failedToSendRequest": "Nie udało się wysłać żądania ❌",
+    "formSubmitError": "Wystąpił błąd podczas wysyłania formularza. Spróbuj ponownie."
   },
   "faqs": {
     "faqTitle": "Najczęściej Zadawane Pytania",

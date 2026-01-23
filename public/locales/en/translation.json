@@ -2238,7 +2238,11 @@
     "specifyCategory": "Please specify your category.",
     "selectCategory": "Please select at least one category.",
     "acceptPrivacy": "You must accept the privacy policy.",
-    "supportIssueSubmitted": "Support issue submitted successfully!"
+    "supportIssueSubmitted": "Support issue submitted successfully!",
+     "submitting": "Submitting...",
+    "submissionFailed": "Submission failed. Please try again.",
+    "failedToSendRequest": "Failed to send request ❌",
+    "formSubmitError": "There was an error submitting the form. Please try again."
   },
   "faqs": {
     "faqs1title": "General about NAF",

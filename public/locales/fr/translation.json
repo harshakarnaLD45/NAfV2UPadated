@@ -2221,7 +2221,12 @@
         "messageRequired": "Le message est requis.",
         "specifyCategory": "Veuillez spécifier votre catégorie.",
         "acceptPrivacy": "Vous devez accepter la politique de confidentialité.",
-        "supportIssueSubmitted": "Problème de support soumis avec succès !"
+        "supportIssueSubmitted": "Problème de support soumis avec succès !",
+        "selectCategory": "Veuillez sélectionner au moins une catégorie.",
+        "submitting": "Envoi en cours...",
+        "submissionFailed": "L’envoi a échoué. Veuillez réessayer.",
+        "failedToSendRequest": "Échec de l’envoi de la demande ❌",
+        "formSubmitError": "Une erreur s’est produite lors de l’envoi du formulaire. Veuillez réessayer."
     },
     "faqs": {
        "faqTitle": "Foire Aux Questions",

@@ -37,10 +37,17 @@ import Support from './Pages/Membership/Support';
 const HomePage = React.lazy(() => import('./Pages/HomePage/HomePage'));
 const SolutionsPage = React.lazy(() => import('./Pages/SolutionsPage/SolutionsPage'));
 const AboutPage = React.lazy(() => import('./Pages/Company/AboutPage/AboutPage'));
-//const ContactPage = React.lazy(() => import('./Pages/ContactPage/ContactPage'));
+const ContactPage = React.lazy(() => import('./Pages/ContactPage/ContactPage'));
+const Menu = React.lazy(() => import('./Pages/Company/Menu/Menu'));
+const MachinesPage = React.lazy(() => import('./Pages/MachinesPage/MachinesPage'));
 
 
-
+// const preloadHeavyPages = () => {
+//   import('./Pages/MachinesPage/MachinesPage');      // Vending Machine
+//   import('./Pages/SolutionsPage/SolutionsPage');      // Software
+//   import('./Pages/Company/Menu/Menu');              // Food Menu
+//   import('./Pages/Company/AboutPage/AboutPage');    // Discover NAF
+// };
 
 const LanguageWrapper = React.memo(() => {
   const navigate = useNavigate();
@@ -78,15 +85,15 @@ const LanguageWrapper = React.memo(() => {
         <Route path="cloudKitchenPayments" element={<CloudKitchen/>}/>
         <Route path='software-integration' element={<SoftwareIntegrationPage/>}/>
 
-        {/* <Route path="machine" element={<MachinesPage />} />
-        <Route path="maintaince" element={<MantaincePage />} / >
+        <Route path="machine" element={<MachinesPage />} />
+        {/* <Route path="maintaince" element={<MantaincePage />} / >
         <Route path="products/gourmet-machine" element={<GourmetVendingMachine />} />
         <Route path="products/ice-cream-machine" element={<SoftIceVendingMachine />} />
         <Route path="products/pizza-machine" element={<PizzaVendingMachine />} /> */}
         <Route path="solutions" element={<SolutionsPage />} />
         <Route path="company/about" element={<AboutPage />} />
-        {/* <Route path="company/menu" element={<Menu />} /> */}
-        {/* <Route path="contact" element={<ContactPage />} /> */}
+        <Route path="company/menu" element={<Menu />} />
+        <Route path="contact" element={<ContactPage />} />
         {/* <Route path="membership" element={<Membership />} /> */}
         <Route path="support" element={<Support/>} />
         {/* <Route path="/login" element={<Membership />} />

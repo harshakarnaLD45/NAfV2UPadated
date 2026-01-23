@@ -44,19 +44,63 @@ const Header = () => {
   const handleMenuOpen = (event) => setAnchorEl(event.currentTarget);
   const handleMenuClose = () => setAnchorEl(null);
 
+ const [isMouseInDropdown, setIsMouseInDropdown] = useState(false);
+  const languageTimeoutRef = useRef(null);
+
   const handleLanguageMenuOpen = (event) => {
+    if (languageTimeoutRef.current) {
+      clearTimeout(languageTimeoutRef.current);
+      languageTimeoutRef.current = null;
+    }
     setLanguageAnchorEl(event.currentTarget);
   };
 
   const handleLanguageMenuClose = () => {
     setLanguageAnchorEl(null);
   };
-  const handleLanguageHoverOpen = (event) => {
+ const handleLanguageHoverOpen = (event) => {
+    if (languageTimeoutRef.current) {
+      clearTimeout(languageTimeoutRef.current);
+      languageTimeoutRef.current = null;
+    }
+    setIsMouseInDropdown(false);
     setLanguageAnchorEl(event.currentTarget);
   };
 
   const handleLanguageHoverClose = () => {
-    setLanguageAnchorEl(null);
+     if (languageTimeoutRef.current) {
+      clearTimeout(languageTimeoutRef.current);
+    }
+    
+    languageTimeoutRef.current = setTimeout(() => {
+      if (!isMouseInDropdown) {
+        setLanguageAnchorEl(null);
+        setIsMouseInDropdown(false);
+      }
+    }, 1000);
+  };
+
+  const handleDropdownMouseEnter = () => {
+    setIsMouseInDropdown(true);
+    if (languageTimeoutRef.current) {
+      clearTimeout(languageTimeoutRef.current);
+      languageTimeoutRef.current = null;
+    }
+  };
+
+  const handleDropdownMouseLeave = () => {
+    setIsMouseInDropdown(false);
+    if (languageTimeoutRef.current) {
+      clearTimeout(languageTimeoutRef.current);
+    }
+    
+    if (languageAnchorEl) {
+      languageTimeoutRef.current = setTimeout(() => {
+        setLanguageAnchorEl(null);
+        setIsMouseInDropdown(false);
+      }, 500);
+    }
+ 
   };
 
 
@@ -143,6 +187,16 @@ const Header = () => {
     setLanguage(i18n.language);
   }, [i18n.language]);
 
+
+  // Cleanup timeout on component unmount
+  useEffect(() => {
+    return () => {
+      if (languageTimeoutRef.current) {
+        clearTimeout(languageTimeoutRef.current);
+      }
+    };
+  }, []);
+
   const handleNavigation = (path) => {
     setLoading(true);
     navigate(path);
@@ -190,12 +244,19 @@ const Header = () => {
       console.warn('Failed to save language preference:', error.message);
     }
     i18n.changeLanguage(newLanguage);
+
     setLanguage(newLanguage);
+     if (languageTimeoutRef.current) {
+      clearTimeout(languageTimeoutRef.current);
+      languageTimeoutRef.current = null;
+    }
+    // Reset the mouse state
+    setIsMouseInDropdown(false);
+
     handleLanguageMenuClose();
     navigate(newPath);
   };
 
-  const strippedPath = location.pathname.replace(/^\/[a-z]{2}\//, '/');
   const headerClasses = `header-container header ${showHeader ? "visible" : "hidden"} ${isBlurred ? "blurred" : ""}`;
 
 
@@ -615,7 +676,8 @@ const Header = () => {
               onClose={handleLanguageMenuClose}
               disableScrollLock={true}
               MenuListProps={{
-                onMouseLeave: handleLanguageMenuClose,
+                onMouseEnter: handleDropdownMouseEnter,
+                onMouseLeave: handleDropdownMouseLeave,
                 sx: {
                   paddingTop: '8px',
                   paddingBottom: '8px',
@@ -627,8 +689,8 @@ const Header = () => {
               transformOrigin={{ vertical: 'top', horizontal: 'center' }}
               slotProps={{
                 paper: {
-                  onMouseEnter: () => setLanguageAnchorEl(languageAnchorEl),
-                  onMouseLeave: handleLanguageMenuClose,
+                 onMouseEnter: handleDropdownMouseEnter,
+                  onMouseLeave: handleDropdownMouseLeave,
                   sx: {
                     width: '248px',
                     height: '240px',
@@ -963,7 +1025,7 @@ const Header = () => {
 
                   {/* HOME SUB MENU – MUST BE OUTSIDE */}
                   {openMobileDropdown === 'home' && (
-                    <Box sx={{
+                   <Box className="menu_list_sec" sx={{
                       backgroundColor: '#161616',
                       borderRadius: '12px',
                       padding: '12px',
@@ -1035,7 +1097,7 @@ const Header = () => {
                   </Box>
 
                   {openMobileDropdown === 'automats' && (
-                    <Box
+                    <Box className="menu_list_sec"
                       sx={{
                         backgroundColor: '#161616',
                         borderRadius: '12px',
@@ -1112,7 +1174,7 @@ const Header = () => {
                   </Box>
 
                   {openMobileDropdown === 'solutions' && (
-                    <Box
+                     <Box className="menu_list_sec"
                       sx={{
                         backgroundColor: '#161616',
                         borderRadius: '12px',
@@ -1284,7 +1346,7 @@ const Header = () => {
 
                   {/* LOGIN SUB MENU */}
                   {openMobileDropdown === 'login' && (
-                    <Box sx={{
+                     <Box className="menu_list_sec"  sx={{
                       mt: 2, backgroundColor: '#161616',
                       borderRadius: '12px',
                       padding: '12px',
@@ -1351,7 +1413,7 @@ const Header = () => {
 
                   {/* BOOK DEMO SUB MENU */}
                   {openMobileDropdown === 'demo' && (
-                    <Box sx={{
+                     <Box className="menu_list_sec" sx={{
                       mt: 2, backgroundColor: '#161616',
                       borderRadius: '12px',
                       padding: '12px',

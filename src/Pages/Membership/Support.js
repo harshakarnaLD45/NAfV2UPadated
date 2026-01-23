@@ -21,7 +21,7 @@ import { useTranslation } from 'react-i18next';
 
 import AnimateButton from "../../Components/CommonComponents/AnimateButton";
 import i18n from '../../i18n';
-import emailjs from "@emailjs/browser";
+// import emailjs from "@emailjs/browser";
 
 const Support = () => {
     const navigate = useNavigate()
@@ -148,49 +148,40 @@ const Support = () => {
 
         setLoading(true);
 
-        const fields = [
-            { label: "Full Name", value: formTab0.fullName },
-            { label: "Email", value: formTab0.email },
-            { label: "Phone", value: formTab0.phoneNumber },
-            { label: "Machine ID / Location", value: formTab0.machineIdLocation },
-            { label: "Account Type", value: formTab0.accountType },
-            { label: "Request Type", value: formTab0.requestType },
-            { label: "Subject", value: formTab0.subject },
-            { label: "Message", value: formTab0.message },
-        ];
-
-        const formDataTable = `
-      <table style="width:100%; border-collapse:collapse; font-family:Arial,sans-serif;">
-        <tbody>
-          ${fields
-                .map(
-                    (f) => `
-              <tr>
-                <td style="border:1px solid #ddd; padding:8px; font-weight:bold; width:30%;">
-                  ${f.label}
-                </td>
-                <td style="border:1px solid #ddd; padding:8px;">
-                  ${f.value || "-"}
-                </td>
-              </tr>
-            `
-                )
-                .join("")}
-        </tbody>
-      </table>
-    `;
-
         try {
-            await emailjs.send(
-                 "service_m9cjyf7",
-                 "template_ka6dtns",
-                {
-                    form_type: "Support Request",
-                    form_data: formDataTable,
-                    time: new Date().toLocaleString(),
-                },
-                "oohP8NNTJgl2SPoOz"
-            );
+            // Prepare the issue data
+            const issueData = {
+                fullName: formTab0.fullName,
+                email: formTab0.email,
+                phoneNumber: formTab0.phoneNumber,
+                machineLocation: formTab0.machineIdLocation || formTab0.machineLocation,
+                accountType: formTab0.accountType,
+                requestType: formTab0.requestType,
+                subject: formTab0.subject,
+                description: formTab0.message
+            };
+
+            // Create FormData
+            const formData = new FormData();
+            formData.append('issueData', JSON.stringify(issueData));
+            
+            // Append media files
+            formTab0.media.forEach(file => {
+                formData.append('mediaFiles', file);
+            });
+
+            // Make API request - REPLACE WITH YOUR ACTUAL ENDPOINT
+            const response = await fetch('https://staging-api.naf-cloudsystem.de/api/NAFWebsite/issue', {
+                method: 'POST',
+                body: formData,
+                // Note: Don't set Content-Type header - browser will set it with boundary automatically
+            });
+
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+
+            const result = await response.json();
 
             // Show success modal
             setShowSuccess(true);
@@ -210,8 +201,8 @@ const Support = () => {
             setIsConsentChecked(false);
             setErrors({});
         } catch (error) {
-            console.error("EmailJS Error:", error);
-            alert("Failed to send request ❌");
+            console.error("API Error:", error);
+            alert(t('validation.failedToSendRequest'));
         } finally {
             setLoading(false);
         }

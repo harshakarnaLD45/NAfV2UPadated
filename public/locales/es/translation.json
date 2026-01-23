@@ -2203,7 +2203,12 @@
     "messageRequired": "El mensaje es obligatorio.",
     "specifyCategory": "Por favor, especifique su categoría.",
     "acceptPrivacy": "Debe aceptar la política de privacidad.",
-    "supportIssueSubmitted": "¡Problema de soporte enviado con éxito!"
+    "supportIssueSubmitted": "¡Problema de soporte enviado con éxito!",
+    "selectCategory": "Por favor, seleccione al menos una categoría.",
+    "submitting": "Enviando...",
+    "submissionFailed": "El envío falló. Por favor, inténtelo de nuevo.",
+    "failedToSendRequest": "No se pudo enviar la solicitud ❌",
+    "formSubmitError": "Se produjo un error al enviar el formulario. Por favor, inténtelo de nuevo."
   },
   "faqs": {
     "faqTitle": "Preguntas Frecuentes",

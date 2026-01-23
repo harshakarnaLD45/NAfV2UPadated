@@ -34,7 +34,7 @@ function ContactPage() {
     const [isConsentChecked, setIsConsentChecked] = useState(false);
     const [customCategory, setCustomCategory] = useState('');
     const [isSubmitting, setIsSubmitting] = useState(false);
-
+ const [categoryError, setCategoryError] = useState(false);
     const handleSnackbarClose = () => {
         setSnackbar((prev) => ({ ...prev, open: false }));
     };
@@ -82,6 +82,9 @@ function ContactPage() {
         if (!updatedSelection.includes('Others')) {
             setCustomCategory('');
         }
+         if (updatedSelection.length > 0) {
+            setCategoryError(false);
+        }
     };
 
     const handleSubmit = async (e) => {
@@ -89,23 +92,25 @@ function ContactPage() {
 
         const { email, fullName, message, inquiryType } = formData;
 
-        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-            return setSnackbar({ open: true, message: 'Please enter a valid email.', severity: 'error' });
+         if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+
+            return setSnackbar({ open: true, message: t('validation.invalidEmail'), severity: 'error' });
         }
         if (!fullName.trim()) {
-            return setSnackbar({ open: true, message: 'Full name is required.', severity: 'error' });
+            return setSnackbar({ open: true, message: t('validation.fullNameRequired'), severity: 'error' });
+        }
+        if (selectedItems.length === 0) {
+            setCategoryError(true);
+            return setSnackbar({ open: true, message: t('validation.selectCategory'), severity: 'error' });
         }
         if (!message.trim()) {
-            return setSnackbar({ open: true, message: 'Message is required.', severity: 'error' });
+            return setSnackbar({ open: true, message: t('validation.messageRequired'), severity: 'error' });
         }
         if (selectedItems.includes('Others') && !customCategory.trim()) {
-            return setSnackbar({ open: true, message: 'Please specify your category.', severity: 'error' });
+            return setSnackbar({ open: true, message: t('validation.specifyCategory'), severity: 'error' });
         }
         if (!isConsentChecked) {
-            return setSnackbar({ open: true, message: 'You must accept the privacy policy.', severity: 'error' });
-        }
-        if (!isConsentChecked) {
-            return setSnackbar({ open: true, message: 'You must accept the privacy policy.', severity: 'error' });
+            return setSnackbar({ open: true, message: t('validation.acceptPrivacy'), severity: 'error' });
         }
 
         const fullInquiryType = selectedItems.includes('Others')
@@ -118,7 +123,7 @@ function ContactPage() {
                 ...formData,
                 inquiryType: fullInquiryType,
             });
-            setSnackbar({ open: true, message: 'Support issue submitted successfully!', severity: 'success' });
+            setSnackbar({ open: true, message: t('validation.submissionSuccess'), severity: 'success' });
 
             // Clear the form
             setFormData({
@@ -130,7 +135,7 @@ function ContactPage() {
             setSelectedItems([]);
             setIsConsentChecked(false);
         } catch (error) {
-            setSnackbar({ open: true, message: 'Submission failed. Please try again.', severity: 'error' });
+            setSnackbar({ open: true, message: t('validation.submissionFailed') , severity: 'error' });
         } finally {
             setIsSubmitting(false); // ✅ Stop loading
         }
@@ -445,8 +450,9 @@ function ContactPage() {
                                             display: 'flex',
                                             justifyContent: 'center', cursor: 'pointer',
                                             alignItems: 'center',
+                                             position:'relative'
                                         }}
-                                    >
+                                    >      <Box sx={{ position: 'absolute', width: '100%', height: '100%', top: '10px', right: '10px', cursor: 'pointer !important',zIndex: 10 }}></Box>
                                         <Contactmail className="contact-icon" sx={{ cursor: 'pointer !important' }} />
                                     </Box>
                                     <Typography className="bodyRegularText2" sx={{ color: '#FCFCFC', cursor: 'pointer' }} >
@@ -463,9 +469,10 @@ function ContactPage() {
                                         height: "56px",
                                         display: 'flex',
                                         justifyContent: 'center',
-                                        alignItems: 'center',
+                                        alignItems: 'center', position:'relative'
                                     }}
                                 >
+                                          <Box sx={{ position: 'absolute', width: '100%', height: '100%', top: '10px', right: '10px', cursor: 'pointer !important',zIndex: 10 }}></Box>
                                     <Contactphone />
                                 </Box>
                                 <a
@@ -487,10 +494,10 @@ function ContactPage() {
                                         height: "56px",
                                         display: 'flex',
                                         justifyContent: 'center',
-                                        alignItems: 'center',
+                                        alignItems: 'center', position:'relative'
 
                                     }}
-                                >
+                                >      <Box sx={{ position: 'absolute', width: '100%', height: '100%', top: '10px', right: '10px', cursor: 'pointer !important',zIndex: 10 }}></Box>
                                     <Contactphone />
                                 </Box>
                                 <a
@@ -816,7 +823,7 @@ function ContactPage() {
                                 }}>
                                     {isSubmitting ? (
                                         <Button disabled variant="contained" sx={{ borderRadius: '50px', px: 5, py: 1.5 }}>
-                                            Submitting...
+                                           {t('validation.submitting')}
                                         </Button>
                                     ) : (
                                         <div onClick={handleSubmit} style={{ cursor: 'pointer' }}>
@@ -850,21 +857,67 @@ function ContactPage() {
                 flexWrap: 'wrap',
             }}>
                 {contacts.map((contact, index) => (
-                    <Box key={index} sx={{
-                        flex: { xs: '0 0 100%', sm: '0 0 100%', md: '0 0 30%' },
-                        display: 'flex',
-                        flexDirection: 'column',
-                        mb: 4,
-                    }}>
-                        <Typography className='bodyMediumText1' color='#FCFCFC' gutterBottom>
+                    <Box
+                        key={index}
+                        sx={{
+                            flex: { xs: '0 0 100%', sm: '0 0 100%', md: '0 0 30%' },
+                            display: 'grid',
+                            gridTemplateRows: 'minmax(64px, auto) 1fr auto',
+                            gap: 2,
+                            mb: 4,
+                            height: '100%',
+                        }}
+                    >
+                        {/* Title */}
+                        <Typography
+                            className="bodyMediumText1"
+                            color="#FCFCFC"
+                            sx={{
+                                minHeight: '64px',
+                                display: 'flex',
+                                alignItems: 'center',
+                            }}
+                        >
                             {contact.title}
                         </Typography>
-                        <img src={contact.image} alt={contact.alt} style={{ width: '100%', borderRadius: 8 }} />
-                        <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', mt: 2 }}>
-                            <Typography className='bodyRegularText3' color='#FCFCFC'>
+
+                        {/* Image slot (LOCKED) */}
+                        <Box
+                            sx={{
+                                width: '100%',
+                                aspectRatio: '1 / 1',
+                                borderRadius: 2,
+                                overflow: 'hidden',
+                                display: 'flex',
+                                alignItems: 'center',
+                                justifyContent: 'center',
+                                backgroundColor: '#111',
+                            }}
+                        >
+                            <img
+                                src={contact.image}
+                                alt={contact.alt}
+                                style={{
+                                    width: '100%',
+                                    height: '100%',
+                                    objectFit: 'cover',
+                                }}
+                            />
+                        </Box>
+
+                        {/* Footer */}
+                        <Box
+                            sx={{
+                                display: 'flex',
+                                justifyContent: 'space-between',
+                                alignItems: 'center',
+                            }}
+                        >
+                            <Typography className="bodyRegularText3" color="#FCFCFC">
                                 {contact.name}
                             </Typography>
-                            <a href={`mailto:${contact.links}`}  >
+
+                            <a href={`mailto:${contact.links}`}>
                                 <Box
                                     sx={{
                                         backgroundColor: '#F4F4F4',
