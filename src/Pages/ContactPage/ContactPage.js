@@ -442,9 +442,11 @@ function ContactPage() {
                                             display: 'flex',
                                             justifyContent: 'center', cursor: 'pointer',
                                             alignItems: 'center',
+                                            position:'relative'
                                         }}
                                     >
-                                        <Contactmail className="contact-icon" sx={{ cursor: 'pointer !important' }} />
+                                        <Box sx={{ position: 'absolute', width: '100%', height: '100%', top: '10px', right: '10px', cursor: 'pointer !important',zIndex: 10 }}></Box>
+                                        <Contactmail className="contact-icon" sx={{ }} />
                                     </Box>
                                     <Typography className="bodyRegularText2" sx={{ color: '#FCFCFC', cursor: 'pointer' }} >
                                         info@naf-halsbach.de
@@ -460,9 +462,11 @@ function ContactPage() {
                                         height: "56px",
                                         display: 'flex',
                                         justifyContent: 'center',
-                                        alignItems: 'center',
+                                        alignItems: 'center', position:'relative'
                                     }}
                                 >
+                                        <Box sx={{ position: 'absolute', width: '100%', height: '100%', top: '10px', right: '10px', cursor: 'pointer !important',zIndex: 10 }}></Box>
+
                                     <Contactphone />
                                 </Box>
                                 <a
@@ -484,10 +488,12 @@ function ContactPage() {
                                         height: "56px",
                                         display: 'flex',
                                         justifyContent: 'center',
-                                        alignItems: 'center',
+                                        alignItems: 'center', position:'relative'
 
                                     }}
                                 >
+                                        <Box sx={{ position: 'absolute', width: '100%', height: '100%', top: '10px', right: '10px', cursor: 'pointer !important',zIndex: 10 }}></Box>
+
                                     <Contactphone />
                                 </Box>
                                 <a
