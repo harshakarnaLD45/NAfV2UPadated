@@ -744,35 +744,26 @@ function ContactPage() {
                                         },
                                     }}
                                 />
-                                {/* <Box><FormControlLabel
-                                    control={
-                                        <Radio
-                                            checked={isConsentChecked}
-                                            onChange={(e) => setIsConsentChecked(e.target.checked)}
-                                            sx={{
-                                                color: '#E0E0E0',
-                                                '&.Mui-checked': {
-                                                    color: '#7FEE64', // green when checked
-                                                },
-                                            }}
-                                        />
-                                    }
-                                    label={
-                                        <Typography variant="body2" className="bodyRegularText5" sx={{ color: '#FCFCFC' }}>
-                                            {t('contactus.privacypolicy1')}{' '}
-                                            <Link
-                                                onClick={() => navigate(`/${lang}/privacy-policy`)}
-                                                underline="hover"
-                                                sx={{ color: '#161616', textDecorationColor: '#161616', textDecoration: 'underline' }}
-                                            >
-                                                {t('contactus.privacypolicy2')}
-                                            </Link>
-                                        </Typography>
-                                    }
-                                />
-                                </Box> */}
+
 
                                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
+                                    {/* 
+                                    <input
+                                        type="radio"
+                                        name="acceptedPolicy"
+                                        checked={formData.acceptedPolicy}
+                                        onChange={handleChange}
+                                        onBlur={() => handleBlur("acceptedPolicy")}
+                                        style={{
+                                            accentColor: "#7FEE64",
+                                            cursor: "pointer",
+                                            width: "16px",
+                                            height: "16px",
+                                            mt: "8px !important"
+
+                                        }}
+                                    /> */}
+
                                     <input
                                         type="radio"
                                         id="privacyConsent"
@@ -786,6 +777,7 @@ function ContactPage() {
                                             height: '16px',
                                         }}
                                     />
+
                                     <label htmlFor="privacyConsent" className='bodyRegularText4' style={{ color: '#FCFCFC', fontSize: '14px' }}>
                                         {t('contactus.privacypolicy1')}{' '}
                                         <a
@@ -814,7 +806,7 @@ function ContactPage() {
                                 }}>
                                     {isSubmitting ? (
                                         <Button disabled variant="contained" sx={{ borderRadius: '50px', px: 5, py: 1.5 }}>
-                                          {t('validation.submitting')}
+                                            {t('validation.submitting')}
                                         </Button>
                                     ) : (
                                         <div onClick={handleSubmit} style={{ cursor: 'pointer' }}>
