@@ -2206,6 +2206,8 @@
     "acceptPrivacy": "Debe aceptar la política de privacidad.",
     "submitting": "Enviando...",
     "submissionFailed": "El envío falló. Por favor, inténtelo de nuevo.",
+    "failedToSendRequest": "No se pudo enviar la solicitud ❌",
+    "formSubmitError": "Se produjo un error al enviar el formulario. Por favor, inténtelo de nuevo.",
     "supportIssueSubmitted": "¡Problema de soporte enviado con éxito!"
   },
   "faqs": {

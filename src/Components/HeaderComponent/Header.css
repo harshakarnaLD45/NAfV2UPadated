@@ -207,7 +207,11 @@
     display: none !important;
    
   }
-
+  .menu_list_sec{
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
 
 
 @media (max-width: 1266px) {
@@ -274,6 +278,7 @@
   .book-demo-btn {
     display: none;
   }
+
 }
 
 @media (max-width: 768px) {

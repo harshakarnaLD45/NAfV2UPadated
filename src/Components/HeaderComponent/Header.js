@@ -1021,7 +1021,7 @@ const Header = () => {
 
                   {/* HOME SUB MENU – MUST BE OUTSIDE */}
                   {openMobileDropdown === 'home' && (
-                    <Box sx={{
+                    <Box className="menu_list_sec" sx={{
                       backgroundColor: '#161616',
                       borderRadius: '12px',
                       padding: '12px',
@@ -1031,7 +1031,7 @@ const Header = () => {
                       zIndex: 1000
                     }}>
                       <Box
-                        className="menu-item bodyRegularText3"
+                        className="menu-item  bodyRegularText3"
                         onClick={() => {
                           handleNavigation(`/${currentLang}`);
                           setAnchorEl(null);
@@ -1093,7 +1093,7 @@ const Header = () => {
                   </Box>
 
                   {openMobileDropdown === 'automats' && (
-                    <Box
+                    <Box className="menu_list_sec"
                       sx={{
                         backgroundColor: '#161616',
                         borderRadius: '12px',
@@ -1170,7 +1170,7 @@ const Header = () => {
                   </Box>
 
                   {openMobileDropdown === 'solutions' && (
-                    <Box
+                    <Box className="menu_list_sec"
                       sx={{
                         backgroundColor: '#161616',
                         borderRadius: '12px',
@@ -1183,7 +1183,7 @@ const Header = () => {
                       {Object.keys(solutionsNavigation).map((item) => (
                         <Box
                           key={item}
-                          className="menu-item bodyRegularText3"
+                          className="menu-item  bodyRegularText3"
                           sx={{ cursor: 'pointer', color: '#FCFCFC' }}
                           onClick={() => {
                             handleNavigation(solutionsNavigation[item]);
@@ -1342,7 +1342,7 @@ const Header = () => {
 
                   {/* LOGIN SUB MENU */}
                   {openMobileDropdown === 'login' && (
-                    <Box sx={{
+                    <Box className="menu_list_sec" sx={{
                       mt: 2, backgroundColor: '#161616',
                       borderRadius: '12px',
                       padding: '12px',
@@ -1409,7 +1409,7 @@ const Header = () => {
 
                   {/* BOOK DEMO SUB MENU */}
                   {openMobileDropdown === 'demo' && (
-                    <Box sx={{
+                    <Box className="menu_list_sec" sx={{
                       mt: 2, backgroundColor: '#161616',
                       borderRadius: '12px',
                       padding: '12px',

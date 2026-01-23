@@ -2188,6 +2188,8 @@
     "acceptPrivacy": "Sie müssen die Datenschutzrichtlinie akzeptieren.",
     "submitting": "Wird gesendet...",
     "submissionFailed": "Übermittlung fehlgeschlagen. Bitte versuchen Sie es erneut.",
+    "failedToSendRequest": "Anfrage konnte nicht gesendet werden ❌",
+    "formSubmitError": "Beim Absenden des Formulars ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
     "supportIssueSubmitted": "Support-Anfrage erfolgreich übermittelt!"
   },
   "faqs": {

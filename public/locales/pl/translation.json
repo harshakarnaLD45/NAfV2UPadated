@@ -2211,12 +2211,13 @@
     "selectCategory": "Proszę wybrać co najmniej jedną kategorię.",
     "submitting": "Wysyłanie...",
     "submissionFailed": "Wysyłanie nie powiodło się. Proszę spróbować ponownie.",
+    "failedToSendRequest": "Nie udało się wysłać żądania ❌",
+    "formSubmitError": "Wystąpił błąd podczas wysyłania formularza. Spróbuj ponownie.",
     "supportIssueSubmitted": "Zgłoszenie wsparcia zostało pomyślnie przesłane!"
   },
   "faqs": {
     "faqTitle": "Najczęściej Zadawane Pytania",
     "faqSubtitle": "Wszystko, co musisz wiedzieć o systemie kuchni chmurowej",
-
     "faqs1title": "Informacje ogólne o NAF",
     "faqs2title": "Automaty NAF – Najczęściej zadawane pytania",
     "faqs3title": "Projekt i personalizacja",

@@ -48,15 +48,15 @@ const Homepagereel = () => {
   }, []);
 
   return (
-    <Box 
-      sx={{
+    <Box  className="section-container"
+      sx={{ p:"0 !important",
+        mb:'0 !important',
         height: "100%",
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
         overflowX: "hidden",
-        // mt: { xs: -8, md: -6, xl: -10 },
-        mt: { xs: 10, md: 15, lg:25, xl: 25 },
+       
       }}
     >
       <Box

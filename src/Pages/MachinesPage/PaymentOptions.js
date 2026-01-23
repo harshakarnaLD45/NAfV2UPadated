@@ -20,7 +20,7 @@ import AnimateButton from "../../Components/CommonComponents/AnimateButton";
 import { useTranslation } from 'react-i18next';
 import { useParams } from "react-router-dom";
 import { useNavigate } from "react-router-dom";
-import emailjs from "@emailjs/browser";
+// import emailjs from "@emailjs/browser";
 
 
 
@@ -301,58 +301,39 @@ const PaymentOptions = () => {
     setIsSubmitting(true);
 
     try {
-      // Simulate API call
-      await new Promise(resolve => setTimeout(resolve, 1500));
+      // Prepare the request body matching the API specification
+      const requestBody = {
+        purchaseMethod: formData.purchaseMethod,
+        machineType: formData.machine,
+        email: formData.email,
+        phoneNumber: formData.phone,
+        fullName: formData.fullName,
+        companyName: formData.company,
+        description: formData.description
+      };
 
-      const formDataText = `
-Name: ${formData.fullName}
-Email: ${formData.email}
-Phone: ${formData.phone}
-Purchase Method: ${formData.purchaseMethod}
-Machine: ${formData.machine}
-Company: ${formData.company}
-Message: ${formData.description}
-`;
-
-      const fields = [
-        { label: "Name", value: formData.fullName },
-        { label: "Email", value: formData.email },
-        { label: "Phone", value: formData.phone },
-        { label: "Purchase Method", value: formData.purchaseMethod },
-        { label: "Machine", value: formData.machine },
-        { label: "Company", value: formData.company },
-        { label: "Message", value: formData.description },
-      ];
-
-      const formDataTable = `
-<table style="width:100%; border-collapse:collapse; font-family:Arial,sans-serif;">
-        ${fields.map(f => `
-<tr>
-<td style="border:1px solid #ddd; font-weight:bold; padding:8px;">${f.label}</td>
-<td style="border:1px solid #ddd; padding:8px;">${f.value || ""}</td>
-</tr>`).join('')}
-</table>
-    `;
-
-      await emailjs.send(
-        "service_m9cjyf7",
-        "template_ka6dtns",
-        {
-          form_type: "Machine Enquiry",
-          form_data: formDataTable,
-          time: new Date().toLocaleString(),
+      // Make API request
+      const response = await fetch('https://staging-api.naf-cloudsystem.de/api/NAFWebsite/machine-enquir', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
         },
-        "oohP8NNTJgl2SPoOz"
-      );
+        body: JSON.stringify(requestBody)
+      });
 
+      if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`);
+      }
 
+      const result = await response.json();
+      
       // Show success message
       setShowSuccess(true);
       setOpen(false);
 
     } catch (error) {
-      console.error('Error:', error);
-      alert('There was an error submitting the form. Please try again.');
+      console.error('API Error:', error);
+      alert(t('validation.formSubmitError'));
       setIsSubmitting(false);
     }
   };
@@ -568,9 +549,9 @@ Message: ${formData.description}
                   }}
                   renderValue={(value) => value || t('productModal.purchaseMethod.placeholder')}
                 >
-                  <MenuItem value="Leasing">{t('productModal.purchaseMethod.options.leasing')}</MenuItem>
-                  <MenuItem value="Rental Purchase">{t('productModal.purchaseMethod.options.rentalPurchase')}</MenuItem>
-                  <MenuItem value="Direct Purchase">{t('productModal.purchaseMethod.options.directPurchase')}</MenuItem>
+                  <MenuItem value={t('productModal.purchaseMethod.options.leasing')}>{t('productModal.purchaseMethod.options.leasing')}</MenuItem>
+                  <MenuItem value={t('productModal.purchaseMethod.options.rentalPurchase')}>{t('productModal.purchaseMethod.options.rentalPurchase')}</MenuItem>
+                  <MenuItem value={t('productModal.purchaseMethod.options.directPurchase')}>{t('productModal.purchaseMethod.options.directPurchase')}</MenuItem>
                 </Select>
                 {touched.purchaseMethod && formErrors.purchaseMethod && (
                   <FormHelperText sx={{ color: '#f44336', fontSize: '12px', mt: 0.5 }}>

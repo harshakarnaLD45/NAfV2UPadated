@@ -2241,6 +2241,8 @@
     "acceptPrivacy": "You must accept the privacy policy.",
     "submitting": "Submitting...",
     "submissionFailed": "Submission failed. Please try again.",
+    "failedToSendRequest": "Failed to send request ❌",
+    "formSubmitError": "There was an error submitting the form. Please try again.",
     "supportIssueSubmitted": "Support issue submitted successfully!"
   },
   "faqs": {
