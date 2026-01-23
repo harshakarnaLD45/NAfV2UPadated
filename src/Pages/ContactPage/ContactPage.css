@@ -30,16 +30,6 @@
 .css-z8nmqa-MuiSvgIcon-root{
     position: relative !important;
 }
-
-input[type="checkbox"],
-input[type="radio"] {
-  appearance: auto !important;
-  -webkit-appearance: auto !important;
-  opacity: 1 !important;
-  visibility: visible !important;
-  transform: scale(1) !important;
-}
-
 .css-j8yymo {
     cursor: inherit;
     position: absolute;

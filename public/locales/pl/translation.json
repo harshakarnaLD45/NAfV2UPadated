@@ -227,7 +227,7 @@
     "All": "Wszystko",
     "yes": "Tak",
     "vat": "VAT",
-    "contactUs": "Skontaktuj się z nami",
+
     "no": "Nie",
     "Snack": "Automat przekąskowy",
     "submitting": "Wysyłanie...",
@@ -2208,16 +2208,12 @@
     "messageRequired": "Wiadomość jest wymagana.",
     "specifyCategory": "Proszę określić swoją kategorię.",
     "acceptPrivacy": "Musisz zaakceptować politykę prywatności.",
-    "selectCategory": "Proszę wybrać co najmniej jedną kategorię.",
-    "submitting": "Wysyłanie...",
-    "submissionFailed": "Wysyłanie nie powiodło się. Proszę spróbować ponownie.",
-    "failedToSendRequest": "Nie udało się wysłać żądania ❌",
-    "formSubmitError": "Wystąpił błąd podczas wysyłania formularza. Spróbuj ponownie.",
     "supportIssueSubmitted": "Zgłoszenie wsparcia zostało pomyślnie przesłane!"
   },
   "faqs": {
     "faqTitle": "Najczęściej Zadawane Pytania",
     "faqSubtitle": "Wszystko, co musisz wiedzieć o systemie kuchni chmurowej",
+
     "faqs1title": "Informacje ogólne o NAF",
     "faqs2title": "Automaty NAF – Najczęściej zadawane pytania",
     "faqs3title": "Projekt i personalizacja",
@@ -3160,6 +3156,7 @@
     }
   },
   "nafAI": {
+    "NAFVendingSolutions":"Rozwiązania vendingowe NAF",
     "heroTitle": "NAF AI",
     "heroSubtitle": "Inteligentna automatyzacja zaprojektowana do wspierania ekosystemu NAF poprzez inteligentniejsze operacje i architekturę gotową na przyszłość.",
     "featureOverviewTitle": "Przegląd Funkcji",
@@ -3190,6 +3187,7 @@
     "answer3": "Nie. Jest to opcjonalne rozszerzenie w ramach platformy NAF."
   },
   "telemetryMonitoring": {
+     "NAFVendingSolutions":"Rozwiązania vendingowe NAF",
     "hero": "NAF AI",
     "heroTitle": "Telemetria i Monitorowanie",
     "heroSubtitle": "Inteligentna automatyzacja zaprojektowana, aby wspierać ekosystem NAF poprzez inteligentniejsze operacje i architekturę gotową na przyszłość.",
@@ -3221,7 +3219,8 @@
     "Faq3Answer": "Tak. Powiadomienia i aktualizacje statusu są dostępne w interfejsie monitorowania."
   },
   "cloudKitchen": {
-    "Nafsolutions": "Rozwiązania vendingowe NAF",
+
+    "NAFVendingSolutions":"Rozwiązania vendingowe NAF",
     "title": "System Cloud Kitchen",
     "subtitle": "Inteligentna automatyzacja zaprojektowana, aby wspierać ekosystem NAF dzięki bardziej inteligentnym operacjom i architekturze gotowej na przyszłość.",
     "complianceCards": {
@@ -3263,6 +3262,7 @@
 
   },
   "reuseReturn": {
+     "NAFVendingSolutions":"Rozwiązania vendingowe NAF",
     "heroTitle": "Ekosystem Reuse & Return",
     "heroSubtitle": "Inteligentna automatyzacja zaprojektowana, aby wspierać ekosystem NAF dzięki bardziej inteligentnym operacjom i architekturze gotowej na przyszłość.",
     "featureOverviewTitle": "Przegląd funkcji",
@@ -3292,6 +3292,7 @@
     "faqSubtitle": "Wszystko, co musisz wiedzieć o Ekosystemie Ponownego Użycia i Zwrotu"
   },
   "softwareIntegrations": {
+     "NAFVendingSolutions":"Rozwiązania vendingowe NAF",
     "heroTitle": "Integracje oprogramowania",
     "heroSubtitle": "Inteligentna automatyzacja zaprojektowana, aby wspierać ekosystem NAF dzięki bardziej inteligentnym operacjom i architekturze gotowej na przyszłość.",
     "featureOverviewTitle": "Przegląd funkcji",
@@ -3321,6 +3322,7 @@
     "faqSubtitle": "Wszystko, co musisz wiedzieć o Integracjach Oprogramowania"
   },
   "payment": {
+     "NAFVendingSolutions":"Rozwiązania vendingowe NAF",
     "heroTitle": "Płatności",
     "heroSubtitle": "Inteligentna automatyzacja zaprojektowana, aby wspierać ekosystem NAF dzięki bardziej inteligentnym operacjom i architekturze gotowej na przyszłość.",
     "featureOverviewTitle": "Przegląd funkcji",

@@ -23,16 +23,19 @@ const WhatsNew = () => {
         gap: 1,
         flexWrap: { xs: 'nowrap', md: 'nowrap' }
       }}>
-       
+        {/* <Typography variant='h2' className='headings-h2' sx={{ color: '#FCFCFC' }}>
+          What's New
+        </Typography> */}
+
         <Box
           sx={{
             flexGrow: 1,
-            minWidth: 180, 
+            minWidth: 0, // Important for flexbox ellipsis
             color: '#FCFCFC',
-            maxWidth: { xs: '180px', sm: '100%' },
+            maxWidth: { xs: '190px', sm: '100%' },
             overflow: 'hidden',
             textOverflow: 'ellipsis',
-            whiteSpace: 'nowrap !important',
+            whiteSpace: 'nowrap'
           }}
         >
           <ScrollManualLinesHeadings text={t('Home.WhatsNew')} />

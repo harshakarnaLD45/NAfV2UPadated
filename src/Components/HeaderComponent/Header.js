@@ -5,7 +5,7 @@ import MenuIcons from '../../assets/header/Menu-icon.png';
 import './Header.css';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ArrowIcon1,  DropDownIcon } from '../CustomIcons';
+import { ArrowIcon1, ProfileIcon, DropDownIcon } from '../CustomIcons';
 import Lottie from "lottie-react";
 import NafLogoGif from '../../assets/header/naf-logo-json.json';
 import { useNavigation } from '../../Preload/NavigationProvider';
@@ -44,63 +44,19 @@ const Header = () => {
   const handleMenuOpen = (event) => setAnchorEl(event.currentTarget);
   const handleMenuClose = () => setAnchorEl(null);
 
-  const [isMouseInDropdown, setIsMouseInDropdown] = useState(false);
-  const languageTimeoutRef = useRef(null);
-
   const handleLanguageMenuOpen = (event) => {
-    if (languageTimeoutRef.current) {
-      clearTimeout(languageTimeoutRef.current);
-      languageTimeoutRef.current = null;
-    }
     setLanguageAnchorEl(event.currentTarget);
   };
 
   const handleLanguageMenuClose = () => {
     setLanguageAnchorEl(null);
   };
-
   const handleLanguageHoverOpen = (event) => {
-    if (languageTimeoutRef.current) {
-      clearTimeout(languageTimeoutRef.current);
-      languageTimeoutRef.current = null;
-    }
-    setIsMouseInDropdown(false);
     setLanguageAnchorEl(event.currentTarget);
   };
 
   const handleLanguageHoverClose = () => {
-    if (languageTimeoutRef.current) {
-      clearTimeout(languageTimeoutRef.current);
-    }
-    
-    languageTimeoutRef.current = setTimeout(() => {
-      if (!isMouseInDropdown) {
-        setLanguageAnchorEl(null);
-        setIsMouseInDropdown(false);
-      }
-    }, 1000);
-  };
-
-  const handleDropdownMouseEnter = () => {
-    setIsMouseInDropdown(true);
-    if (languageTimeoutRef.current) {
-      clearTimeout(languageTimeoutRef.current);
-      languageTimeoutRef.current = null;
-    }
-  };
-
-  const handleDropdownMouseLeave = () => {
-    setIsMouseInDropdown(false);
-    if (languageTimeoutRef.current) {
-      clearTimeout(languageTimeoutRef.current);
-    }
-    
-    if (languageAnchorEl) {
-      languageTimeoutRef.current = setTimeout(() => {
-        setLanguageAnchorEl(null);
-        setIsMouseInDropdown(false);
-      }, 500);
-    }
+    setLanguageAnchorEl(null);
   };
 
 
@@ -128,7 +84,7 @@ const Header = () => {
 
 
   const solutionsNavigation = {
-    [t("Header.solutionsDropdown.nafCloud")]: `/${currentLang}/software`,
+    [t("Header.solutionsDropdown.nafCloud")]: `/${currentLang}/solutions`,
     [t("Header.solutionsDropdown.aiDashboard")]: `/${currentLang}/nafai`,
     [t("Header.solutionsDropdown.telemetry")]: `/${currentLang}/telemetry-monitoring`,
     [t("Header.solutionsDropdown.payment")]: `/${currentLang}/payment`,
@@ -137,7 +93,10 @@ const Header = () => {
     [t("Header.solutionsDropdown.integrations")]: `/${currentLang}/software-integration`,
   };
 
-  
+  const homeNavigation = {
+    [t("Header.homeDropdown.home")]: `/${currentLang}`,
+    [t("Header.homeDropdown.about")]: `/${currentLang}/company/about`,
+  };
 
   useEffect(() => {
     const handleResize = () => {
@@ -183,15 +142,6 @@ const Header = () => {
   useEffect(() => {
     setLanguage(i18n.language);
   }, [i18n.language]);
-
-  // Cleanup timeout on component unmount
-  useEffect(() => {
-    return () => {
-      if (languageTimeoutRef.current) {
-        clearTimeout(languageTimeoutRef.current);
-      }
-    };
-  }, []);
 
   const handleNavigation = (path) => {
     setLoading(true);
@@ -241,18 +191,11 @@ const Header = () => {
     }
     i18n.changeLanguage(newLanguage);
     setLanguage(newLanguage);
-    // Ensure the dropdown closes immediately by clearing any pending timeouts
-    if (languageTimeoutRef.current) {
-      clearTimeout(languageTimeoutRef.current);
-      languageTimeoutRef.current = null;
-    }
-    // Reset the mouse state
-    setIsMouseInDropdown(false);
-    // Close the dropdown immediately
     handleLanguageMenuClose();
     navigate(newPath);
   };
 
+  const strippedPath = location.pathname.replace(/^\/[a-z]{2}\//, '/');
   const headerClasses = `header-container header ${showHeader ? "visible" : "hidden"} ${isBlurred ? "blurred" : ""}`;
 
 
@@ -493,13 +436,13 @@ const Header = () => {
                 display: 'flex',
                 alignItems: 'center',
                 cursor: 'pointer',
-                color: location.pathname.includes('/software') ? '#7FEE64' : '#FCFCFC',
+                color: location.pathname.includes('/solutions') ? '#7FEE64' : '#FCFCFC',
                 fontSize: '14px',
                 '&:hover': { color: '#7FEE64' }
               }}
               onMouseEnter={() => setHoveredMenu('solutions')}
               onMouseLeave={() => setHoveredMenu(null)}
-              onClick={() => handleNavigation(`/${currentLang}/software`)}
+              onClick={() => handleNavigation(`/${currentLang}/solutions`)}
             >
               {t("Header.menuSolutions")}
               {/* Solutions */}
@@ -672,8 +615,7 @@ const Header = () => {
               onClose={handleLanguageMenuClose}
               disableScrollLock={true}
               MenuListProps={{
-                onMouseEnter: handleDropdownMouseEnter,
-                onMouseLeave: handleDropdownMouseLeave,
+                onMouseLeave: handleLanguageMenuClose,
                 sx: {
                   paddingTop: '8px',
                   paddingBottom: '8px',
@@ -685,8 +627,8 @@ const Header = () => {
               transformOrigin={{ vertical: 'top', horizontal: 'center' }}
               slotProps={{
                 paper: {
-                  onMouseEnter: handleDropdownMouseEnter,
-                  onMouseLeave: handleDropdownMouseLeave,
+                  onMouseEnter: () => setLanguageAnchorEl(languageAnchorEl),
+                  onMouseLeave: handleLanguageMenuClose,
                   sx: {
                     width: '248px',
                     height: '240px',
@@ -1021,7 +963,7 @@ const Header = () => {
 
                   {/* HOME SUB MENU – MUST BE OUTSIDE */}
                   {openMobileDropdown === 'home' && (
-                    <Box className="menu_list_sec" sx={{
+                    <Box sx={{
                       backgroundColor: '#161616',
                       borderRadius: '12px',
                       padding: '12px',
@@ -1031,7 +973,7 @@ const Header = () => {
                       zIndex: 1000
                     }}>
                       <Box
-                        className="menu-item  bodyRegularText3"
+                        className="menu-item bodyRegularText3"
                         onClick={() => {
                           handleNavigation(`/${currentLang}`);
                           setAnchorEl(null);
@@ -1093,7 +1035,7 @@ const Header = () => {
                   </Box>
 
                   {openMobileDropdown === 'automats' && (
-                    <Box className="menu_list_sec"
+                    <Box
                       sx={{
                         backgroundColor: '#161616',
                         borderRadius: '12px',
@@ -1146,7 +1088,7 @@ const Header = () => {
                     }}
                     onClick={(e) => {
                       e.stopPropagation();
-                      handleNavigation(`/${currentLang}/software`);
+                      handleNavigation(`/${currentLang}/solutions`);
                     }}
 
 
@@ -1170,7 +1112,7 @@ const Header = () => {
                   </Box>
 
                   {openMobileDropdown === 'solutions' && (
-                    <Box className="menu_list_sec"
+                    <Box
                       sx={{
                         backgroundColor: '#161616',
                         borderRadius: '12px',
@@ -1183,7 +1125,7 @@ const Header = () => {
                       {Object.keys(solutionsNavigation).map((item) => (
                         <Box
                           key={item}
-                          className="menu-item  bodyRegularText3"
+                          className="menu-item bodyRegularText3"
                           sx={{ cursor: 'pointer', color: '#FCFCFC' }}
                           onClick={() => {
                             handleNavigation(solutionsNavigation[item]);
@@ -1342,7 +1284,7 @@ const Header = () => {
 
                   {/* LOGIN SUB MENU */}
                   {openMobileDropdown === 'login' && (
-                    <Box className="menu_list_sec" sx={{
+                    <Box sx={{
                       mt: 2, backgroundColor: '#161616',
                       borderRadius: '12px',
                       padding: '12px',
@@ -1409,7 +1351,7 @@ const Header = () => {
 
                   {/* BOOK DEMO SUB MENU */}
                   {openMobileDropdown === 'demo' && (
-                    <Box className="menu_list_sec" sx={{
+                    <Box sx={{
                       mt: 2, backgroundColor: '#161616',
                       borderRadius: '12px',
                       padding: '12px',

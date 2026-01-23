@@ -25,7 +25,7 @@ import Award24 from "../../../assets/About/Awards/NAF-about-image (24).png";
 
 import ArrowButton from "../../../Components/CommonComponents/ArrowButton";
 
-const AwardCard = ({ isFirst, title, image, link, bgColor }) => {
+const AwardCard = ({ isFirst, title, image, link, bgColor,fit, customSize,noPadding }) => {
 
     {/* const isYouTube =
         link &&
@@ -54,7 +54,7 @@ const AwardCard = ({ isFirst, title, image, link, bgColor }) => {
                 display: "flex",
                 flexDirection: "column",
                 width: { xs: "300px", sm: "350px", md: "550px" },
-                pl: isFirst ? { xs: "15px", sm: "20px", md: "40px" } : 0,
+                pl: isFirst ? { xs: "2px", sm: "15px", md: "40px" } : 0,
             }}
         >
             {/*{isYouTube ? (
@@ -74,14 +74,14 @@ const AwardCard = ({ isFirst, title, image, link, bgColor }) => {
                 sx={{
                     // width: { xs: "300px", sm: "350px", md: "450px" },
                     height: { xs: "200px", sm: "250px", md: "400px" },
-                    borderRadius: '24px',
+                    borderRadius: !bgColor ? '24px' : '24px',
                     mb: 1,
                     overflow: "hidden",
-                     backgroundColor: bgColor || "transparent",
+                    backgroundColor: bgColor || "transparent",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
-                    p: bgColor ? { xs: 2, sm: 3, md: 4 } : 0,
+                     p: (bgColor && !noPadding) ? { xs: 2, sm: 3, md: 4 } : 0,
                 }}
             >
                 <Box
@@ -89,22 +89,25 @@ const AwardCard = ({ isFirst, title, image, link, bgColor }) => {
                     src={image}
                     alt={title}
                     sx={{
-                        maxWidth: "100%",
-                        maxHeight: "100%",
-                        objectFit: "contain",
+                        width: customSize?.width || "100%",
+                        height: customSize?.height || "100%",
+                        maxWidth: customSize?.width || "100%",
+                        maxHeight: customSize?.height || "100%",
+                        objectFit: fit || "contain",
+                        borderRadius: "24px",  
                     }}
                 />
             </Box>
 
 
-            <Box sx={{ display: "flex", justifyContent: "space-between", alignItems: 'center', gap: 1 }}>
+            <Box sx={{ display: "flex", justifyContent: "space-between", alignItems: 'flex-start', gap: 1,  px: !bgColor ? { xs: 1,sm:1,md:0 } : 0 }}>
                 <Typography variant="body2" color="#FCFCFC" className="bodyMediumText1">
                     {title}
                 </Typography>
 
                 {/* Show Arrow only when link exists AND not a YouTube embed */}
                 {link && (
-                    <Box onClick={() => window.open(link, "_blank")}>
+                    <Box onClick={() => window.open(link, "_blank")} >
                         <ArrowButton colorBg="#262626" />
                     </Box>
                 )}
@@ -152,7 +155,10 @@ const AwardsSection = () => {
         },
         { 
             title: t("about.awards.award16.title"), 
-            image: Award16 
+            image: Award16,
+            customSize: { width: "120%", height: "80%" },
+            noPadding:true,
+             
         },
         {
              title: t("about.awards.award18.title"), 
@@ -235,13 +241,15 @@ const AwardsSection = () => {
                     style={{ padding: "0 16px" }}
                 >
                     {awardsData.map((award, index) => (
-                        <SwiperSlide key={index} style={{ width: "auto" }}>
+                        <SwiperSlide key={index} style={{ width: "auto",}}>
                             <AwardCard
                                 isFirst={index === 0}
                                 title={award.title}
                                 image={award.image}
                                 link={award.link}
                                 bgColor={award.bgColor}
+                                fit={award.fit}
+                                noPadding={award.noPadding}
                             />
                         </SwiperSlide>
                     ))}

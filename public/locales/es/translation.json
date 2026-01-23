@@ -222,7 +222,7 @@
     "EXPLOREOURVENDINGMACHINES": "EXPLORA NUESTRAS MÁQUINAS EXPENDEDORAS",
     "All": "Todo",
     "vat": "IVA",
-    "contactUs": "Contáctanos",
+
     "yes": "Sí",
      "Snack": "Máquina de Snacks",
     "no": "No",
@@ -330,7 +330,7 @@
     "Directpoints1": "Propiedad total desde el primer día",
     "Directpoints2": "Capital inmediato",
     "Directpoints3": "Sin pagos continuos",
-    "PartnerNAFGermany": "Asóciate con NAF : dos formas de unirte a la revolución del vending",
+    "PartnerNAFGermany": "Asóciate con NAF Germany: dos formas de unirte a la revolución del vending",
     "CompaniesInstallationLocations": "Empresas y ubicaciones de instalación",
     "GastronomyPartners": "Socios gastronómicos",
     "CompaniesInstallationSubTitle": "¡Sugiere tu ubicación ahora! Nuestras innovadoras máquinas expendedoras de alimentos proporcionan comidas frescas 24/7 directamente en tu empresa – ideal para empresas con más de 200 empleados.",
@@ -350,7 +350,7 @@
     "Restaurant": "Nombre del restaurante / negocio",
     "Position": "Puesto",
     "Specialization": "Tu especialización",
-    "privacytext": "Entiendo que NAF  almacenará mis datos de forma segura conforme a su",
+    "privacytext": "Entiendo que NAF Germany almacenará mis datos de forma segura conforme a su",
     "privacypolicy": "política de privacidad",
     "GastronomyPartnersSubTitle": "¡Conviértete en socio gastronómico o de catering y aumenta tus ingresos con nuestras soluciones inteligentes de vending! Ofrecemos asesoramiento experto e incluso podemos encargarnos de la búsqueda de ubicación por ti. ¡Empieza hoy mismo!",
     "Benefits": "Beneficios",
@@ -404,7 +404,7 @@
     "PowerFailure": "Fallo de energía",
     "CardReaderIssue": "Problema con lector de tarjetas",
     "SoftwareCrash": "Fallo del software",
-    "uderstnadTest": "Entiendo que NAF  almacenará mis datos de manera segura de acuerdo con su",
+    "uderstnadTest": "Entiendo que NAF Germany almacenará mis datos de manera segura de acuerdo con su",
     "privacy": "política de privacidad"
   },
   "software": {
@@ -500,7 +500,7 @@
     "About": "Acerca de",
     "mission": "Misión",
     "vision": "Visión",
-    "AboutText1": "NAF  fue fundada en 2024 con la visión de revolucionar la experiencia de las máquinas expendedoras. Vimos la oportunidad de combinar tecnología innovadora con hardware confiable para crear soluciones de máquinas expendedoras que realmente satisfacen las necesidades de las empresas modernas.",
+    "AboutText1": "NAF Germany fue fundada en 2024 con la visión de revolucionar la experiencia de las máquinas expendedoras. Vimos la oportunidad de combinar tecnología innovadora con hardware confiable para crear soluciones de máquinas expendedoras que realmente satisfacen las necesidades de las empresas modernas.",
     "AboutText2": "Desde entonces, hemos estado comprometidos en expandir los límites de la tecnología de las máquinas expendedoras, desarrollando funciones y diseños vanguardistas que nos distinguen de la competencia.",
     "AboutText3": "Desde nuestros inicios, siempre hemos priorizado la calidad, la confiabilidad y la satisfacción del cliente. Estamos orgullosos de asociarnos con empresas de diversas industrias, ayudándolas a optimizar sus operaciones y mejorar su rentabilidad.",
     "missionText1": "Estamos dando forma al futuro de la industria de la restauración, con máquinas expendedoras de alimentos innovadoras que combinan calidad, sostenibilidad y conveniencia. Nuestro objetivo es ofrecer alternativas reales: combatir la escasez de personal, los costos crecientes y los horarios rígidos. Creamos soluciones que ofrecen comida de calidad a las personas las 24 horas del día, de manera flexible, eficiente y con la más alta calidad.",
@@ -627,7 +627,7 @@
     "FranchiseEnquiry": "Consulta de franquicia",
     "Others": "Otros",
     "Message": "Mensaje",
-    "privacypolicy1": "Entiendo que NAF  almacenará mis datos de forma segura de acuerdo con su",
+    "privacypolicy1": "Entiendo que NAF Germany almacenará mis datos de forma segura de acuerdo con su",
     "privacypolicy2": "política de privacidad",
     "personrole1": "Para consultas de marketing",
     "personrole2": "Para consultas de ventas internacionales",
@@ -777,7 +777,7 @@
     "password": "Contraseña",
     "ForgotPassword": "¿Olvidó su contraseña?",
     "ForgotMpin": "¿Olvidaste tu MPIN?",
-    "privacypolicy": "Entiendo que NAF  guardará mis datos de forma segura de acuerdo con su política de privacidad",
+    "privacypolicy": "Entiendo que NAF Germany guardará mis datos de forma segura de acuerdo con su política de privacidad",
     "Membershipend": "fin",
     "show_mpin": "Mostrar MPIN",
     "hide_mpin": "Ocultar MPIN"
@@ -810,7 +810,7 @@
     "SelectGender": "Seleccionar género*",
     "Membershipstartdate": "Fecha de inicio de membresía*",
     "TopupAmount": "Cantidad de recarga",
-    "privacypolicy": "Entiendo que NAF  guardará mis datos de forma segura de acuerdo con su política de privacidad",
+    "privacypolicy": "Entiendo que NAF Germany guardará mis datos de forma segura de acuerdo con su política de privacidad",
     "Membershipend": "fin"
   },
   "privacypolicy": {
@@ -2202,12 +2202,7 @@
     "fullNameRequired": "El nombre completo es obligatorio.",
     "messageRequired": "El mensaje es obligatorio.",
     "specifyCategory": "Por favor, especifique su categoría.",
-    "selectCategory": "Por favor, seleccione al menos una categoría.",
     "acceptPrivacy": "Debe aceptar la política de privacidad.",
-    "submitting": "Enviando...",
-    "submissionFailed": "El envío falló. Por favor, inténtelo de nuevo.",
-    "failedToSendRequest": "No se pudo enviar la solicitud ❌",
-    "formSubmitError": "Se produjo un error al enviar el formulario. Por favor, inténtelo de nuevo.",
     "supportIssueSubmitted": "¡Problema de soporte enviado con éxito!"
   },
   "faqs": {
@@ -3158,6 +3153,7 @@
     }
   },
   "nafAI": {
+     "NAFVendingSolutions":"Soluciones de vending NAF",
     "heroTitle": "NAF IA",
     "heroSubtitle": "Automatización inteligente diseñada para respaldar el ecosistema NAF con operaciones más inteligentes y una arquitectura preparada para el futuro.",
     "featureOverviewTitle": "Resumen de Funciones",
@@ -3188,6 +3184,7 @@
     "answer3": "No. Es una mejora opcional dentro de la plataforma NAF."
   },
   "telemetryMonitoring": {
+    "NAFVendingSolutions":"Soluciones de vending NAF",
     "hero": "NAF IA",
     "heroTitle": "Telemetría y Monitoreo",
     "heroSubtitle": "Automatización inteligente diseñada para apoyar el ecosistema NAF con operaciones más inteligentes y una arquitectura preparada para el futuro.",
@@ -3219,7 +3216,7 @@
     "Faq3Answer": "Sí. Las alertas y actualizaciones de estado están disponibles en la interfaz de monitoreo."
   },
   "cloudKitchen": {
-    "Nafsolutions": "Soluciones de vending NAF",
+     "NAFVendingSolutions":"Soluciones de vending NAF",
     "title": "Sistema de Cocina en la Nube",
     "subtitle": "Automatización inteligente diseñada para apoyar el ecosistema NAF con operaciones más inteligentes y una arquitectura preparada para el futuro.",
     "complianceCards": {
@@ -3260,6 +3257,7 @@
     "faqSubtitle": "Todo lo que necesitas saber sobre el Sistema de Cocina en la Nube"
   },
   "reuseReturn": {
+    "NAFVendingSolutions":"Soluciones de vending NAF",
     "heroTitle": "Ecosistema Reuse & Return",
     "heroSubtitle": "Automatización inteligente diseñada para apoyar el ecosistema NAF con operaciones más inteligentes y una arquitectura preparada para el futuro.",
     "featureOverviewTitle": "Resumen de funciones",
@@ -3289,6 +3287,7 @@
     "faqSubtitle": "Todo lo que necesitas saber sobre el Ecosistema de Reutilización y Devolución"
   },
   "softwareIntegrations": {
+    "NAFVendingSolutions":"Soluciones de vending NAF",
     "heroTitle": "Integraciones de software",
     "heroSubtitle": "Automatización inteligente diseñada para apoyar el ecosistema NAF con operaciones más inteligentes y una arquitectura preparada para el futuro.",
     "featureOverviewTitle": "Resumen de funciones",

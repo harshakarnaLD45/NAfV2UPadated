@@ -234,7 +234,6 @@
   },
     "machines": {
         "with": "avec chauffage",
-        "contactUs": "Contactez-nous",
         "without": "sans chauffage",
         "machineTitle": "Distributeurs automatiques haute performance pour tous les besoins",
         "machineSubTitle": "Augmentez vos revenus et optimisez vos opérations avec notre gamme de distributeurs personnalisables.",
@@ -324,7 +323,7 @@
         "availablesoon": "bientôt disponible",
         "PricesannouncedText": "*Les prix seront annoncés après le lancement du marché sur la base des prototypes présentés.",
         "CustomVendingtitle": "Solutions de distributeurs personnalisés pour chaque entreprise",
-        "CustomVendingsubtitle": "Besoin d'un distributeur automatique parfaitement adapté à vos produits, votre image de marque ou votre emplacement ? NAF  est spécialisé dans la création de distributeurs personnalisés pour répondre à vos besoins uniques.",
+        "CustomVendingsubtitle": "Besoin d'un distributeur automatique parfaitement adapté à vos produits, votre image de marque ou votre emplacement ? NAF Germany est spécialisé dans la création de distributeurs personnalisés pour répondre à vos besoins uniques.",
         "CustomSizesLayouts": "Tailles et agencements personnalisés",
         "BrandingGraphics": "Branding et graphismes",
         "SpecializedDispensing": "Distribution spécialisée",
@@ -348,7 +347,7 @@
         "Directpoints1": "Pleine propriété dès le premier jour",
         "Directpoints2": "Équité immédiate",
         "Directpoints3": "Aucun paiement récurrent",
-        "PartnerNAFGermany": "Devenez partenaire de NAF  : deux façons de rejoindre la révolution du vending",
+        "PartnerNAFGermany": "Devenez partenaire de NAF Germany : deux façons de rejoindre la révolution du vending",
         "CompaniesInstallationLocations": "Entreprises et sites d'installation",
         "GastronomyPartners": "Partenaires gastronomiques",
         "CompaniesInstallationSubTitle": "Proposez votre site maintenant ! Nos distributeurs de nourriture innovants offrent des repas frais 24/7 directement sur votre site – idéal pour les entreprises de plus de 200 employés.",
@@ -368,7 +367,7 @@
         "Restaurant": "Nom du restaurant / entreprise",
         "Position": "Poste",
         "Specialization": "Votre spécialisation",
-        "privacytext": "Je comprends que NAF  conservera mes données en toute sécurité conformément à leur",
+        "privacytext": "Je comprends que NAF Germany conservera mes données en toute sécurité conformément à leur",
         "privacypolicy": "politique de confidentialité",
         "GastronomyPartnersSubTitle": "Devenez partenaire en gastronomie ou en restauration et augmentez vos revenus grâce à nos solutions de distribution intelligente ! Nous offrons des conseils d'experts et pouvons même gérer la recherche de l’emplacement pour vous. Commencez dès aujourd’hui !",
         "Benefits": "Avantages",
@@ -414,7 +413,7 @@
         "ContactPersonFName": "Nom complet de la personne de contact",
         "Email": "E-mail",
         "PhoneNumber": "Numéro de téléphone",
-        "uderstnadTest": "Je comprends que NAF  conservera mes données en toute sécurité conformément à leur",
+        "uderstnadTest": "Je comprends que NAF Germany conservera mes données en toute sécurité conformément à leur",
         "Hardware": "Matériel",
         "Software": "Logiciel",
         "Network": "Réseau",
@@ -518,7 +517,7 @@
         "About": "À propos",
         "mission": "Mission",
         "vision": "Vision",
-        "AboutText1": "NAF  a été fondée en 2024 avec pour vision de révolutionner l'expérience des distributeurs automatiques. Nous avons vu une opportunité de combiner technologie innovante et matériel fiable pour créer des solutions de distributeurs automatiques qui répondent véritablement aux besoins des entreprises modernes.",
+        "AboutText1": "NAF Germany a été fondée en 2024 avec pour vision de révolutionner l'expérience des distributeurs automatiques. Nous avons vu une opportunité de combiner technologie innovante et matériel fiable pour créer des solutions de distributeurs automatiques qui répondent véritablement aux besoins des entreprises modernes.",
         "AboutText2": "Depuis lors, nous nous engageons à repousser les limites de la technologie des distributeurs automatiques, en développant des fonctionnalités et des conceptions de pointe qui nous distinguent de la concurrence.",
         "AboutText3": "Depuis nos débuts, nous avons toujours mis l'accent sur la qualité, la fiabilité et la satisfaction client. Nous sommes fiers de nous associer à des entreprises de divers secteurs, les aidant à optimiser leurs opérations et à améliorer leur rentabilité.",
         "missionText1": "Nous façonnons l'avenir de l'industrie de la restauration – avec des distributeurs automatiques alimentaires innovants qui combinent qualité, durabilité et commodité. Notre objectif est d'offrir des alternatives réelles : lutter contre la pénurie de personnel, la hausse des coûts et les horaires d'ouverture rigides. Nous créons des solutions qui offrent aux gens de la bonne nourriture 24h/24, de manière flexible, efficace et de la plus haute qualité.",
@@ -646,7 +645,7 @@
         "FranchiseEnquiry": "Demande de franchise",
         "Others": "Autres",
         "Message": "Message",
-        "privacypolicy1": "Je comprends que NAF  conservera mes données en toute sécurité conformément à sa",
+        "privacypolicy1": "Je comprends que NAF Germany conservera mes données en toute sécurité conformément à sa",
         "privacypolicy2": "politique de confidentialité",
         "personrole1": "Pour les demandes marketing",
         "personrole2": "Pour les demandes de vente internationales",
@@ -796,7 +795,7 @@
         "password": "Mot de passe",
         "ForgotPassword": "Mot de passe oublié?",
         "ForgotMpin": "Mot de passe MPIN oublié ?",
-        "privacypolicy": "Je comprends que NAF  conservera mes données en toute sécurité conformément à sa politique de confidentialité",
+        "privacypolicy": "Je comprends que NAF Germany conservera mes données en toute sécurité conformément à sa politique de confidentialité",
         "Membershipend": "fin",
          "show_mpin": "Afficher MPIN",
          "hide_mpin": "Masquer MPIN"
@@ -829,7 +828,7 @@
         "SelectGender": "Sélectionner le genre*",
         "Membershipstartdate": "Date de début de l'adhésion*",
         "TopupAmount": "Montant de recharge",
-        "privacypolicy": "Je comprends que NAF  conservera mes données en toute sécurité conformément à sa politique de confidentialité",
+        "privacypolicy": "Je comprends que NAF Germany conservera mes données en toute sécurité conformément à sa politique de confidentialité",
         "Membershipend": "fin"
     },
     "privacypolicy": {
@@ -2221,12 +2220,7 @@
         "fullNameRequired": "Le nom complet est requis.",
         "messageRequired": "Le message est requis.",
         "specifyCategory": "Veuillez spécifier votre catégorie.",
-        "selectCategory": "Veuillez sélectionner au moins une catégorie.",
         "acceptPrivacy": "Vous devez accepter la politique de confidentialité.",
-        "submitting": "Envoi en cours...",
-        "submissionFailed": "L’envoi a échoué. Veuillez réessayer.",
-        "failedToSendRequest": "Échec de l’envoi de la demande ❌",
-         "formSubmitError": "Une erreur s’est produite lors de l’envoi du formulaire. Veuillez réessayer.",
         "supportIssueSubmitted": "Problème de support soumis avec succès !"
     },
     "faqs": {
@@ -3170,6 +3164,7 @@
 ,
 
   "nafAI": {
+  "NAFVendingSolutions":"Solutions de distribution automatique NAF",
   "heroTitle": "NAF IA",
   "heroSubtitle": "Automatisation intelligente conçue pour soutenir l’écosystème NAF avec des opérations plus intelligentes et une architecture prête pour l’avenir.",
   "featureOverviewTitle": "Présentation des Fonctionnalités",
@@ -3200,6 +3195,7 @@
   "answer3": "Non. Il s’agit d’une option facultative au sein de la plateforme NAF."
 },
 "telemetryMonitoring": {
+  "NAFVendingSolutions":"Solutions de distribution automatique NAF",
   "hero": "NAF IA",
   "heroTitle": "Télémétrie et Surveillance",
   "heroSubtitle": "Automatisation intelligente conçue pour soutenir l’écosystème NAF avec des opérations plus intelligentes et une architecture prête pour l’avenir.",
@@ -3228,7 +3224,7 @@
   "Faq3Answer": "Oui. Les alertes et les mises à jour de statut sont disponibles dans l’interface de surveillance."
 },
 "cloudKitchen": {
-    "Nafsolutions": "Solutions de distribution NAF",
+     "NAFVendingSolutions":"Solutions de distribution automatique NAF",
     "title": "Système de Cloud Kitchen",
     "subtitle": "Automatisation intelligente conçue pour soutenir l’écosystème NAF avec des opérations plus intelligentes et une architecture prête pour l’avenir.",
     "complianceCards": {
@@ -3270,6 +3266,7 @@
 
   },
   "reuseReturn": {
+    "NAFVendingSolutions":"Solutions de distribution automatique NAF",
     "heroTitle": "Écosystème Reuse & Return",
     "heroSubtitle": "Automatisation intelligente conçue pour soutenir l’écosystème NAF avec des opérations plus intelligentes et une architecture prête pour l’avenir.",
     "featureOverviewTitle": "Aperçu des fonctionnalités",
@@ -3299,6 +3296,7 @@
     "faqSubtitle": "Tout ce que vous devez savoir sur l'Écosystème de Réutilisation et de Retour"
   },
   "softwareIntegrations": {
+    "NAFVendingSolutions":"Solutions de distribution automatique NAF",
     "heroTitle": "Intégrations logicielles"
 ,
     "heroSubtitle": "Automatisation intelligente conçue pour soutenir l’écosystème NAF avec des opérations plus intelligentes et une architecture prête pour l’avenir.",
@@ -3330,6 +3328,7 @@
 
   },
   "payment": {
+  "NAFVendingSolutions":"Solutions de distribution automatique NAF",
   "heroTitle": "Paiement",
   "heroSubtitle": "Automatisation intelligente conçue pour soutenir l’écosystème NAF avec des opérations plus intelligentes et une architecture prête pour l’avenir.",
   "featureOverviewTitle": "Aperçu des fonctionnalités",

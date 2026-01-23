@@ -1,8 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import Calendly from './Calendly';
 import './ContactPage.css'
-import { Alert, Box, Grid, Snackbar, Stack, TextField, Typography } from '@mui/material'
-import { FormControl, FormLabel, RadioGroup, FormControlLabel, Radio } from '@mui/material'
+import { Alert, Box, Grid,  Snackbar, Stack, TextField, Typography } from '@mui/material'
 import { Location, Contactmail, Contactphone } from "../../Components/CustomIcons"
 import Facebook from '../../assets/footer/facebook.svg';
 import Instagram from '../../assets/footer/Instagram.svg';
@@ -35,7 +34,6 @@ function ContactPage() {
     const [isConsentChecked, setIsConsentChecked] = useState(false);
     const [customCategory, setCustomCategory] = useState('');
     const [isSubmitting, setIsSubmitting] = useState(false);
-    const [categoryError, setCategoryError] = useState(false);
 
     const handleSnackbarClose = () => {
         setSnackbar((prev) => ({ ...prev, open: false }));
@@ -55,7 +53,17 @@ function ContactPage() {
         });
     };
 
+    // const handleCategorySelect = (category) => {
+    //     setFormData((prev) => ({
+    //         ...prev,
+    //         inquiryType: prev.inquiryType === category ? '' : category,
+    //     }));
+    //     setSelectedItems(category)
 
+    //     if (category !== 'Others') {
+    //         setCustomCategory('');
+    //     }
+    // };
     const handleCategorySelect = (category) => {
         let updatedSelection = [...selectedItems];
 
@@ -74,9 +82,6 @@ function ContactPage() {
         if (!updatedSelection.includes('Others')) {
             setCustomCategory('');
         }
-        if (updatedSelection.length > 0) {
-            setCategoryError(false);
-        }
     };
 
     const handleSubmit = async (e) => {
@@ -85,26 +90,22 @@ function ContactPage() {
         const { email, fullName, message, inquiryType } = formData;
 
         if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-            return setSnackbar({ open: true, message: t('validation.invalidEmail'), severity: 'error' });
+            return setSnackbar({ open: true, message: 'Please enter a valid email.', severity: 'error' });
         }
         if (!fullName.trim()) {
-            return setSnackbar({ open: true, message: t('validation.fullNameRequired'), severity: 'error' });
-        }
-        if (selectedItems.length === 0) {
-            setCategoryError(true);
-            return setSnackbar({ open: true, message: t('validation.selectCategory'), severity: 'error' });
+            return setSnackbar({ open: true, message: 'Full name is required.', severity: 'error' });
         }
         if (!message.trim()) {
-            return setSnackbar({ open: true, message: t('validation.messageRequired'), severity: 'error' });
+            return setSnackbar({ open: true, message: 'Message is required.', severity: 'error' });
         }
         if (selectedItems.includes('Others') && !customCategory.trim()) {
-            return setSnackbar({ open: true, message: t('validation.specifyCategory'), severity: 'error' });
+            return setSnackbar({ open: true, message: 'Please specify your category.', severity: 'error' });
         }
         if (!isConsentChecked) {
-            return setSnackbar({ open: true, message: t('validation.acceptPrivacy'), severity: 'error' });
+            return setSnackbar({ open: true, message: 'You must accept the privacy policy.', severity: 'error' });
         }
         if (!isConsentChecked) {
-            return setSnackbar({ open: true, message: t('validation.acceptPrivacy'), severity: 'error' });
+            return setSnackbar({ open: true, message: 'You must accept the privacy policy.', severity: 'error' });
         }
 
         const fullInquiryType = selectedItems.includes('Others')
@@ -113,12 +114,11 @@ function ContactPage() {
 
         try {
             setIsSubmitting(true);
-            await axios.post('https://api.naf-cloudsystem.de/api/NAFWebsite/submitFor', {
+            await axios.post('https://api.naf-cloudsystem.de/api/NAFWebsite/submitForm', {
                 ...formData,
                 inquiryType: fullInquiryType,
             });
-
-            setSnackbar({ open: true, message: t('validation.submissionSuccess'), severity: 'success' });
+            setSnackbar({ open: true, message: 'Support issue submitted successfully!', severity: 'success' });
 
             // Clear the form
             setFormData({
@@ -130,9 +130,9 @@ function ContactPage() {
             setSelectedItems([]);
             setIsConsentChecked(false);
         } catch (error) {
-            setSnackbar({ open: true, message: t('validation.submissionFailed'), severity: 'error' });
+            setSnackbar({ open: true, message: 'Submission failed. Please try again.', severity: 'error' });
         } finally {
-            setIsSubmitting(false);
+            setIsSubmitting(false); // ✅ Stop loading
         }
     };
 
@@ -201,6 +201,8 @@ function ContactPage() {
         t('contactus.PartnershipInquiry'),
         t('contactus.SalesInquiry'),
         t('contactus.TechnicalSupport'),
+        // 'Kaufanfragen',
+        // t('contactus.FranchiseEnquiry'),
         t('contactus.Others'),
     ];
 
@@ -443,11 +445,9 @@ function ContactPage() {
                                             display: 'flex',
                                             justifyContent: 'center', cursor: 'pointer',
                                             alignItems: 'center',
-                                            position:'relative'
                                         }}
                                     >
-                                        <Box sx={{ position: 'absolute', width: '100%', height: '100%', top: '10px', right: '10px', cursor: 'pointer !important',zIndex: 10 }}></Box>
-                                        <Contactmail className="contact-icon" sx={{ }} />
+                                        <Contactmail className="contact-icon" sx={{ cursor: 'pointer !important' }} />
                                     </Box>
                                     <Typography className="bodyRegularText2" sx={{ color: '#FCFCFC', cursor: 'pointer' }} >
                                         info@naf-halsbach.de
@@ -463,11 +463,9 @@ function ContactPage() {
                                         height: "56px",
                                         display: 'flex',
                                         justifyContent: 'center',
-                                        alignItems: 'center', position:'relative'
+                                        alignItems: 'center',
                                     }}
                                 >
-                                        <Box sx={{ position: 'absolute', width: '100%', height: '100%', top: '10px', right: '10px', cursor: 'pointer !important',zIndex: 10 }}></Box>
-
                                     <Contactphone />
                                 </Box>
                                 <a
@@ -489,12 +487,10 @@ function ContactPage() {
                                         height: "56px",
                                         display: 'flex',
                                         justifyContent: 'center',
-                                        alignItems: 'center', position:'relative'
+                                        alignItems: 'center',
 
                                     }}
                                 >
-                                        <Box sx={{ position: 'absolute', width: '100%', height: '100%', top: '10px', right: '10px', cursor: 'pointer !important',zIndex: 10 }}></Box>
-
                                     <Contactphone />
                                 </Box>
                                 <a
@@ -689,7 +685,6 @@ function ContactPage() {
                                             </Button>
                                         );
                                     })}
-
                                 </Stack>
                                 {formData.inquiryType.includes(t('contactus.Others')) && (
                                     <TextField
@@ -751,26 +746,35 @@ function ContactPage() {
                                         },
                                     }}
                                 />
-
+                                {/* <Box><FormControlLabel
+                                    control={
+                                        <Radio
+                                            checked={isConsentChecked}
+                                            onChange={(e) => setIsConsentChecked(e.target.checked)}
+                                            sx={{
+                                                color: '#E0E0E0',
+                                                '&.Mui-checked': {
+                                                    color: '#7FEE64', // green when checked
+                                                },
+                                            }}
+                                        />
+                                    }
+                                    label={
+                                        <Typography variant="body2" className="bodyRegularText5" sx={{ color: '#FCFCFC' }}>
+                                            {t('contactus.privacypolicy1')}{' '}
+                                            <Link
+                                                onClick={() => navigate(`/${lang}/privacy-policy`)}
+                                                underline="hover"
+                                                sx={{ color: '#161616', textDecorationColor: '#161616', textDecoration: 'underline' }}
+                                            >
+                                                {t('contactus.privacypolicy2')}
+                                            </Link>
+                                        </Typography>
+                                    }
+                                />
+                                </Box> */}
 
                                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
-                                    {/* 
-                                    <input
-                                        type="radio"
-                                        name="acceptedPolicy"
-                                        checked={formData.acceptedPolicy}
-                                        onChange={handleChange}
-                                        onBlur={() => handleBlur("acceptedPolicy")}
-                                        style={{
-                                            accentColor: "#7FEE64",
-                                            cursor: "pointer",
-                                            width: "16px",
-                                            height: "16px",
-                                            mt: "8px !important"
-
-                                        }}
-                                    /> */}
-
                                     <input
                                         type="radio"
                                         id="privacyConsent"
@@ -784,8 +788,6 @@ function ContactPage() {
                                             height: '16px',
                                         }}
                                     />
-                                 
-
                                     <label htmlFor="privacyConsent" className='bodyRegularText4' style={{ color: '#FCFCFC', fontSize: '14px' }}>
                                         {t('contactus.privacypolicy1')}{' '}
                                         <a
@@ -814,7 +816,7 @@ function ContactPage() {
                                 }}>
                                     {isSubmitting ? (
                                         <Button disabled variant="contained" sx={{ borderRadius: '50px', px: 5, py: 1.5 }}>
-                                            {t('validation.submitting')}
+                                            Submitting...
                                         </Button>
                                     ) : (
                                         <div onClick={handleSubmit} style={{ cursor: 'pointer' }}>
@@ -848,67 +850,21 @@ function ContactPage() {
                 flexWrap: 'wrap',
             }}>
                 {contacts.map((contact, index) => (
-                    <Box
-                        key={index}
-                        sx={{
-                            flex: { xs: '0 0 100%', sm: '0 0 100%', md: '0 0 30%' },
-                            display: 'grid',
-                            gridTemplateRows: 'minmax(64px, auto) 1fr auto',
-                            gap: 2,
-                            mb: 4,
-                            height: '100%',
-                        }}
-                    >
-                        {/* Title */}
-                        <Typography
-                            className="bodyMediumText1"
-                            color="#FCFCFC"
-                            sx={{
-                                minHeight: '64px',
-                                display: 'flex',
-                                alignItems: 'center',
-                            }}
-                        >
+                    <Box key={index} sx={{
+                        flex: { xs: '0 0 100%', sm: '0 0 100%', md: '0 0 30%' },
+                        display: 'flex',
+                        flexDirection: 'column',
+                        mb: 4,
+                    }}>
+                        <Typography className='bodyMediumText1' color='#FCFCFC' gutterBottom>
                             {contact.title}
                         </Typography>
-
-                        {/* Image slot (LOCKED) */}
-                        <Box
-                            sx={{
-                                width: '100%',
-                                aspectRatio: '1 / 1',
-                                borderRadius: 2,
-                                overflow: 'hidden',
-                                display: 'flex',
-                                alignItems: 'center',
-                                justifyContent: 'center',
-                                backgroundColor: '#111',
-                            }}
-                        >
-                            <img
-                                src={contact.image}
-                                alt={contact.alt}
-                                style={{
-                                    width: '100%',
-                                    height: '100%',
-                                    objectFit: 'cover',
-                                }}
-                            />
-                        </Box>
-
-                        {/* Footer */}
-                        <Box
-                            sx={{
-                                display: 'flex',
-                                justifyContent: 'space-between',
-                                alignItems: 'center',
-                            }}
-                        >
-                            <Typography className="bodyRegularText3" color="#FCFCFC">
+                        <img src={contact.image} alt={contact.alt} style={{ width: '100%', borderRadius: 8 }} />
+                        <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', mt: 2 }}>
+                            <Typography className='bodyRegularText3' color='#FCFCFC'>
                                 {contact.name}
                             </Typography>
-
-                            <a href={`mailto:${contact.links}`}>
+                            <a href={`mailto:${contact.links}`}  >
                                 <Box
                                     sx={{
                                         backgroundColor: '#F4F4F4',
@@ -920,12 +876,12 @@ function ContactPage() {
                                         cursor: 'pointer',
                                     }}
                                 >
-                                    <Contactmail color="#FA7854" />
+
+                                    <Contactmail color='#FA7854' sx={{}} />
                                 </Box>
                             </a>
                         </Box>
                     </Box>
-
                 ))}
             </Box>
 

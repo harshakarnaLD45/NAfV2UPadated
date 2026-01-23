@@ -21,7 +21,7 @@ import { useTranslation } from 'react-i18next';
 
 import AnimateButton from "../../Components/CommonComponents/AnimateButton";
 import i18n from '../../i18n';
-// import emailjs from "@emailjs/browser";
+import emailjs from "@emailjs/browser";
 
 const Support = () => {
     const navigate = useNavigate()
@@ -60,7 +60,7 @@ const Support = () => {
         }
 
         if (!formTab0.email.trim()) {
-            newErrors.email = t('productModal.email.error.required') || 'Email is required';
+            newErrors.email =  t('productModal.email.error.required') || 'Email is required';
         } else if (!validateEmail(formTab0.email)) {
             newErrors.email = t('productModal.email.error.invalid') || 'Please enter a valid email address';
         }
@@ -88,7 +88,7 @@ const Support = () => {
         }
 
         if (!isConsentChecked) {
-            newErrors.consent = t('productModal.privacyPolicy.error');
+            newErrors.consent =  t('productModal.privacyPolicy.error');
         }
 
         setErrors(newErrors);
@@ -148,39 +148,49 @@ const Support = () => {
 
         setLoading(true);
 
+        const fields = [
+            { label: "Full Name", value: formTab0.fullName },
+            { label: "Email", value: formTab0.email },
+            { label: "Phone", value: formTab0.phoneNumber },
+            { label: "Machine ID / Location", value: formTab0.machineIdLocation },
+            { label: "Account Type", value: formTab0.accountType },
+            { label: "Request Type", value: formTab0.requestType },
+            { label: "Subject", value: formTab0.subject },
+            { label: "Message", value: formTab0.message },
+        ];
+
+        const formDataTable = `
+      <table style="width:100%; border-collapse:collapse; font-family:Arial,sans-serif;">
+        <tbody>
+          ${fields
+                .map(
+                    (f) => `
+              <tr>
+                <td style="border:1px solid #ddd; padding:8px; font-weight:bold; width:30%;">
+                  ${f.label}
+                </td>
+                <td style="border:1px solid #ddd; padding:8px;">
+                  ${f.value || "-"}
+                </td>
+              </tr>
+            `
+                )
+                .join("")}
+        </tbody>
+      </table>
+    `;
+
         try {
-            //  issue data
-            const issueData = {
-                fullName: formTab0.fullName,
-                email: formTab0.email,
-                phoneNumber: formTab0.phoneNumber,
-                machineLocation: formTab0.machineIdLocation || formTab0.machineLocation,
-                accountType: formTab0.accountType,
-                requestType: formTab0.requestType,
-                subject: formTab0.subject,
-                description: formTab0.message
-            };
-
-            //  FormData
-            const formData = new FormData();
-            formData.append('issueData', JSON.stringify(issueData));
-            
-            //  media files
-            formTab0.media.forEach(file => {
-                formData.append('mediaFiles', file);
-            });
-
-            //  API request 
-            const response = await fetch('https://staging-api.naf-cloudsystem.de/api/NAFWebsite/issue', {
-                method: 'POST',
-                body: formData,
-            });
-
-            if (!response.ok) {
-                throw new Error(`HTTP error! status: ${response.status}`);
-            }
-
-            const result = await response.json();
+            await emailjs.send(
+                 "service_m9cjyf7",
+                 "template_ka6dtns",
+                {
+                    form_type: "Support Request",
+                    form_data: formDataTable,
+                    time: new Date().toLocaleString(),
+                },
+                "oohP8NNTJgl2SPoOz"
+            );
 
             // Show success modal
             setShowSuccess(true);
@@ -200,7 +210,7 @@ const Support = () => {
             setIsConsentChecked(false);
             setErrors({});
         } catch (error) {
-            console.error("API Error:", error);
+            console.error("EmailJS Error:", error);
             alert("Failed to send request ❌");
         } finally {
             setLoading(false);
@@ -258,58 +268,52 @@ const Support = () => {
                 background: "#1D1D1F",
                 boxSizing: "border-box",
                 overflow: "hidden",
-                
-
-            }}
-        >
-
-            <Box className="section-container"  
-            
-            sx={{
                 display: "flex",
                 flexDirection: "column",
                 alignItems: "center",
-                justifyContent: "center",
-                
-                }}>
-                {/* Header */}
-                <Typography className='bodyMediumText1'
-                    sx={{
-                        color: "#7CFF7C !important",
+                paddingTop: "200px",
+                px: { xs: 2, md: 10 },
+            }}
+        >
 
-                        mb: 2,
-                    }}
-                >
-                    {t('support.header')}
-                </Typography>
 
-                <Typography className='headings-h1'
-                    sx={{
-                        color: "#FCFCFC",
-                        fontSize: { xs: "32px", md: "48px" },
-                        fontWeight: 700,
-                        textAlign: "center",
-                        mb: 2,
-                    }}
-                >
-                    {t('support.mainHeading')}
-                </Typography>
+            {/* Header */}
+            <Typography className='bodyMediumText1'
+                sx={{
+                    color: "#7CFF7C !important",
 
-                <Typography className='bodyRegularText3'
-                    sx={{
-                        color: "#C2C2C4",
-                        maxWidth: 700,
-                        textAlign: "center",
-                        mb: 6,
-                        lineHeight: 1.6,
-                    }}
-                >
-                    {t('support.description')}
-                </Typography>
-          
- 
+                    mb: 2,
+                }}
+            >
+                {t('support.header')}
+            </Typography>
+
+            <Typography className='headings-h1'
+                sx={{
+                    color: "#FCFCFC",
+                    fontSize: { xs: "32px", md: "48px" },
+                    fontWeight: 700,
+                    textAlign: "center",
+                    mb: 2,
+                }}
+            >
+                {t('support.mainHeading')}
+            </Typography>
+
+            <Typography className='bodyRegularText3'
+                sx={{
+                    color: "#C2C2C4",
+                    maxWidth: 700,
+                    textAlign: "center",
+                    mb: 6,
+                    lineHeight: 1.6,
+                }}
+            >
+                {t('support.description')}
+            </Typography>
+
             {/* Form Card */}
-            <Box 
+            <Box
                 sx={{
                     width: "100%",
                     maxWidth: 1020,
@@ -318,7 +322,6 @@ const Support = () => {
                     borderRadius: "12px",
                     boxSizing: "border-box",
                     overflow: "hidden",
-                    
                     p: { xs: 1, sm: 2, md: 15 },
                     py: { xs: 2, md: 10 },
                     mt: { xs: 7, sm: 7, md: 9 },
@@ -620,18 +623,10 @@ const Support = () => {
 
                 </Box>
             </Box>
-  </Box>
 
 
-              <Box className="section-container"  
-            
-            sx={{
-                display: "flex",
-                flexDirection: "column",
-                alignItems: "center",
-                justifyContent: "center",
-                
-                }}>
+
+            <Box sx={{ mt: { xs: 13, sm: 13, md: 13, lg: 20, xl: 25 },}}>
                 <Box
                     sx={{
                         width: "100%",
@@ -675,14 +670,14 @@ const Support = () => {
                                     sx={{
                                         display: "flex",
                                         width: { xs: "80px", sm: "80px", md: "100px", lg: "100px", xl: "100px" },
-                                        padding: { xs: "18px", sm: "20px", md: "30px", lg: "30px", xl: "30px" },
+                                        padding:  { xs: "18px", sm: "20px", md: "30px", lg: "30px", xl: "30px" },
                                         justifyContent: "center",
                                         alignItems: "center",
                                         aspectRatio: "1 / 1",
                                         borderRadius: "50%",
                                         background: "#393939",
                                         color: '#9D9EA1',
-                                        mb: { xs: 2, sm: 2, md: 3, lg: 5, xl: 5 },
+                                        mb:{ xs: 2, sm: 2, md: 3, lg: 5, xl: 5 },
                                     }}
                                 >
                                     {item.step}
@@ -713,16 +708,9 @@ const Support = () => {
             </Box>
 
 
-  <Box className="section-container"  
-            sx={{
-                display: "flex",
-                flexDirection: "column",
-                alignItems: "center",
-                justifyContent: "center",
-                
-                }}>
+
             {/* FAQ Section */}
-            <Box sx={{ width: '100%' }}>
+            <Box sx={{  mt: {xs: 13, sm: 13, md: 13, lg: 20, xl: 25 },  width: '100%' }}>
                 <Box sx={{ mb: { xs: 5, md: 7 }, textAlign: 'center' }}>
                     <Typography className="headings-h2" sx={{ color: '#fcfcfc' }}>
                         {t('transportation.faq.title')}
@@ -764,7 +752,7 @@ const Support = () => {
                 </Box>
 
             </Box>
-</Box>
+
             {/* Success Modal */}
             {showSuccess && (
                 <Modal
@@ -827,7 +815,7 @@ const Support = () => {
                                 }}
                                 className="headings-h5"
                             >
-                                {t('productModal.success.title')}
+                                  {t('productModal.success.title')}
                             </Typography>
 
                             <Typography
@@ -840,13 +828,12 @@ const Support = () => {
                                 }}
                                 className="bodyRegularText3"
                             >
-                                {t('productModal.success.message')}
+                                 {t('productModal.success.message')}
                             </Typography>
                         </Box>
                     </Box>
                 </Modal>
             )}
-
         </Box>
     );
 }

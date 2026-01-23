@@ -16,10 +16,9 @@ const NafParagrap = () => {
   const { lang } = useParams();
 
   return (
-    <Box  className="section-container"
-      sx={{ 
+    <Box
+      sx={{
         position: "relative",
-        p:"0 !important",
         overflow: "hidden",
         '& .nafgermany': {
           whiteSpace: { xs: 'normal', md: 'nowrap' },

@@ -10,17 +10,6 @@
   z-index: 1000;
 }
 
-@media (min-width: 2025px) {
-  .desktop-nav{
-    margin-left: 350px !important;
-  }
-}
-@media (min-width: 1725px) {
-.desktop-nav{
-    margin-left: 250px !important;
-  }
-
-}
 @media (min-width: 1025px) {
   .header.blurred {
     backdrop-filter: blur(10px);
@@ -207,11 +196,7 @@
     display: none !important;
    
   }
-  .menu_list_sec{
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 10px !important;
-  }
+
 
 
 @media (max-width: 1266px) {
@@ -278,7 +263,6 @@
   .book-demo-btn {
     display: none;
   }
-
 }
 
 @media (max-width: 768px) {

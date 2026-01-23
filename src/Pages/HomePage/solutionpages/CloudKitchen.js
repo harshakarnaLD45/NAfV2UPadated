@@ -88,35 +88,36 @@ function CloudKitchen() {
     <>
       <Box >
         {/* HERO SECTION */}
-        <Box sx={{ mt: { xs: 8, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
+        <Box sx={{ mt: { xs: 10,sm:14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
 
           <Box className='solutions-hero-sec'
             sx={{
               width: '100%',
               height: { xs: '60vh', sm: '80vh', md: '80vh' },
               display: 'flex',
-              alignItems: { xs: "flex-end", sm: "flex-end", md: 'center' },
+              flexDirection: 'column',
+              justifyContent: { xs: 'center', sm: 'center', md: 'center' },
+              alignItems: 'flex-start',
+
               p: { xs: 1.5, sm: 4, md: 6 },
               boxSizing: 'border-box',
               overflow: 'hidden',
-
-              background: {
-
-                xs: `linear-gradient( 180deg, rgba(0, 0, 0, 0.00) 32.78%, rgba(0, 0, 0, 0.50) 62.37% ), url(${cloudKitchenPayments}) lightgray 100% / cover no-repeat`,
-                sm: `linear-gradient( 180deg, rgba(0, 0, 0, 0.00) 32.78%, rgba(0, 0, 0, 0.50) 62.37% ), url(${cloudKitchenPayments}) lightgray 100% / cover no-repeat`,
-                md: `linear-gradient( 270deg, rgba(0, 0, 0, 0.00) 32.78%, rgba(0, 0, 0, 0.50) 62.37%), url(${cloudKitchenPayments}) lightgray 50% / cover no-repeat`
-              },
-              // objectFit: 'contain',
-            }}
+              background: `linear-gradient(
+                      270deg,
+                      rgba(0, 0, 0, 0.00) 32.78%,
+                      rgba(0, 0, 0, 0.50) 62.37%
+                    ), url(${cloudKitchenPayments}) lightgray 50% / cover no-repeat`,
+                    }}
+             
+          
           >
             <Box sx={{
-
-
-              width: { xs: '100%', sm: '70%', md: '45%' }
+               width: { xs: '100%', sm: '70%', md: '45%' },
+              
             }}>
 
               <Typography className="bodyRegularText3" sx={{ color: '#C2C2C4' }}>
-                {t('cloudKitchen.Nafsolutions')}
+                {t('cloudKitchen.NAFVendingSolutions')}
               </Typography>
 
               <Typography className="headings-h3" sx={{ color: '#FCFCFC', mt: 1 }}>
@@ -133,8 +134,8 @@ function CloudKitchen() {
               <Box
                 sx={{
                   mt: 4,
-                  display: { xs: 'none', sm: 'none', md: 'flex' },
-                  justifyContent: { sm: 'flex-start', md: 'flex-start' },
+                  display:  'flex',
+                  justifyContent:'flex-start',
                 }}
               >
                 <AnimateButton onClick={handleScrollToContact} />
@@ -147,10 +148,11 @@ function CloudKitchen() {
         <Box sx={{
           display: 'flex',
           flexDirection: 'column',
-          mt: { xs: 8, md: 35 },
-          p: { xs: 1.5, sm: 4, md: 6 },
-        }}>
-          <Typography sx={{ color: '#fcfcfc' }} className='headings-h3'>
+           mt: { xs: 8,sm:12,  md: '200px' },
+            p: { xs: 3, sm: 4, md: 4 },
+          
+        }} >
+          <Typography sx={{ color: '#fcfcfc' }} className='headings-h3 '>
             {t('cloudKitchen.featureOverviewTitle')}
           </Typography>
 
@@ -166,10 +168,11 @@ function CloudKitchen() {
           {{
             display: 'flex',
             flexDirection: 'column',
-            mt: { xs: 8, md: 35 },
-            p: { xs: 1.5, sm: 4, md: 6 },
+            mt: { xs: 8,sm:12,  md: '200px' },
+            p: { xs: 3, sm: 4, md: 4 },
+          
 
-          }}
+          }} 
         >
           <Typography sx={{ color: '#fcfcfc' }} className='headings-h3'>
             {t('cloudKitchen.howItWorksTitle')}
@@ -235,7 +238,14 @@ function CloudKitchen() {
           </Grid>
 
           {/*Benifits*/}
-          <Box sx={{ mt: { xs: 14,sm:25, md: 35 }, }}>
+          <Box sx={{
+            display: 'flex',
+            flexDirection: 'column',
+            
+             mt: { xs: 12,sm:18,  md: '200px' },
+            p: { xs: 1.5, sm: 2, md: 2 },
+           }} 
+           >
             <Typography sx={{ color: '#fcfcfc', mb: 4 }} className='headings-h3'>
               {t('cloudKitchen.benefitsTitle')}
             </Typography>
@@ -300,7 +310,10 @@ function CloudKitchen() {
           </Grid>
 
           {/* Industry compliance*/}
-          <Box sx={{ display: 'flex', flexDirection: 'column', mt: { xs: 14,sm:25, md: 35 }, }}>
+          <Box sx={{ display: 'flex', flexDirection: 'column', 
+           mt: { xs: 12,sm:18,  md: '200px' },
+            p: { xs: 1.5, sm: 2, md: 2 },
+          }}>
             <Typography sx={{ color: '#fcfcfc' }} className='headings-h3'>
               {t('cloudKitchen.industryComplianceTitle')}
             </Typography>
@@ -312,7 +325,7 @@ function CloudKitchen() {
           {/* Cards Grid */}
           <Box
             sx={{
-              mt: 6,
+              mt: {xs:3,sm:4,md:6},
               display: 'grid',
               gridTemplateColumns: {
                 xs: '1fr',
@@ -360,13 +373,17 @@ function CloudKitchen() {
 
           {/*Form */}
 
-          <Box id="contact" sx={{ mt: { xs: 8, md: 35 }, display:'flex', justifySelf:'center',alignContent:'center'  }}>
+          <Box id="contact" sx={{  mt: { xs: 8,sm:12,  md: '200px' },
+            
+           display:'flex', justifySelf:'center',alignContent:'center'  }} >
             <SolutionProductForm />
           </Box>
 
           {/* FAQ Section */}
 
-          <Box sx={{ mt: { xs: 10, md: 25 }, py: { xs: 6, md: 8 }, width: '100%' }}>
+          <Box sx={{  mt: { xs: 8,sm:12,  md: '200px' },
+           
+           py: { xs: 6, md: 8 }, width: '100%' }} >
             <Box sx={{ mb: { xs: 5, md: 7 }, textAlign: 'center' }}>
               <Typography className="headings-h2" sx={{ color: '#fcfcfc' }}>
                 {t('cloudKitchen.faqTitle')}
@@ -376,7 +393,7 @@ function CloudKitchen() {
               </Typography>
             </Box>
 
-            <Box sx={{ width: { xs: '100%', sm: '80%', md: '60%', lg: '40%' }, mx: 'auto' }}>
+            <Box sx={{ width: { xs: '90%', sm: '80%', md: '60%', lg: '40%' }, mx: 'auto' }} className='section-container'>
               {faqData.map((faq, index) => (
                 <Accordion
                   key={index}

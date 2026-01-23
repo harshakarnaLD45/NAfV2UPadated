@@ -119,7 +119,7 @@ const ValuesSection = () => {
                         position: { xs: "relative", md: "absolute" },
                         width: isCollapsed ? "100%" : "80%",
                         maxWidth: { xs:  isCollapsed ? "100%" : "80%", md: isCollapsed ? "auto" : "1200px" },
-                        top: { xs: "80px", sm: "80px", md: isCollapsed ? "200px" : "100px" },
+                        top: { xs: "50px", sm: "60px", md: isCollapsed ? "200px" : "100px" },
                         left: "50%",
                         transform: "translateX(-50%)",
                         display: "flex",

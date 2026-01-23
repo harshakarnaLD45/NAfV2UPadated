@@ -228,7 +228,6 @@
   },
   "machines": {
     "with": "with Heating",
-    "contactUs": "Contact Us",
     "without": "without Heating",
     "machineTitle": "High-Performance Vending Machines for Every Need",
     "machineSubTitle": "Increase revenue and streamline operations with our range of customizable vending machines.",
@@ -313,7 +312,7 @@
     "availablesoon": "Available soon",
     "PricesannouncedText": "*Prices announced after market launch based on the prototypes shown",
     "CustomVendingtitle": "Custom Vending Solutions for Every Business",
-    "CustomVendingsubtitle": "Need a vending machine that's perfectly tailored to your specific products, branding, or location? NAF specializes in creating custom vending machines to meet your unique requirements.",
+    "CustomVendingsubtitle": "Need a vending machine that's perfectly tailored to your specific products, branding, or location? NAF Germany specializes in creating custom vending machines to meet your unique requirements.",
     "CustomSizesLayouts": "Custom Sizes & Layouts",
     "BrandingGraphics": "Branding & Graphics",
     "SpecializedDispensing": "Specialized Dispensing",
@@ -336,7 +335,7 @@
     "DirectPurchaseSubTitle": "Buy vending machines directly – immediate ownership from day one. With us, you have the opportunity to purchase our machines directly – without complicated leasing contracts or hidden costs.",
     "Directpoints1": "50% deposit upon signing the contract",
     "Directpoints2": "50% final payment upon loading the machine",
-    "PartnerNAFGermany": "Partner with NAF : Two Ways to Join the Vending Revolution",
+    "PartnerNAFGermany": "Partner with NAF Germany: Two Ways to Join the Vending Revolution",
     "CompaniesInstallationLocations": "Companies & Installation Locations",
     "GastronomyPartners": "Gastronomy Partners",
     "CompaniesInstallationSubTitle": "Suggest your location now! Our innovative food vending machines provide 24/7 fresh meals right at your site – perfect for companies with more than 200 employees.",
@@ -356,7 +355,7 @@
     "Restaurant": "Restaurant / Business Name",
     "Position": "Position",
     "Specialization": "Your Specialization",
-    "privacytext": "I understand that NAF  will securely hold my data in accordance with their ",
+    "privacytext": "I Understand that NAF Germany will securely hold my data in accordance with their ",
     "privacypolicy": "privacy policy",
     "GastronomyPartnersSubTitle": "Become a gastronomy or catering partner and boost your revenue with our smart vending solutions! We offer expert advice and can even handle location search for you. Start today!",
     "Benefits": "Benefits",
@@ -413,7 +412,7 @@
     "hospitalitySupport1": "As a company with deep roots in the hospitality industry, we know how important reliability, personal support and rapid assistance are. We also live up to this claim when it comes to the maintenance and support of our vending machines. For us, service is not just about technology - it's about genuine hospitality.",
     "hospitalitySupport2": "Whether you are a restaurateur or a vending machine operator: We are at your side. Our support is individually tailored to your needs, because no two locations are the same. Whether it's regular maintenance, quick problem solving or software adjustments - we're there for you.",
     "hospitalitySupport3": "Direct, uncomplicated, personal: if you wish, we can visit you on site to discuss any questions in peace and quiet. Our team will take the time to listen to your requirements - and ensure that your vending machine is ready for use at all times.",
-    "uderstnadTest": "I understand that NAF will securely hold my data in accordance with their",
+    "uderstnadTest": "I Understand that NAF Germany will securely hold my data in accordance with their",
     "privacy": "privacy policy"
   },
   "software": {
@@ -550,7 +549,7 @@
     "About": "About",
     "mission": "Mission",
     "vision": "Vision",
-    "AboutText1": "NAF  was founded in 2024 with a vision to revolutionize the vending experience. We saw an opportunity to combine innovative technology with reliable hardware to create vending solutions that truly meet the needs of modern businesses.",
+    "AboutText1": "NAF Germany was founded in 2024 with a vision to revolutionize the vending experience. We saw an opportunity to combine innovative technology with reliable hardware to create vending solutions that truly meet the needs of modern businesses.",
     "AboutText2": "Since then, we've been committed to pushing the boundaries of vending technology, developing cutting-edge features and designs that set us apart from the competition.",
     "AboutText3": "From our early beginnings, we've always prioritized quality, reliability, and customer satisfaction. We're proud to partner with businesses across various industries, helping them streamline operations and enhance their bottom line.",
     "missionText1": "We are shaping the future of the catering industry – with innovative food vending machines that combine quality, sustainability, and convenience. Our goal is to offer real alternatives: to combat staff shortages, rising costs, and rigid opening hours. We create solutions that provide people with good food around the clock – flexibly, efficiently, and at the highest quality.",
@@ -808,7 +807,7 @@
     "password": "Password",
     "ForgotPassword": "Forgot Password?",
     "ForgotMpin": "Forgot MPIN?",
-    "privacypolicy": "I understand that NAF  will securely hold my data in accordance with their privacy policy",
+    "privacypolicy": "I Understand that NAF Germany will securely hold my data in accordance with their privacy policy",
     "Membershipend": "end"
   },
   "memebersSignup": {
@@ -839,7 +838,7 @@
     "SelectGender": "Select Gender*",
     "Membershipstartdate": "Membership start date*",
     "TopupAmount": "Top-up Amount",
-    "privacypolicy": "I understand that NAF  will securely hold my data in accordance with their privacy policy",
+    "privacypolicy": "I Understand that NAF Germany will securely hold my data in accordance with their privacy policy",
     "Membershipend": "end"
   },
   "privacypolicy": {
@@ -2239,10 +2238,6 @@
     "specifyCategory": "Please specify your category.",
     "selectCategory": "Please select at least one category.",
     "acceptPrivacy": "You must accept the privacy policy.",
-    "submitting": "Submitting...",
-    "submissionFailed": "Submission failed. Please try again.",
-    "failedToSendRequest": "Failed to send request ❌",
-    "formSubmitError": "There was an error submitting the form. Please try again.",
     "supportIssueSubmitted": "Support issue submitted successfully!"
   },
   "faqs": {
@@ -3495,6 +3490,7 @@
     "answer3": "No. It is an optional enhancement within the broader NAF platform."
   },
   "telemetryMonitoring": {
+    "NAFVendingSolutions": " NAF Vending Solutions",
     "hero": "NAF Ai",
     "heroTitle": "Telemetry & Monitoring",
     "heroSubtitle": "Intelligent automation designed to support the NAF ecosystem with smarter operations and future-ready architecture.",
@@ -3525,6 +3521,7 @@
     "Faq3Answer": "Yes. Alerts and status updates are available within the monitoring interface."
   },
   "payment": {
+    "NAFVendingSolutions": " NAF Vending Solutions",
     "heroTitle": "Payment",
     "heroSubtitle": "Intelligent automation designed to support the NAF ecosystem with smarter operations and future-ready architecture.",
     "featureOverviewTitle": "Feature Overview",
@@ -3554,7 +3551,7 @@
     "answer3": "Yes. All transactions can be viewed and managed through the NAF Cloud platform."
   },
   "cloudKitchen": {
-    "Nafsolutions": "NAF Vending Solutions",
+    "NAFVendingSolutions": " NAF Vending Solutions",
     "title": "Cloud Kitchen System",
     "subtitle": "Intelligent automation designed to support the NAF ecosystem with smarter operations and future-ready architecture.",
     "complianceCards": {
@@ -3595,7 +3592,7 @@
     "faqSubtitle": "Everything you need to know about Cloud Kitchen System"
   },
   "reuseReturn": {
-    "Nafsolutions": "NAF Vending Solutions",
+     "NAFVendingSolutions": " NAF Vending Solutions",
     "heroTitle": "Reuse & Return EcoSystem",
     "heroSubtitle": "Intelligent automation designed to support the NAF ecosystem with smarter operations and future-ready architecture.",
     "featureOverviewTitle": "Feature Overview",
@@ -3625,7 +3622,7 @@
     "faqSubtitle": "Everything you need to know about Reuse & Return Ecosystem"
   },
   "softwareIntegrations": {
-    "Nafsolutions": "NAF Vending Solutions",
+    "NAFVendingSolutions": " NAF Vending Solutions",
     "heroTitle": "Software Integrations",
     "heroSubtitle": "Intelligent automation designed to support the NAF ecosystem with smarter operations and future-ready architecture.",
     "featureOverviewTitle": "Feature Overview",
@@ -3705,7 +3702,7 @@
       "placeholder": "Description"
     },
     "privacyPolicy": {
-      "text": "I understand that NAF will securely hold my data in accordance with their ",
+      "text": "I Understand that NAF Germany will securely hold my data in accordance with their ",
       "link": "Privacy Policy",
       "error": "You must accept the privacy policy"
     },

@@ -82,7 +82,7 @@ function Payments() {
     <>
       <Box>
         {/* HERO SECTION */}
-        <Box sx={{ mt: { xs: 8, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
+        <Box sx={{ mt: { xs: 10,sm:14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
 
           <Box
 
@@ -94,19 +94,19 @@ function Payments() {
               width: '100%',
               height: { xs: '60vh', sm: '80vh', md: '80vh' },
               display: 'flex',
-              alignItems: { xs: "flex-end", sm: "flex-end", md: 'center' },
+              
+              flexDirection: 'column',
+              justifyContent: { xs: 'center', sm: 'center', md: 'center' },
+              alignItems: 'flex-start',
               p: { xs: 1.5, sm: 4, md: 6 },
               boxSizing: 'border-box',
               overflow: 'hidden',
-
-              background: {
-
-                xs: `linear-gradient( 180deg, rgba(0, 0, 0, 0.00) 32.78%, rgba(0, 0, 0, 0.50) 62.37% ), url(${payment}) lightgray 100% / cover no-repeat`,
-                sm: `linear-gradient( 180deg, rgba(0, 0, 0, 0.00) 32.78%, rgba(0, 0, 0, 0.50) 62.37% ), url(${payment}) lightgray 100% / cover no-repeat`,
-                md: `linear-gradient( 270deg, rgba(0, 0, 0, 0.00) 32.78%, rgba(0, 0, 0, 0.50) 62.37%), url(${payment}) lightgray 50% / cover no-repeat`
-              },
-              // objectFit: 'contain',
-            }}
+              background: `linear-gradient(
+                      270deg,
+                      rgba(0, 0, 0, 0.00) 32.78%,
+                      rgba(0, 0, 0, 0.50) 62.37%
+                    ), url(${payment}) lightgray 50% / cover no-repeat`,
+                    }}
           >
             <Box sx={{
 
@@ -114,7 +114,7 @@ function Payments() {
             }}>
 
               <Typography className="bodyRegularText3" sx={{ color: '#c2c2c4' }}>
-                {t('cloudKitchen.Nafsolutions')}
+                {t('cloudKitchen.NAFVendingSolutions')}
               </Typography>
 
               <Typography className="headings-h3" sx={{ color: '#fcfcfc', mt: 1 }}>
@@ -131,7 +131,7 @@ function Payments() {
               <Box
                 sx={{
                   mt: 4,
-                  display: { xs: 'none', sm: 'none', md: 'flex' },
+                  display:  'flex' ,
                   justifyContent: { sm: 'flex-start', md: 'flex-start' },
                 }}
               >
@@ -145,9 +145,9 @@ function Payments() {
         <Box sx={{
           display: 'flex',
           flexDirection: 'column',
-          mt: { xs: 8, md: 35 },
-          p: { xs: 1.5, sm: 4, md: 6 },
-        }}>
+           mt: { xs: 8,sm:12,  md: '200px' },
+            p: { xs: 3, sm: 4, md: 4},
+        }} >
           <Typography sx={{ color: '#fcfcfc' }} className='headings-h3'>
             {t("payment.featureOverviewTitle")}
           </Typography>
@@ -165,10 +165,10 @@ function Payments() {
           {{
             display: 'flex',
             flexDirection: 'column',
-            mt: { xs: 14, md: 35 },
-           p: { xs: 1.5, sm: 4, md: 6 },
+            mt: { xs: 8,sm:12,  md: '200px' },
+            p: { xs: 3, sm: 4, md: 4 },
 
-          }}
+          }} 
         >
           <Typography sx={{ color: '#fcfcfc' }} className='headings-h3'>
             {t("payment.howItWorksTitle")}
@@ -177,8 +177,8 @@ function Payments() {
             {t("payment.howItWorksSubtitle")}</Typography>
 
           <Grid container  alignItems="stretch"
-             rowSpacing={{ xs: 5, md: 6 }}
-            columnSpacing={{ xs: 2, sm: 3, md: 3 }}
+              rowSpacing={{ xs: 5, sm: 10, md: 6, }}
+            columnSpacing={{ xs: 1.5, sm: 2, md: 3 }}
           >
             {[
               {
@@ -240,14 +240,21 @@ function Payments() {
           </Grid>
 
           {/*Benifits*/}
-          <Box sx={{ mt: { xs: 14,sm:25, md: 35 }, }}>
+          <Box sx={{ 
+              display: 'flex', 
+            flexDirection: 'column',
+           
+            mt: { xs: 12,sm:18,  md: '200px' },
+            p: { xs: 1.5, sm: 2, md: 2},
+            }} >
+
             <Typography sx={{ color: '#fcfcfc', mb: 4 }} className='headings-h3'>
               {t("payment.benefitsTitle")}
             </Typography>
           </Box>
 
           <Grid container
-             rowSpacing={{ xs: 5, sm: 10, md: 6, lg:2 ,xl: 2 }}
+            rowSpacing={{ xs: 5, sm: 10, md: 6, lg:2 ,xl: 2 }}
             columnSpacing={{ xs: 2, sm: 2, md: 2.5, lg: 2 ,xl: 2 }}
           >
             {[
@@ -285,7 +292,7 @@ function Payments() {
                     backgroundColor: '#161616',
                     border: '1px solid #393939',
                     borderRadius: '24px',
-                      p: { xs: 2, sm: 4, md: 2, lg:2, xl: 3 },
+                    p: { xs: 2, sm: 4, md: 2, lg:2, xl: 3 },
                     display: 'flex',
                     flexDirection: 'column',
                     justifyContent: 'space-between',
@@ -315,7 +322,14 @@ function Payments() {
           </Grid>
 
           {/* Industry compliance*/}
-          <Box sx={{ display: 'flex', flexDirection: 'column', mt: { xs: 14,sm:25, md: 35 }, }}>
+          <Box sx={{
+              display: 'flex', 
+            flexDirection: 'column',
+           
+            mt: { xs: 12,sm:18,  md: '200px' },
+            p: { xs: 1.5, sm: 2, md: 2 },
+            
+            }}>
             <Typography sx={{ color: '#fcfcfc' }} className='headings-h3'>
               {t("payment.complianceTitle")}
             </Typography>
@@ -329,7 +343,7 @@ function Payments() {
           {/* Cards Grid */}
           <Box
             sx={{
-              mt: 6,
+              mt: {xs:3,sm:4,md:6},
               display: 'grid',
               gridTemplateColumns: {
                 xs: '1fr',
@@ -378,13 +392,18 @@ function Payments() {
 
           {/*Form */}
 
-          <Box id="contact" sx={{ mt: { xs: 8, md: 35 }, }}>
+          <Box id="contact" sx={{ mt: { xs: 8,sm:12,  md: '200px' },
+            }}>
             <SolutionProductForm />
           </Box>
 
 
           {/* FAQ Section */}
-          <Box sx={{ mt: { xs: 10, md: 35 }, py: { xs: 6, md: 8 }, width: '100%' }}>
+          <Box sx={{ 
+            mt: { xs: 8,sm:12,  md: '200px' },
+            py: { xs: 6, md: 8 }, 
+            width: '100%' 
+            }}>
             <Box sx={{ mb: { xs: 5, md: 7 }, textAlign: 'center' }}>
               <Typography className="headings-h2" sx={{ color: '#fcfcfc' }}>
                 {t('payment.title')}
@@ -394,7 +413,7 @@ function Payments() {
               </Typography>
             </Box>
 
-            <Box sx={{ width: { xs: '100%', sm: '80%', md: '60%', lg: '40%' }, mx: 'auto' }}>
+            <Box sx={{ width: { xs: '90%', sm: '80%', md: '60%', lg: '40%' }, mx: 'auto' }}>
               {faqData.map((faq, index) => (
                 <Accordion
                   key={index}

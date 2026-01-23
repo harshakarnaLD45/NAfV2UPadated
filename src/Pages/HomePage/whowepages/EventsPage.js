@@ -181,23 +181,29 @@ const EventsPage = () => {
   return (
     <>
       {/* HERO */}
-      <Box sx={{ mt: { xs: 8, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
-        <Box
-          sx={{
-            width: '100%',
-            height: { xs: '60vh', sm: '80vh', md: '80vh' },
-            display: 'flex',
-            alignItems: { xs: "flex-end", sm: "flex-end", md: 'center' },
-            p: { xs: 1.5, sm: 4, md: 6 },
-            boxSizing: 'border-box',
-            overflow: 'hidden',
-            background: {
-              xs: `linear-gradient( 180deg, rgba(0, 0, 0, 0.00) 32.78%, rgba(0, 0, 0, 0.50) 62.37% ), url(${events}) lightgray 100% / cover no-repeat`,
-              sm: `linear-gradient( 180deg, rgba(0, 0, 0, 0.00) 32.78%, rgba(0, 0, 0, 0.50) 62.37% ), url(${events}) lightgray 100% / cover no-repeat`,
-              md: `linear-gradient( 270deg, rgba(0, 0, 0, 0.00) 32.78%, rgba(0, 0, 0, 0.50) 62.37%), url(${events}) lightgray 50% / cover no-repeat`
-            },
-          }}
-        >
+      <Box sx={{ mt: { xs: 10,sm:14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
+            
+                      <Box className='solutions-hero-sec'
+                        sx={{
+                          width: '100%',
+                          height: { xs: '60vh', sm: '80vh', md: '80vh' },
+                          display: 'flex',
+                          flexDirection: 'column',
+                          justifyContent: { xs: 'center', sm: 'center', md: 'center' },
+                          alignItems: 'flex-start',
+            
+                          p: { xs: 1.5, sm: 4, md: 6 },
+                          boxSizing: 'border-box',
+                          overflow: 'hidden',
+                          background: `linear-gradient(
+                                  270deg,
+                                  rgba(0, 0, 0, 0.00) 32.78%,
+                                  rgba(0, 0, 0, 0.50) 62.37%
+                                ), url(${events}) lightgray 50% / cover no-repeat`,
+                                }}
+                         
+                      
+                      >
           <Box sx={{ width: { xs: '100%', sm: '70%', md: '45%' } }}>
             <Typography className="bodyRegularText3" sx={{ color: '#c2c2c4' }}>
               {t('events.hero.subtitle')}
@@ -208,7 +214,7 @@ const EventsPage = () => {
             <Typography className="bodyRegularText3" sx={{ color: '#c2c2c4', mt: 2 }}>
               {t('events.hero.description')}
             </Typography>
-            <Box sx={{ mt: 4, display: { xs: 'none', sm: 'none', md: 'flex' }, justifyContent: { xs: 'flex-start', md: 'flex-start' } }}>
+            <Box sx={{ mt: 4, display:  'flex' , justifyContent: { xs: 'flex-start', md: 'flex-start' } }}>
               <AnimateButton onClick={handleScrollToContact} />
             </Box>
           </Box>

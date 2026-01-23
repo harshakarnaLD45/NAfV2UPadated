@@ -38,7 +38,7 @@ const HomePage = () => {
     <Box>
       <Helmet>
         {/* Shorter, SEO-Optimized Title (targets "AI vending machines Germany" queries) */}
-        <title>NAF : AI-Powered Vending Machines</title>
+        <title>NAF Germany: AI-Powered Vending Machines</title>
 
         {/* Canonical URL */}
         <link rel="canonical" href="https://vendinaf.com/en" />

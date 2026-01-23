@@ -218,7 +218,6 @@
   },
   "machines": {
     "with": "mit Heizung",
-    "contactUs": "NEHMEN SIE KONTAKT MIT UNS AUF",
     "without": "ohne Heizung",
     "machineTitle": "Hochleistungs-Automaten für jeden Bedarf",
     "machineSubTitle": "Steigern Sie Ihren Umsatz und optimieren Sie Ihre Abläufe mit unserer Auswahl an individuell anpassbaren Verkaufsautomaten.",
@@ -304,7 +303,7 @@
     "Months": "Monate",
     "PricesannouncedText": "*Preise werden nach der Markteinführung auf Basis der gezeigten Prototypen bekannt gegeben.",
     "CustomVendingtitle": "Individuelle Automatenlösungen für jedes Unternehmen",
-    "CustomVendingsubtitle": "Benötigen Sie einen Automaten, der perfekt auf Ihre Produkte, Ihr Branding oder Ihren Standort zugeschnitten ist? NAF  ist auf die Herstellung maßgeschneiderter Automaten spezialisiert, die Ihre individuellen Anforderungen erfüllen.",
+    "CustomVendingsubtitle": "Benötigen Sie einen Automaten, der perfekt auf Ihre Produkte, Ihr Branding oder Ihren Standort zugeschnitten ist? NAF Germany ist auf die Herstellung maßgeschneiderter Automaten spezialisiert, die Ihre individuellen Anforderungen erfüllen.",
     "CustomSizesLayouts": "Individuelle Größen & Layouts",
     "BrandingGraphics": "Branding & Grafikdesign",
     "SpecializedDispensing": "Spezialisierte Ausgabesysteme",
@@ -327,7 +326,7 @@
     "DirectPurchaseSubTitle": "Automaten direkt kaufen - sofortiges Eigentum vom ersten Tag an. Bei uns haben Sie die Möglichkeit, unsere Automaten direkt zu kaufen - ohne komplizierte Leasingverträge oder versteckte Kosten.",
     "Directpoints1": "50% Anzahlung bei Unterzeichnung des Vertrages",
     "Directpoints2": "50% Restzahlung bei Verladung der Maschine",
-    "PartnerNAFGermany": "Partner werden mit NAF : Zwei Wege zur Teilnahme an der Automatenrevolution",
+    "PartnerNAFGermany": "Partner werden mit NAF Germany: Zwei Wege zur Teilnahme an der Automatenrevolution",
     "CompaniesInstallationLocations": "Unternehmen & Installationsstandorte",
     "GastronomyPartners": "Gastronomiepartner",
     "CompaniesInstallationSubTitle": "Schlagen Sie jetzt Ihren Standort vor! Unsere innovativen Food-Automaten bieten rund um die Uhr frische Mahlzeiten – ideal für Unternehmen mit mehr als 200 Mitarbeitern.",
@@ -347,7 +346,7 @@
     "Restaurant": "Restaurant-/Firmenname",
     "Position": "Position",
     "Specialization": "Ihre Spezialisierung",
-    "privacytext": "Ich verstehe, dass NAF meine Daten gemäß ihrer",
+    "privacytext": "Ich verstehe, dass NAF Germany meine Daten gemäß ihrer",
     "privacypolicy": "Datenschutzerklärung",
     "GastronomyPartnersSubTitle": "Werden Sie Gastronomie- oder Catering-Partner und steigern Sie Ihren Umsatz mit unseren intelligenten Vending-Lösungen! Wir bieten fachkundige Beratung und übernehmen auf Wunsch sogar die Standortsuche. Starten Sie noch heute!",
     "Benefits": "Vorteile",
@@ -404,7 +403,7 @@
     "PowerFailure": "Stromausfall",
     "CardReaderIssue": "Kartenleserproblem",
     "SoftwareCrash": "Software-Absturz",
-    "uderstnadTest": "Ich verstehe, dass NAF meine Daten gemäß ihrer",
+    "uderstnadTest": "Ich verstehe, dass NAF Germany meine Daten gemäß ihrer",
     "privacy": "Datenschutzrichtlinie"
   },
   "software": {
@@ -500,7 +499,7 @@
     "About": "Über uns",
     "mission": "Mission",
     "vision": "Vision",
-    "AboutText1": "NAF  wurde 2024 mit der Vision gegründet, das Automaten-Erlebnis zu revolutionieren. Wir sahen die Möglichkeit, innovative Technologie mit zuverlässiger Hardware zu kombinieren, um Lösungen zu schaffen, die den Bedürfnissen moderner Unternehmen gerecht werden.",
+    "AboutText1": "NAF Germany wurde 2024 mit der Vision gegründet, das Automaten-Erlebnis zu revolutionieren. Wir sahen die Möglichkeit, innovative Technologie mit zuverlässiger Hardware zu kombinieren, um Lösungen zu schaffen, die den Bedürfnissen moderner Unternehmen gerecht werden.",
     "AboutText2": "Seitdem sind wir bestrebt, die Grenzen der Automaten-Technologie zu verschieben und moderne Funktionen und Designs zu entwickeln, die uns von der Konkurrenz abheben.",
     "AboutText3": "Von Anfang an haben wir Qualität, Zuverlässigkeit und Kundenzufriedenheit in den Vordergrund gestellt. Wir sind stolz darauf, mit Unternehmen aus verschiedenen Branchen zusammenzuarbeiten und ihnen zu helfen, ihre Abläufe zu optimieren und ihre Ergebnisse zu steigern.",
     "missionText1": "Wir gestalten die Zukunft der Gastronomie – mit innovativen Lebensmittelautomaten, die Qualität, Nachhaltigkeit und Bequemlichkeit vereinen. Unser Ziel ist es, echte Alternativen anzubieten: gegen Personalmangel, steigende Kosten und starre Öffnungszeiten. Wir schaffen Lösungen, die den Menschen rund um die Uhr gute Lebensmittel bieten – flexibel, effizient und in höchster Qualität.",
@@ -627,7 +626,7 @@
     "FranchiseEnquiry": "Franchise-Anfrage",
     "Others": "Sonstiges",
     "Message": "Nachricht",
-    "privacypolicy1": "Ich verstehe, dass NAF  meine Daten gemäß ihrer",
+    "privacypolicy1": "Ich verstehe, dass NAF Germany meine Daten gemäß ihrer",
     "privacypolicy2": "Datenschutzrichtlinie",
     "personrole1": "Für Marketinganfragen",
     "personrole2": "Für Internationale Verkaufsanfragen",
@@ -757,7 +756,7 @@
     "password": "Passwort",
     "ForgotPassword": "Passwort vergessen?",
     "ForgotMpin": "MPIN vergessen?",
-    "privacypolicy": "Ich verstehe, dass NAF  meine Daten gemäß ihrer Datenschutzerklärung sicher aufbewahrt",
+    "privacypolicy": "Ich verstehe, dass NAF Germany meine Daten gemäß ihrer Datenschutzerklärung sicher aufbewahrt",
     "Membershipend": "ende"
   },
   "memebersSignup": {
@@ -2184,12 +2183,7 @@
     "fullNameRequired": "Der vollständige Name ist erforderlich.",
     "messageRequired": "Die Nachricht ist erforderlich.",
     "specifyCategory": "Bitte geben Sie Ihre Kategorie an.",
-    "selectCategory": "Bitte wählen Sie mindestens eine Kategorie aus.",
     "acceptPrivacy": "Sie müssen die Datenschutzrichtlinie akzeptieren.",
-    "submitting": "Wird gesendet...",
-    "submissionFailed": "Übermittlung fehlgeschlagen. Bitte versuchen Sie es erneut.",
-    "failedToSendRequest": "Anfrage konnte nicht gesendet werden ❌",
-    "formSubmitError": "Beim Absenden des Formulars ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",
     "supportIssueSubmitted": "Support-Anfrage erfolgreich übermittelt!"
   },
   "faqs": {
@@ -2878,7 +2872,7 @@
   "cities": {
     "hero": {
       "title": "Städte & Gemeinden",
-      "subtitle": "NAF Vending Solutions",
+      "subtitle": "NAF Verkaufsautomaten-Lösungen",
       "description": "Premium-Automatenlösungen für öffentliche Bereiche. Versorgen Sie Bewohner, Pendler und Besucher rund um die Uhr, ohne betriebliche Komplexität."
     },
     "content": {
@@ -2942,7 +2936,7 @@
   "clinics": {
     "hero": {
       "title": "Kliniken & Apotheken",
-      "subtitle": "NAF Vending Solutions",
+      "subtitle": "NAF Verkaufsautomaten-Lösungen",
       "description": "Premium-Automatenlösungen für den Gesundheitsbereich. Bieten Sie Personal, Patienten und Besuchern rund um die Uhr hygienische, kontaktlose Verpflegung."
     },
     "content": {
@@ -3006,7 +3000,7 @@
   "events": {
     "hero": {
       "title": "Events & Festivals",
-      "subtitle": "NAF Vending Solutions",
+      "subtitle": "NAF Verkaufsautomaten-Lösungen",
       "description": "Premium-Automatenlösungen für die Gastronomie. Bedienen Sie Ihre Gäste rund um die Uhr ohne betriebliche Komplexität."
     },
     "content": {
@@ -3068,6 +3062,7 @@
     }
   },
   "factories": {
+    "hero": "NAF Verkaufsautomaten-Lösungen",
     "heroTitle": "Fabriken & Industrieanlagen",
     "heroSubtitle": "Premium-Automatisierte Lebensmittel‑Lösungen für die Gastronomie. Bedienen Sie Ihre Gäste rund um die Uhr ohne komplexen Betrieb.",
     "introText1": "Fabriken und Industrieanlagen arbeiten häufig in mehreren Schichten, auch nachts und am Wochenende. Mitarbeiter benötigen zuverlässigen Zugang zu Lebensmitteln und Getränken unabhängig von den Arbeitszeiten, während Betreiber Lösungen benötigen, die ohne ständige Besetzung oder Ausfallzeiten funktionieren.",
@@ -3107,7 +3102,7 @@
     }
   },
   "offices": {
-    "hero": "NAF Vending Lösungen",
+    "hero": "NAF Verkaufsautomaten-Lösungen",
     "heroTitle": "Büros & Unternehmensgebäude",
     "heroSubtitle": "Premium-automatisierte Lebensmittellösungen für die Gastronomie. Bedienen Sie Ihre Gäste rund um die Uhr ohne operative Komplexität.",
     "introText1": "Büros und Unternehmensgebäude beherbergen Mitarbeiter mit unterschiedlichen Arbeitszeiten, hybriden Arbeitsmodellen und begrenzter Pausenzeit. Traditionelle Kantinen sind oft nur zu festen Zeiten geöffnet, wodurch Versorgungslücken am frühen Morgen, späten Abend oder bei Überstunden entstehen.",
@@ -3147,7 +3142,7 @@
     }
   },
   "schools": {
-    "hero": "NAF Vending Lösungen",
+    "hero":  "NAF Verkaufsautomaten-Lösungen",
     "heroTitle": "Schulen & Universitäten",
     "heroSubtitle": "Premium-automatisierte Lebensmittellösungen für die Gastronomie. Bedienen Sie Ihre Gäste rund um die Uhr ohne operative Komplexität.",
     "introText1": "Schulen und Universitäten versorgen täglich große Zahlen von Studierenden, Mitarbeitenden und Besuchern – oft mit unterschiedlichen Zeitplänen. Traditionelle Kantinen und Kioske sind zu Stoßzeiten häufig überfüllt und außerhalb fester Öffnungszeiten meist nicht verfügbar.",
@@ -3185,7 +3180,7 @@
     }
   },
   "seniorHomes": {
-    "hero": "NAF Vending Lösungen",
+    "hero":  "NAF Verkaufsautomaten-Lösungen",
     "heroTitle": "Seniorenheime",
     "heroSubtitle": "Premium-automatisierte Lebensmittellösungen für die Gastronomie. Bedienen Sie Ihre Gäste rund um die Uhr ohne operative Komplexität.",
     "introText1": "Seniorenheime und Einrichtungen für betreutes Wohnen benötigen zuverlässige, einfach zu bedienende Verpflegungslösungen für Bewohner, Besucher und Mitarbeitende. Der Zugang zu Mahlzeiten außerhalb fester Essenszeiten ist wichtig, während Einfachheit, Sicherheit und Vertrautheit im Vordergrund stehen.",
@@ -3225,7 +3220,7 @@
     }
   },
   "transportation": {
-    "hero": "NAF Vending Lösungen",
+    "hero": "NAF Verkaufsautomaten-Lösungen",
     "heroTitle": "Verkehrsknotenpunkte & Raststätten",
     "heroSubtitle": "Premium-automatisierte Lebensmittellösungen für die Gastronomie. Bedienen Sie Ihre Gäste rund um die Uhr ohne operative Komplexität.",
     "introText1": "Verkehrsknotenpunkte und Raststätten bedienen Reisende zu jeder Tages- und Nachtzeit. Die Nachfrage schwankt, Stoßzeiten sind oft unvorhersehbar, und klassische Gastronomieangebote sind außerhalb fester Öffnungszeiten häufig nicht verfügbar.",
@@ -3265,7 +3260,7 @@
     }
   },
   "hotels": {
-    "hero": "Naf Vending Lösungen",
+    "hero":  "NAF Verkaufsautomaten-Lösungen",
     "heroTitle": "Hotels & Resorts",
     "heroSubtitle": "Premium-automatisierte Verpflegungslösungen für die Hotellerie. Bieten Sie Ihren Gästen rund um die Uhr Service – ohne operative Komplexität.",
     "introText1": "Hotels und Resorts sind rund um die Uhr in Betrieb und bedienen Gäste mit unterschiedlichen Zeitplänen, Erwartungen und Bedürfnissen. Späte Anreisen, frühe Abreisen und Anfragen außerhalb der Öffnungszeiten führen häufig zu Versorgungslücken, in denen herkömmlicher Gastronomieservice nicht verfügbar oder ineffizient ist. Gleichzeitig steigen Personalkosten und betriebliche Komplexität.",
@@ -3305,6 +3300,7 @@
     }
   },
   "nafAI": {
+    "NAFVendingSolutions":"NAF Verkaufsautomaten-Lösungen",
     "heroTitle": "NAF KI",
     "heroSubtitle": "Intelligente Automatisierung zur Unterstützung des NAF-Ökosystems mit smarteren Abläufen und zukunftssicherer Architektur.",
     "featureOverviewTitle": "Funktionsübersicht",
@@ -3335,6 +3331,7 @@
     "answer3": "Nein. Es handelt sich um eine optionale Erweiterung innerhalb der NAF-Plattform."
   },
   "telemetryMonitoring": {
+    "NAFVendingSolutions":"NAF Verkaufsautomaten-Lösungen",
     "hero": "NAF KI",
     "heroTitle": "Telemetrie & Überwachung",
     "heroSubtitle": "Intelligente Automatisierung zur Unterstützung des NAF-Ökosystems mit smarteren Abläufen und zukunftssicherer Architektur.",
@@ -3366,6 +3363,7 @@
     "Faq3Answer": "Ja. Alarme und Statusaktualisierungen sind über die Überwachungsoberfläche verfügbar."
   },
   "payment": {
+    "NAFVendingSolutions":"NAF Verkaufsautomaten-Lösungen",
     "heroTitle": "Zahlung",
     "heroSubtitle": "Intelligente Automatisierung zur Unterstützung des NAF-Ökosystems mit smarteren Abläufen und zukunftssicherer Architektur.",
     "featureOverviewTitle": "Funktionsübersicht",
@@ -3396,7 +3394,7 @@
     "answer3": "Ja. Alle Transaktionen können über die NAF Cloud-Plattform eingesehen und verwaltet werden."
   },
   "cloudKitchen": {
-    "Nafsolutions": "NAF Verkaufsautomaten-Lösungen",
+    "NAFVendingSolutions":"NAF Verkaufsautomaten-Lösungen",
     "title": "Cloud-Küchen-System",
     "subtitle": "Intelligente Automatisierung zur Unterstützung des NAF-Ökosystems mit smarteren Abläufen und zukunftssicherer Architektur.",
     "complianceCards": {
@@ -3437,6 +3435,7 @@
     "faqSubtitle": "Alles, was Sie über das Cloud-Küchen-System wissen müssen"
   },
   "reuseReturn": {
+    "NAFVendingSolutions":"NAF Verkaufsautomaten-Lösungen",
     "heroTitle": "Reuse & Return Ökosystem",
     "heroSubtitle": "Intelligente Automatisierung zur Unterstützung des NAF-Ökosystems mit smarteren Abläufen und zukunftssicherer Architektur.",
     "featureOverviewTitle": "Funktionsübersicht",
@@ -3466,6 +3465,7 @@
     "faqSubtitle": "Alles, was Sie über das Mehrweg- & Rückgabesystem wissen müssen"
   },
   "softwareIntegrations": {
+    "NAFVendingSolutions":"NAF Verkaufsautomaten-Lösungen",
     "heroTitle": "Software-Integrationen",
     "heroSubtitle": "Intelligente Automatisierung zur Unterstützung des NAF-Ökosystems mit smarteren Abläufen und zukunftssicherer Architektur.",
     "featureOverviewTitle": "Funktionsübersicht",
