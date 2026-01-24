@@ -10,7 +10,7 @@ import { useTranslation } from 'react-i18next';
 import { Helmet } from 'react-helmet';
 import logoUrl from '../../assets/NAF-logo.png'; // Replace with actual logo URL
 import SoftwareHeroImg from '../../assets/Solutions/Real-time-sales-analytics.svg'; // Replace with actual logo URL
-//import SolutionProductForm from '../HomePage/solutionpages/SolutionProductForm';
+import SolutionProductForm from '../HomePage/solutionpages/SolutionProductForm';
 
 function NafCloud() {
     const { t } = useTranslation();
