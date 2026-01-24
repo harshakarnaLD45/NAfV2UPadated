@@ -14,6 +14,7 @@ import {
 import {
   ArrowDropDown,
 } from '@mui/icons-material';
+import { Helmet } from 'react-helmet';
 import { useTranslation } from 'react-i18next';
 import { useNavigate, useParams } from 'react-router-dom';
 import i18n from '../../../i18n';
@@ -87,6 +88,64 @@ function CloudKitchen() {
   return (
     <>
       <Box >
+
+        <Helmet htmlAttributes={{ lang: "de" }}>
+  {/* SEO Title */}
+  <title>
+    NAF Cloud Kitchen – Vernetzte Küchen & Verkaufsautomaten
+  </title>
+
+  {/* Canonical URL */}
+  <link
+    rel="canonical"
+    href="https://vendinaf.com/de/cloudKitchenPayments"
+  />
+
+  {/* Meta Description */}
+  <meta
+    name="description"
+    content="Das NAF Cloud Kitchen System verbindet Küchen, Verkaufsautomaten und digitale Bestellungen für effiziente, skalierbare Food-Operationen."
+  />
+
+  {/* Meta Keywords */}
+  <meta
+    name="keywords"
+    content="Cloud Kitchen System, Vending Cloud Kitchen, NAF Cloud Kitchen, Food Management Software, Küchen- und Automatenintegration, Multi-Standort Food Operations, digitale Food Distribution, zentrale Küchensteuerung"
+  />
+
+  {/* Robots */}
+  <meta name="robots" content="index, follow" />
+
+  {/* Open Graph */}
+  <meta
+    property="og:title"
+    content="NAF Cloud Kitchen – Digitale Food- & Automatenintegration"
+  />
+  <meta
+    property="og:description"
+    content="NAF Cloud Kitchen verbindet Küchen, Verkaufsautomaten und digitale Bestellsysteme für skalierbare Food-Operationen."
+  />
+  <meta
+    property="og:url"
+    content="https://vendinaf.com/de/cloudKitchenPayments"
+  />
+  <meta
+    property="og:type"
+    content="website"
+  />
+
+  {/* Twitter */}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta
+    name="twitter:title"
+    content="NAF Cloud Kitchen – Zentrale Food-Steuerung"
+  />
+  <meta
+    name="twitter:description"
+    content="Cloud Kitchen Software für die Integration von Küchen, Verkaufsautomaten und digitalen Bestellungen."
+  />
+</Helmet>
+
         {/* HERO SECTION */}
         <Box sx={{ mt: { xs: 10,sm:14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
 

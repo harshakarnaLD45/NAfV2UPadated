@@ -22,6 +22,8 @@ import { useTranslation } from 'react-i18next';
 import AnimateButton from "../../Components/CommonComponents/AnimateButton";
 import i18n from '../../i18n';
 // import emailjs from "@emailjs/browser";
+import { Helmet } from "react-helmet";
+
 
 const Support = () => {
     const navigate = useNavigate()
@@ -254,6 +256,7 @@ const Support = () => {
 
     return (
         <Box className="section-container" 
+        
             sx={{
                 minHeight: "100vh",
                 background: "#1D1D1F",
@@ -266,6 +269,53 @@ const Support = () => {
                 px: { xs: 2, md: 5 },
             }}
         >
+         {/* SEO + Meta Tags */}
+    <Helmet htmlAttributes={{ lang }}>
+      <title>
+        {t('support.seo.title') || 'NAF Support – Customer Help & Technical Assistance'}
+      </title>
+
+      <link
+        rel="canonical"
+        href={`https://vendinaf.com/${lang}/support`}
+      />
+
+      <meta
+        name="description"
+        content={"Kontaktieren Sie den NAF Support bei Fragen zu Verkaufsautomaten, Konten oder technischen Problemen. Schnelle und zuverlässige Unterstützung online."}
+      />
+
+      <meta
+        name="keywords"
+        content="NAF Support, Verkaufsautomaten Support, Kundenservice NAF, Hilfe Verkaufsautomaten, technischer Support Automaten, NAF Kontakt, Automaten Service, Störungsmeldung, NAF Hilfe, Support Anfrage
+"
+      />
+
+      <meta name="robots" content="index, follow" />
+
+      {/* Open Graph */}
+      <meta property="og:title" content="NAF Support – We’re Here to Help" />
+      <meta
+        property="og:description"
+        content="Contact NAF Support for fast assistance with vending machines, payments, accounts, and technical issues."
+      />
+      <meta
+        property="og:url"
+        content={`https://vendinaf.com/${lang}/support`}
+      />
+      <meta
+        property="og:type"
+        content="website"
+      />
+
+      {/* Twitter */}
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content="NAF Support – Customer Assistance" />
+      <meta
+        name="twitter:description"
+        content="Need help? Reach NAF Support for quick solutions to vending machine and account issues."
+      />
+    </Helmet>
 
 
             {/* Header */}

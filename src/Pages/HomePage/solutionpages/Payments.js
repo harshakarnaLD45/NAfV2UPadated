@@ -14,6 +14,7 @@ import {
 import {
   ArrowDropDown,
 } from '@mui/icons-material';
+import { Helmet } from 'react-helmet';
 import { useTranslation } from 'react-i18next';
 import { useNavigate, useParams } from 'react-router-dom';
 import AnimateButton from '../../../Components/CommonComponents/AnimateButton';
@@ -81,6 +82,64 @@ function Payments() {
   return (
     <>
       <Box>
+
+  <Helmet htmlAttributes={{ lang: "de" }}>
+  {/* SEO Title */}
+  <title>
+    NAF Payments – Bargeldlose & Scan-&-Pay-Zahlungen für Verkaufsautomaten
+  </title>
+
+  {/* Canonical URL */}
+  <link
+    rel="canonical"
+    href="https://vendinaf.com/de/payment"
+  />
+
+  {/* Meta Description */}
+  <meta
+    name="description"
+    content="NAF Payments ermöglicht sichere, bargeldlose und Scan-&-Pay-Zahlungen für Verkaufsautomaten mit zentraler Verwaltung und hoher Compliance."
+  />
+
+  {/* Meta Keywords */}
+  <meta
+    name="keywords"
+    content="Zahlungssystem Verkaufsautomaten, bargeldlose Zahlungen Automaten, NAF Payments, Scan & Pay Automaten, digitale Zahlungen Verkaufsautomaten, Mobile Payment Automaten, Vending Zahlungssystem, sichere Automatenzahlungen, Cloud Zahlungsmanagement"
+  />
+
+  {/* Robots */}
+  <meta name="robots" content="index, follow" />
+
+  {/* Open Graph */}
+  <meta
+    property="og:title"
+    content="NAF Payments – Bargeldlose Zahlungen für Verkaufsautomaten"
+  />
+  <meta
+    property="og:description"
+    content="Sichere, bargeldlose und Scan-&-Pay-Zahlungen für Verkaufsautomaten mit zentralem Cloud-Zahlungsmanagement."
+  />
+  <meta
+    property="og:url"
+    content="https://vendinaf.com/de/payment"
+  />
+  <meta
+    property="og:type"
+    content="website"
+  />
+
+  {/* Twitter */}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta
+    name="twitter:title"
+    content="NAF Payments – Bargeldlose Automatenzahlungen"
+  />
+  <meta
+    name="twitter:description"
+    content="NAF Payments bietet sichere Scan-&-Pay- und bargeldlose Zahlungslösungen für moderne Verkaufsautomaten."
+  />
+</Helmet>
+
         {/* HERO SECTION */}
         <Box sx={{ mt: { xs: 10,sm:14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
 

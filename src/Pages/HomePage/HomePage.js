@@ -46,7 +46,13 @@ const HomePage = () => {
         {/* Optimized Meta Description */}
         <meta
           name="description"
-          content="Discover NAF Germany's AI-powered vending machines for fresh, sustainable food solutions. From pizza to beer, optimize efficiency with smart technology. Partner with us today!"
+          content="NAF bietet intelligente, KI-gestützte Gourmet-Verkaufsautomaten mit frischen Speisen, Mehrwegsystemen, Cloud-Technologie und nachhaltiger Food-Automatisierung.
+"
+        />
+        {/*Meta Keywords}*/}
+        <meta name='keywords'
+           content='NAF Verkaufsautomaten, KI Verkaufsautomaten, smarte Food Automaten, Gourmet Verkaufsautomat, Pizza Automat, automatisierte Gastronomie, nachhaltige Verkaufsautomaten, Mehrwegsystem, Cloud Plattform für Automaten, Smart Gastronomie, Food Automatisierung, KI Food Technologie, Verkaufsautomaten Deutschland
+' 
         />
 
         {/* Meta Author and Robots */}
