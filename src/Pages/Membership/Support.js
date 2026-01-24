@@ -253,7 +253,7 @@ const Support = () => {
 
 
     return (
-        <Box
+        <Box className="section-container" 
             sx={{
                 minHeight: "100vh",
                 background: "#1D1D1F",
@@ -262,8 +262,8 @@ const Support = () => {
                 display: "flex",
                 flexDirection: "column",
                 alignItems: "center",
-                paddingTop: "200px",
-                px: { xs: 2, md: 10 },
+                paddingTop: "50px",
+                px: { xs: 2, md: 5 },
             }}
         >
 
@@ -617,7 +617,7 @@ const Support = () => {
 
 
 
-            <Box sx={{ mt: { xs: 13, sm: 13, md: 13, lg: 20, xl: 25 },}}>
+            <Box className="section-container" sx={{ p: 0 ,}}>
                 <Box
                     sx={{
                         width: "100%",
@@ -701,7 +701,7 @@ const Support = () => {
 
 
             {/* FAQ Section */}
-            <Box sx={{  mt: {xs: 13, sm: 13, md: 13, lg: 20, xl: 25 },  width: '100%' }}>
+            <Box className="section-container" sx={{ p: 0 ,  width: '100%' }}>
                 <Box sx={{ mb: { xs: 5, md: 7 }, textAlign: 'center' }}>
                     <Typography className="headings-h2" sx={{ color: '#fcfcfc' }}>
                         {t('transportation.faq.title')}

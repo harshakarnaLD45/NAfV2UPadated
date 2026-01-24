@@ -136,11 +136,12 @@ function NafAi() {
         </Box>
 
         {/*Feature Overview*/}
-        <Box sx={{
+        <Box className="section-container" sx={{ 
           display: 'flex',
           flexDirection: 'column',
+          
            mt: { xs: 8,sm:12,  md: '100px' },
-          p: { xs: 3, sm: 4, md: 4 },
+          // p: { xs: 3, sm: 4, md: 4 },
         }} >
           <Typography sx={{ color: '#fcfcfc' }} className='headings-h3'>
             {t("nafAI.featureOverviewTitle")}
@@ -154,12 +155,9 @@ function NafAi() {
           </Typography>
         </Box>
 
-        <Box sx=
-          {{
+          <Box className="section-container" sx={{ 
             display: 'flex',
             flexDirection: 'column',
-             mt: { xs: 8,sm:12,  md: '200px' },
-             p: { xs: 3, sm: 4, md: 4 },
 
           }} 
         >
@@ -235,11 +233,10 @@ function NafAi() {
           </Grid>
 
           {/*Benifits*/}
-          <Box sx={{
+          <Box className="section-container" sx={{ p: 0 ,
               display: 'flex', 
             flexDirection: 'column',
-            mt: { xs: 12,sm:18,  md: '200px' },
-            p: { xs: 1.5, sm: 2, md: 2 },
+            mb:0
           }} > 
             <Typography sx={{ color: '#fcfcfc', mb: 4 }} className='headings-h3' >
               {t("nafAI.benefitsTitle")}
@@ -316,11 +313,10 @@ function NafAi() {
           </Grid>
 
           {/* Industry compliance*/}
-          <Box sx={{
+          <Box className="section-container" sx={{ p: 0 ,
               display: 'flex', 
             flexDirection: 'column',
-             mt: { xs: 12,sm:18,  md: '200px' },
-            p: { xs: 1.5, sm: 2, md: 2 },
+            mb:0
           }} >
             <Typography sx={{ color: '#fcfcfc' }} className='headings-h3'>
               {t("nafAI.industryComplianceTitle")}
@@ -330,7 +326,7 @@ function NafAi() {
           </Box>
 
           {/* Cards Grid */}
-          <Box
+          <Box 
             sx={{
               mt: {xs:3,sm:4,md:6},
               display: 'grid',

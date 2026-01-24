@@ -177,7 +177,7 @@ export default function GourmetVendingMachine() {
       </Box>
 
       {/* Specifications Section */}
-      <Box sx={{ mt: 8, mb: 8 }}>
+      <Box className="section-container" sx={{ p: 0 }}>
         <Typography variant="h2" className='headings-h2' sx={{ color: '#fcfcfc', mb: 2, textAlign: 'center' }}>
           {t('products.gourmetMachine.specifications.title')}
         </Typography>
@@ -305,7 +305,7 @@ export default function GourmetVendingMachine() {
       </Box>
 
       {/* Installation Requirements Section */}
-      <Box sx={{ mt: 10, mb: 8, width: '100%' }}>
+      <Box className="section-container" sx={{ p: 0 , width: '100%' }}>
 
 
         <Box sx={{
@@ -341,7 +341,7 @@ export default function GourmetVendingMachine() {
                   t('products.gourmetMachine.installation.requirement5')
                 ].map((item, index) => (
                   <ListItem key={index} sx={{  display: 'flex',  alignItems: { xs:'center', md: 'flex-start'}, p:0 }}>
-                    <Box sx={{ maxWidth: '24px', mr: 2 ,  display: 'flex',  alignItems: 'center' ,width:'auto'}}>
+                    <Box sx={{ maxWidth: {xs:'18px',md:'24px'}, mr: 2 ,  display: 'flex',  alignItems: 'center' ,width:'auto'}}>
                       <svg width="100%" height="100%" viewBox="0 0 21 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <circle cx="10" cy="10" r="9.5" fill="#161616" stroke="#7FEE64" />
                         <path d="M5 10L8.5 13.5L15 7" stroke="#7FEE64" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
@@ -392,7 +392,7 @@ export default function GourmetVendingMachine() {
       </Box>
 
       {/* Features & Benefits Section */}
-      <Box sx={{ mt: { sm: 8, md: 18 }, mb: 8, width: '100%' }}>
+      <Box className="section-container" sx={{ p: 0 , mb:{ xs:'150px' ,md:"270px"}, width: '100%' }}>
         <Typography
 
           className="headings-h3"
@@ -404,7 +404,7 @@ export default function GourmetVendingMachine() {
           {t('products.gourmetMachine.features.title')}
         </Typography>
 
-        <Grid container rowSpacing={8} columnSpacing={2}>
+        <Grid container rowSpacing={{xs: 8, sm: 8, md: 10, lg: 11}} columnSpacing={2.5}>
           {[
             {
               icon: (
@@ -630,7 +630,7 @@ export default function GourmetVendingMachine() {
       </Box>
 
       {/* Accessories & Add-ons Section */}
-      <Box sx={{ mt: 18, mb: 8, width: '100%' }}>
+      <Box className="section-container" sx={{ p: 0 , width: '100%' }}>
         <Box sx={{ mb: 4 }}>
           <Typography className='headings-h3' sx={{ color: '#fcfcfc', mb: 1, textAlign: 'center' }}>
             {t('products.gourmetMachine.accessories.title')}
@@ -728,7 +728,7 @@ export default function GourmetVendingMachine() {
           ))}
         </Grid>
       </Box>
-      <Box sx={{ mt: 18, mb: 8, px: { xs: 0, md: 2 }, width: '100%', boxSizing: 'border-box' }}>
+      <Box className="section-container" sx={{ p: 0 , width: '100%', boxSizing: 'border-box' }}>
         <Box sx={{ mb: { xs: 3, md: 4 }, textAlign: 'center' }}>
           <Typography variant="h2" className='headings-h2' sx={{ color: '#fcfcfc', mb: 2, textAlign: 'center' }}>
             {t('products.gourmetMachine.pricing.title')}
@@ -978,7 +978,7 @@ export default function GourmetVendingMachine() {
       {/* Seasonal, CTA & FAQ */}
       <Box
         sx={{
-          mt: { xs: 12, md: 18 },
+          mt: { xs: 10, md: 13 },
           width: '100%',
           boxSizing: 'border-box',
           display: 'flex',
@@ -1166,7 +1166,7 @@ export default function GourmetVendingMachine() {
           justifyContent: 'space-between',
           maxWidth: { xs: "95%", md: 810, lg: 910, xl: 1130 },
           mx: 'auto',
-          mt: 10,
+          mt: { xs: 5, md: 10 },
           gap: { xs: 3, md: 4 },
           textAlign: { xs: 'center', md: 'left' },
         }}
@@ -1193,7 +1193,7 @@ export default function GourmetVendingMachine() {
 
 
       {/* FAQ Section */}
-      <Box sx={{ mt: { xs: 10, md: 12 }, py: { xs: 6, md: 8 }, width: '100%' }}>
+      <Box className="section-container" sx={{ p: 0 , width: '100%' }}>
         <Box sx={{ mb: { xs: 5, md: 7 }, textAlign: 'center' }}>
           <Typography className="headings-h2" sx={{ color: '#fcfcfc' }}>
             {t('products.gourmetMachine.faq.title')}
