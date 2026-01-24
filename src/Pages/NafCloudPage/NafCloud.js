@@ -133,9 +133,9 @@ function NafCloud() {
 
             <Specifications />
             <ExpertiseSection />
-             <ReadySection /> 
+             <ReadySection />
             <Box sx={{ mt: { xs: 8, md: 25 }, mb: 8 }} id="contact"></Box>
-            {/* <SolutionProductForm/> */}
+            <SolutionProductForm/>
                 
         <Box/>
         </div>
