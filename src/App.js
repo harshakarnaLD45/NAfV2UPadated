@@ -1,8 +1,10 @@
 import React, { useState, useEffect, useRef, Suspense } from 'react';
 import { BrowserRouter, Routes, Route, Navigate, useNavigate, useParams, useLocation } from 'react-router-dom';
-import { NavigationProvider } from './Preload/NavigationProvider';
+import { NavigationProvider , useNavigation } from './Preload/NavigationProvider';
 import { useTranslation } from 'react-i18next';
 import './App.css';
+
+import CookieConsent from "react-cookie-consent";
 import Header from './Components/HeaderComponent/Header';
 import Footer from './Components/FooterComponent/Footer';
 import PreloadLinkHandler from './Preload/PreLoadLinkHandler';
@@ -27,7 +29,7 @@ import OfficesPage from './Pages/HomePage/whowepages/OfficesPage';
 //home page solution section subpages
 // import NafCloud from './Pages/SoftwarePage/SoftwarePage';
 import NafAi from './Pages/HomePage/solutionpages/Solutions-NafAiPage';
-import Telemetry  from './Pages/HomePage/solutionpages/Telemetry';
+import Telemetry from './Pages/HomePage/solutionpages/Telemetry';
 import Payment from './Pages/HomePage/solutionpages/Payments';
 import ReuseReturn from './Pages/HomePage/solutionpages/ReuseReturnPage';
 import CloudKitchen from './Pages/HomePage/solutionpages/CloudKitchen';
@@ -60,17 +62,44 @@ const Dashboard = React.lazy(() => import('./Pages/Membership/DashboardPage'));
 const PaymentPage = React.lazy(() => import('./Pages/Membership/PaymentPage'));
 
 
-// const preloadHeavyPages = () => {
-//   import('./Pages/MachinesPage/MachinesPage');      // Vending Machine
-//   import('./Pages/SolutionsPage/SolutionsPage');      // Software
-//   import('./Pages/Company/Menu/Menu');              // Food Menu
-//   import('./Pages/Company/AboutPage/AboutPage');    // Discover NAF
-// };
+const preloadHeavyPages = () => {
+  import('./Pages/MachinesPage/AutomatsPage');      // Vending Machine
+  import('./Pages/NafCloudPage/NafCloud');      // NafCloud
+  import('./Pages/Company/Menu/Menu');              // Food Menu
+  import('./Pages/Company/AboutPage/AboutPage');    // Discover NAF
+};
 
 const LanguageWrapper = React.memo(() => {
   const navigate = useNavigate();
   const { lang } = useParams();
   const { i18n, t } = useTranslation();
+  const preloaderRef = useRef();
+  const { setLoading } = useNavigation();
+  const location = useLocation();
+
+
+  useEffect(() => {
+    preloadHeavyPages(); // Preload heavy pages in background
+  }, []);
+
+  useEffect(() => {
+    if (!preloaderRef.current) return;
+    preloaderRef.current.style.opacity = "1";
+    preloaderRef.current.style.pointerEvents = "all";
+    setLoading(true);
+
+    const timer = setTimeout(() => {
+      preloaderRef.current.style.transition = "opacity 0.3s ease";
+      preloaderRef.current.style.opacity = "0";
+      preloaderRef.current.style.pointerEvents = "none";
+      setLoading(false);
+    }, 50);
+
+    return () => clearTimeout(timer);
+  }, [location, setLoading]);
+
+
+
 
   useEffect(() => {
     const supported = ['de', 'en', 'fr', 'es', 'pl'];
@@ -79,40 +108,66 @@ const LanguageWrapper = React.memo(() => {
 
   return (
     <>
+
+      <div ref={preloaderRef} className="preloader-wrapper">
+        <Preloader />
+      </div>
+
+
       <Header />
+
+
+      <CookieConsent
+        location="bottom"
+        enableDeclineButton
+        buttonText={t("Header.accept")}
+        declineButtonText={t("Header.reject")}
+        containerClasses="cookie-container"
+        contentClasses="cookie-content"
+        buttonClasses="cookie-accept-button"
+        declineButtonClasses="cookie-decline-button"
+      >
+        <div className="cookie-text bodyMediumText2" style={{ color: '#FCFCFC' }}>
+          {t("Header.cookieMessage")}&nbsp;
+          <a onClick={() => navigate(`/${lang}/privacy-policy`)} style={{ color: '#FCFCFC' }} className="cookie-link bodyMediumText2">
+            {t("Header.privacyPolicy")}
+          </a>
+        </div>
+      </CookieConsent>
+
 
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="hotelsresorts" element={<HotelPage />} />
-        <Route path="campgrounds" element={<CampGrounds/>}/>
-        <Route path="schools-universities" element={<Schools/>}/>
-        <Route path="factories" element={<FactoryPage/>}/>
-        <Route path="clinics" element={<ClinicsPage/>}/>
-        <Route path="municipalities" element={<CitiesPage/>}/>
-        <Route path="senior-homes" element={<SeniorHomes/>}/>
-        <Route path="transportation" element={<Transpotationpage/>}/>
-        <Route path='events-festivals' element={<EventsPage/>}/>
-        <Route path='offices' element={<OfficesPage/>}/>
+        <Route path="campgrounds" element={<CampGrounds />} />
+        <Route path="schools-universities" element={<Schools />} />
+        <Route path="factories" element={<FactoryPage />} />
+        <Route path="clinics" element={<ClinicsPage />} />
+        <Route path="municipalities" element={<CitiesPage />} />
+        <Route path="senior-homes" element={<SeniorHomes />} />
+        <Route path="transportation" element={<Transpotationpage />} />
+        <Route path='events-festivals' element={<EventsPage />} />
+        <Route path='offices' element={<OfficesPage />} />
 
 
-        <Route path="nafai" element={<NafAi/>}/>
-        <Route path="telemetry-monitoring" element={<Telemetry />}/>
-        <Route path="payment" element={<Payment />}/>
-        <Route path="reuse-return" element={<ReuseReturn/>}/>
-        <Route path="cloudKitchenPayments" element={<CloudKitchen/>}/>
-        <Route path='software-integration' element={<SoftwareIntegrationPage/>}/>
+        <Route path="nafai" element={<NafAi />} />
+        <Route path="telemetry-monitoring" element={<Telemetry />} />
+        <Route path="payment" element={<Payment />} />
+        <Route path="reuse-return" element={<ReuseReturn />} />
+        <Route path="cloudKitchenPayments" element={<CloudKitchen />} />
+        <Route path='software-integration' element={<SoftwareIntegrationPage />} />
 
         <Route path="Automats" element={<AutomatsPage />} />
         {/* <Route path="maintaince" element={<MantaincePage />} / > */}
         <Route path="products/gourmetVendingMachine" element={<GourmetVendingMachine />} />
         <Route path="products/softIceVendingMachine" element={<SoftIceVendingMachine />} />
         <Route path="products/pizzaVendingMachine" element={<PizzaVendingMachine />} />
-        <Route path="Nafcloud" element={<NAFCloud/>} />
+        <Route path="Nafcloud" element={<NAFCloud />} />
         <Route path="company/about" element={<AboutPage />} />
         <Route path="company/menu" element={<Menu />} />
         <Route path="contact" element={<ContactPage />} />
         <Route path="membership" element={<Membership />} />
-        <Route path="support" element={<Support/>} />
+        <Route path="support" element={<Support />} />
         <Route path="/login" element={<Membership />} />
         <Route path="/dashboard" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
         <Route path="/payment/:machineNumber/:amount" element={<PaymentPage />} />
@@ -138,7 +193,7 @@ function App() {
       <BrowserRouter>
         <CustomCursor />
         <PreloadLinkHandler>
-          {/* Single Suspense boundary wrapping everything */}
+
           <Suspense fallback={<Preloader />}>
             <Routes>
               <Route path="/" element={<Navigate to="/de" />} />

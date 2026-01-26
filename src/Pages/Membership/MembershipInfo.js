@@ -191,7 +191,7 @@ const MembersNafinfo = () => {
             <Box className="section-container"
                 sx={{
                     width: "100%", p: 0,
-                     pb: { xs: 1, sm:0,md:8 ,lg:4  } 
+                    pb: { xs: 1, sm: 0, md: 8, lg: 8 ,xl:8}
                 }}
             >
                 {/* Header */}
@@ -289,169 +289,167 @@ const MembersNafinfo = () => {
             <Box className="section-container" sx={{
                 p: 0,
                 width: "100%",
-
             }}>
-                <Box>
-                    <Box>
-                        <Box sx={{
-                            display: "flex",
-                            gap: { xs: 4, md: 4 },
-                            justifyContent: 'space-between',
-                            flexDirection: { xs: "column", lg: "row" },
-                        }}>
-                            {/* LEFT CONTENT */}
-                            <Box sx={{ width: { xs: '100%', lg: '45%' } }}>
-                                <Typography className="bodyRegularText3"
-                                    sx={{
-                                        color: "#7FEE64",
-                                        mb: 2,
-                                    }}
-                                >
-                                    {t('membershipinfo.membershipSectionLabel')}
-                                </Typography>
 
-                                <Typography className="headings-h2"
-                                    sx={{
-                                        color: "#FCFCFC",
-                                        mb: 1,
-                                        fontSize: { xs: "28px", sm: "36px", md: "44px" },
-                                    }}
-                                >
-                                    {t('membershipinfo.membershipBenefitsTitle')}
-                                </Typography>
+                <Box sx={{
+                    display: "flex",
+                    gap: { xs: 4, md: 4 },
+                    justifyContent: 'space-between',
+                    flexDirection: { xs: "column", lg: "row" },
+                }}>
+                    {/* LEFT CONTENT */}
+                    <Box sx={{ width: { xs: '100%', lg: '45%' } }}>
+                        <Typography className="bodyRegularText3"
+                            sx={{
+                                color: "#7FEE64",
+                                mb: 2,
+                            }}
+                        >
+                            {t('membershipinfo.membershipSectionLabel')}
+                        </Typography>
 
-                                <Typography className="bodyRegularText3"
-                                    sx={{
-                                        color: "#C2C2C4",
+                        <Typography className="headings-h2"
+                            sx={{
+                                color: "#FCFCFC",
+                                mb: 1,
+                                fontSize: { xs: "28px", sm: "36px", md: "44px" },
+                            }}
+                        >
+                            {t('membershipinfo.membershipBenefitsTitle')}
+                        </Typography>
 
-                                    }}
-                                >
-                                    {t('membershipinfo.membershipBenefitsDesc')}
-                                </Typography>
-                            </Box>
+                        <Typography className="bodyRegularText3"
+                            sx={{
+                                color: "#C2C2C4",
 
-                            {/* RIGHT CARDS */}
-                            <Box sx={{
-                                display: "flex",
-                                width: { xs: '100%', lg: '45%' },
-                                gap: 1,
-                                justifyContent: { xs: 'flex-start', lg: 'flex-end' },
-                                flexDirection: { xs: 'column', sm: 'row' },
-                            }}>
-                                <Box sx={{ width: { xs: "100%", sm: "50%", lg: "100%" } }} >
-                                    {benefits.map((item, index) => (
-                                        <Box flex={1} key={index} sx={{ mb: 1, }}>
-                                            <Box
+                            }}
+                        >
+                            {t('membershipinfo.membershipBenefitsDesc')}
+                        </Typography>
+                    </Box>
+
+                    {/* RIGHT CARDS */}
+                    <Box sx={{
+                        display: "flex",
+                        width: { xs: '100%', lg: '45%' },
+                        gap: 1,
+                        justifyContent: { xs: 'flex-start', lg: 'flex-end' },
+                        flexDirection: { xs: 'column', sm: 'row' },
+                    }}>
+                        <Box sx={{ width: { xs: "100%", sm: "50%", lg: "100%" } }} >
+                            {benefits.map((item, index) => (
+                                <Box flex={1} key={index} sx={{ mb: 1, }}>
+                                    <Box
+                                        sx={{
+                                            height: "100%",
+                                            display: "flex",
+                                            flexDirection: "column",
+                                            justifyContent: "space-between",
+                                            background:
+                                                "linear-gradient(180deg, #151515 0%, #0f0f0f 100%)",
+                                            border: "1px solid #2a2a2a",
+                                            borderRadius: "20px",
+                                            minHeight: { xs: '160px', md: '200px' },
+                                            p: { xs: 3, md: 4 },
+
+                                        }}
+                                    >
+                                        {/* Icon */}
+                                        <Box
+                                            sx={{
+                                                width: 48,
+                                                height: 48,
+                                                borderRadius: "50%",
+
+                                                display: "flex",
+                                                alignItems: "center",
+                                                justifyContent: "center",
+                                                mb: 3,
+                                                color: "#000",
+                                            }}
+                                        >
+                                            {item.icon}
+                                        </Box>
+                                        <Box>
+                                            {/* Text */}
+                                            <Typography className="bodyRegularText3"
                                                 sx={{
-                                                    height: "100%",
-                                                    display: "flex",
-                                                    flexDirection: "column",
-                                                    justifyContent: "space-between",
-                                                    background:
-                                                        "linear-gradient(180deg, #151515 0%, #0f0f0f 100%)",
-                                                    border: "1px solid #2a2a2a",
-                                                    borderRadius: "20px",
-                                                    minHeight: { xs: '160px', md: '200px' },
-                                                    p: { xs: 3, md: 4 },
-
+                                                    color: "#FCFCFC",
+                                                    mb: 1,
                                                 }}
                                             >
-                                                {/* Icon */}
-                                                <Box
-                                                    sx={{
-                                                        width: 48,
-                                                        height: 48,
-                                                        borderRadius: "50%",
-
-                                                        display: "flex",
-                                                        alignItems: "center",
-                                                        justifyContent: "center",
-                                                        mb: 3,
-                                                        color: "#000",
-                                                    }}
-                                                >
-                                                    {item.icon}
-                                                </Box>
-                                                <Box>
-                                                    {/* Text */}
-                                                    <Typography className="bodyRegularText3"
-                                                        sx={{
-                                                            color: "#FCFCFC",
-                                                            mb: 1,
-                                                        }}
-                                                    >
-                                                        {item.text}
-                                                    </Typography>
+                                                {item.text}
+                                            </Typography>
 
 
-                                                </Box>
-
-                                            </Box>
                                         </Box>
-                                    ))}
 
-
-
+                                    </Box>
                                 </Box>
-                                <Box sx={{ width: { xs: "100%", sm: "50%", lg: "100%" }, pt: { xs: 0, sm: 10 } }} >
-                                    {benefits2.map((item, index) => (
-                                        <Box flex={1} key={index} sx={{ mb: 2, minheight: '550px', }}>
-                                            <Box
-                                                sx={{
-                                                    height: "100%",
-                                                    display: "flex",
-                                                    flexDirection: "column",
-                                                    justifyContent: "space-between",
-                                                    background: "linear-gradient(180deg, #151515 0%, #0f0f0f 100%)",
-                                                    border: "1px solid #2a2a2a",
-                                                    borderRadius: "20px",
-                                                    p: { xs: 3, md: 3 },
-                                                    minHeight: { xs: '160px', md: '200px' },
-
-                                                }}
-                                            >
-                                                {/* Icon */}
-                                                <Box
-                                                    sx={{
-                                                        width: 48,
-                                                        height: 48,
-                                                        borderRadius: "50%",
-
-                                                        display: "flex",
-                                                        alignItems: "center",
-                                                        justifyContent: "center",
-                                                        mb: 3,
-                                                        color: "#000",
-                                                    }}
-                                                >
-                                                    {item.icon}
-                                                </Box>
-                                                <Box>
-                                                    {/* Text */}
-                                                    <p className="bodyRegularText3"
-                                                        sx={{
-                                                            color: "#FCFCFC",
-                                                            mb: 1,
-                                                        }}
-                                                    >
-                                                        {item.text}
-                                                    </p>
-
-
-                                                </Box>
-
-                                            </Box>
-                                        </Box>
-                                    ))}
+                            ))}
 
 
 
-                                </Box>
-
-                            </Box>
                         </Box>
+                        <Box sx={{ width: { xs: "100%", sm: "50%", lg: "100%" }, pt: { xs: 0, sm: 10 } }} >
+                            {benefits2.map((item, index) => (
+                                <Box flex={1} key={index} sx={{ mb: 2, minheight: '550px', }}>
+                                    <Box
+                                        sx={{
+                                            height: "100%",
+                                            display: "flex",
+                                            flexDirection: "column",
+                                            justifyContent: "space-between",
+                                            background: "linear-gradient(180deg, #151515 0%, #0f0f0f 100%)",
+                                            border: "1px solid #2a2a2a",
+                                            borderRadius: "20px",
+                                            p: { xs: 3, md: 3 },
+                                            minHeight: { xs: '160px', md: '200px' },
+
+                                        }}
+                                    >
+                                        {/* Icon */}
+                                        <Box
+                                            sx={{
+                                                width: 48,
+                                                height: 48,
+                                                borderRadius: "50%",
+
+                                                display: "flex",
+                                                alignItems: "center",
+                                                justifyContent: "center",
+                                                mb: 3,
+                                                color: "#000",
+                                            }}
+                                        >
+                                            {item.icon}
+                                        </Box>
+                                        <Box>
+                                            {/* Text */}
+                                            <p className="bodyRegularText3"
+                                                sx={{
+                                                    color: "#FCFCFC",
+                                                    mb: 1,
+                                                }}
+                                            >
+                                                {item.text}
+                                            </p>
+
+
+                                        </Box>
+
+                                    </Box>
+                                </Box>
+                            ))}
+
+
+
+                        </Box>
+
                     </Box>
                 </Box>
+
+
 
             </Box>
 
@@ -558,7 +556,7 @@ const MembersNafinfo = () => {
                 p: 0,
                 width: "100%", height: "auto",
                 boxSizing: "border-box",
-                pb: { xs: 1, sm:6  } 
+                pb: { xs: 1, sm: 6 }
             }}
             >
                 {/* TOP SECTION */}
