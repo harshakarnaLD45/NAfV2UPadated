@@ -332,7 +332,11 @@ function ContactPage() {
                 {/* Optimized Meta Description */}
                 <meta
                     name="description"
-                    content="Get in touch with NAF Germany for AI-powered vending machines and sustainable solutions. Contact us for partnerships, leasing, or support in Freiberg and beyond. Reach out today!"
+                    content="Buchen Sie eine Demo oder kontaktieren Sie NAF, um innovative Verkaufsautomatenlösungen kennenzulernen. Sprechen Sie mit unserem Team für Beratung, Vertrieb und Support."
+                />
+
+                <meta name='keywords'
+               content='Demo buchen Verkaufsautomat, NAF Kontakt, Automatenlösungen Demo, Smart Vending Beratung, Verkaufsautomat Anfrage, NAF Vertrieb, Vending System Demo'
                 />
 
                 {/* Meta Author and Robots */}
@@ -340,7 +344,7 @@ function ContactPage() {
                 <meta name="robots" content="index, follow" />
 
                 {/* HTML Lang */}
-                <html lang="en" />
+                <html lang="de" />
 
                 {/* Open Graph Tags for Social Sharing */}
                 <meta property="og:title" content="Contact NAF Germany: AI Vending Machine Solutions" />

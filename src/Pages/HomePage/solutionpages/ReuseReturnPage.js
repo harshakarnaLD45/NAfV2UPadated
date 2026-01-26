@@ -14,6 +14,7 @@ import {
 import {
   ArrowDropDown,
 } from '@mui/icons-material';
+import { Helmet } from "react-helmet";
 import { useTranslation } from 'react-i18next';
 import { useNavigate, useParams } from 'react-router-dom';
 import i18n from '../../../i18n';
@@ -87,9 +88,44 @@ function ReuseRetunPage() {
   return (
     <>
       <Box>
+       <Helmet htmlAttributes={{ lang: "de" }}>
+  <title>Reuse & Return – Nachhaltiges Mehrwegsystem | NAF</title>
+
+  <meta
+    name="description"
+    content="Das NAF Reuse & Return Ökosystem ermöglicht nachhaltiges Vending mit Mehrwegverpackungen, digitaler Rückverfolgung und zirkulären Nutzungskonzepten."
+  />
+
+  <meta name='keywords'
+    content='Reuse Return Ökosystem, nachhaltige Verkaufsautomaten, Mehrwegverpackungen Automaten, Kreislaufwirtschaft Vending, NAF Mehrwegsystem, Rückgabeautomaten, nachhaltige Food Automaten, digitale Rückverfolgung, Zero Waste Vending' />
+
+  <link
+    rel="canonical"
+    href="https://vendinaf.com/de/reuse-return"
+  />
+
+  <meta name="robots" content="index, follow" />
+
+  {/* Open Graph */}
+  <meta property="og:title" content="Reuse & Return – Nachhaltiges Mehrwegsystem | NAF" />
+  <meta
+    property="og:description"
+    content="Erfahren Sie, wie das Reuse- & Return-System von NAF nachhaltige Wiederverwendung und Rückgabe ermöglicht."
+  />
+  <meta property="og:url" content="https://vendinaf.com/de/reuse-return" />
+  <meta property="og:type" content="website" />
+
+  {/* Twitter */}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Reuse & Return – Nachhaltiges Mehrwegsystem | NAF" />
+  <meta
+    name="twitter:description"
+    content="Nachhaltige Reuse- & Return-Lösungen von NAF für moderne Versorgungssysteme."
+  />
+</Helmet>
         {/* HERO SECTION */}
         <Box sx={{ mt: {xs: 10,sm:14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
-
+         
           <Box
             sx={{
               width: '100%',

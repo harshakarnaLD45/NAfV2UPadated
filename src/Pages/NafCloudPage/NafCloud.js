@@ -28,20 +28,23 @@ function NafCloud() {
                 {/* <title>NAF Germany: AI Vending Software & Cloud Management</title> */}
 
                 {/* Canonical URL */}
-                <link rel="canonical" href="https://vendinaf.com/en/software" />
+                <link rel="canonical" href="https://vendinaf.com/en/solutions" />
 
                 {/* Optimized Meta Description */}
                 <meta
                     name="description"
-                    content="Unlock NAF Germany's AI vending software for real-time analytics, cloud management with AWS and NAYAX, RFID integration, and energy-efficient telemetry. Optimize your vending network sustainably – explore now!"
+                    content="Das NAF Cloud-System ist eine intelligente Vending-Plattform mit Echtzeit-Analysen, Bestandsverwaltung, Fernüberwachung und sicherem Cloud-Betrieb."
                 />
+                <meta name='keywords'
+                content='NAF Cloud-System, Vending Software, intelligente Verkaufsautomaten, Verkaufsautomaten Management, Echtzeit Verkaufsanalysen, Bestandsverwaltung Automaten, Fernüberwachung Automaten, Cloud Vending Plattform, CRM Vending, automatisierte Steuerberichte'
+             />
 
                 {/* Meta Author and Robots */}
                 <meta name="author" content="NAF Vending" />
                 <meta name="robots" content="index, follow" />
 
                 {/* HTML Lang */}
-                <html lang="en" />
+                <html lang="de" />
 
                 {/* Open Graph Tags for Social Sharing */}
                 <meta property="og:title" content="NAF Germany: AI Vending Software & Cloud Management" />

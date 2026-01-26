@@ -14,6 +14,7 @@ import {
 import {
   ArrowDropDown,
 } from '@mui/icons-material';
+import { Helmet } from 'react-helmet';
 import { useTranslation } from 'react-i18next';
 import { useNavigate, useParams } from 'react-router-dom';
 import AnimateButton from '../../../Components/CommonComponents/AnimateButton';
@@ -78,6 +79,65 @@ function Telemetry() {
   return (
     <>
       <Box>
+
+          <Helmet htmlAttributes={{ lang: "de" }}>
+  {/* SEO Title */}
+  <title>
+    NAF Telemetrie & Monitoring – Echtzeit-Überwachung von Verkaufsautomaten
+  </title>
+
+  {/* Canonical URL */}
+  <link
+    rel="canonical"
+    href="https://vendinaf.com/de/telemetry-monitoring"
+  />
+
+  {/* Meta Description */}
+  <meta
+    name="description"
+    content="NAF Telemetrie & Monitoring bietet Echtzeit-Transparenz über Status, Leistung und Zustand von Verkaufsautomaten für zuverlässige und effiziente Abläufe."
+  />
+
+  {/* Meta Keywords */}
+  <meta
+    name="keywords"
+    content="Telemetrie Verkaufsautomaten, Verkaufsautomaten Monitoring, NAF Telemetrie, Echtzeit Automatenüberwachung, Fernüberwachung Verkaufsautomaten, Automaten Statusüberwachung, Vending Monitoring Software, Cloud Telemetrie Automaten, Verkaufsautomaten Analyse"
+  />
+
+  {/* Robots */}
+  <meta name="robots" content="index, follow" />
+
+  {/* Open Graph */}
+  <meta
+    property="og:title"
+    content="NAF Telemetrie & Monitoring – Echtzeit-Überwachung von Verkaufsautomaten"
+  />
+  <meta
+    property="og:description"
+    content="Echtzeit-Monitoring für Verkaufsautomaten: Status, Leistung und Zustand zentral überwachen mit NAF Telemetrie."
+  />
+  <meta
+    property="og:url"
+    content="https://vendinaf.com/de/telemetry-monitoring"
+  />
+  <meta
+    property="og:type"
+    content="website"
+  />
+
+  {/* Twitter */}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta
+    name="twitter:title"
+    content="NAF Telemetrie & Monitoring – Verkaufsautomaten in Echtzeit"
+  />
+  <meta
+    name="twitter:description"
+    content="NAF Telemetrie ermöglicht die Echtzeit-Überwachung von Verkaufsautomaten für effiziente und sichere Abläufe."
+  />
+</Helmet>
+
+
         {/* HERO SECTION */}
         <Box sx={{ mt: {xs: 10,sm:14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
 

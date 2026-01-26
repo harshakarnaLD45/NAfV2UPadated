@@ -179,14 +179,19 @@ const AutomatsPage = () => {
     <Box>
       <Helmet>
         <title>NAF : AI-Powered Vending Machines & Solutions</title>
-        <link rel="canonical" href="https://vendinaf.com/en/machine" />
+        <link rel="canonical" href="https://vendinaf.com/en/Automats" />
         <meta
           name="description"
-          content="Explore NAF Germany's range of AI-powered vending machines, including pizza, beer, and sustainable return systems. Discover smart, eco-friendly solutions for hotels, events, and more. Partner or lease today!"
+          content="Hochleistungs-Verkaufsautomaten von NAF Germany: Gourmet-, Pizza-, Snack- und Rückgabeautomaten mit KI-Technologie, flexibler Finanzierung und individueller Anpassung."
         />
+
+        <meta name='keywords'
+        content='Verkaufsautomaten, Food Automaten, Pizza Automat, Gourmet Automat, KI Verkaufsautomaten, smarte Automaten, Vending Maschinen Deutschland, Mehrweg Rückgabeautomat, nachhaltige Automaten, Automaten Leasing, Automaten kaufen'
+         />
+
         <meta name="author" content="NAF Vending" />
         <meta name="robots" content="index, follow" />
-        <html lang="en" />
+        <html lang="de" />
         
         <meta property="og:title" content="NAF Germany: AI-Powered Vending Machines & Solutions" />
         <meta

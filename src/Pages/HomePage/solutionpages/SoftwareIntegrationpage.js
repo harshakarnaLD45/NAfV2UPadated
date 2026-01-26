@@ -14,6 +14,7 @@ import {
 import {
   ArrowDropDown,
 } from '@mui/icons-material';
+import { Helmet } from 'react-helmet';
 import { useTranslation } from 'react-i18next';
 import { useNavigate, useParams } from 'react-router-dom';
 import i18n from '../../../i18n';
@@ -88,6 +89,63 @@ function SoftwareIntegrationPage() {
   return (
     <>
       <Box>
+        <Helmet htmlAttributes={{ lang: "de" }}>
+  {/* SEO Title */}
+  <title>
+    NAF Software Integrationen – ERP & API-Anbindung für Verkaufsautomaten
+  </title>
+
+  {/* Canonical URL */}
+  <link
+    rel="canonical"
+    href="https://vendinaf.com/de/software-integration"
+  />
+
+  {/* Meta Description */}
+  <meta
+    name="description"
+    content="NAF Software Integrationen verbinden Verkaufsautomaten mit ERP-, Zahlungs- und Enterprise-Systemen über sichere APIs für effiziente Abläufe."
+  />
+
+  {/* Meta Keywords */}
+  <meta
+    name="keywords"
+    content="Software Integrationen Verkaufsautomaten, NAF Integrationen, ERP Integration Automaten, Vending API, Zahlungsanbieter Integration Automaten, Enterprise Vending Software, Datenintegration Automaten, sichere APIs Vending"
+  />
+
+  {/* Robots */}
+  <meta name="robots" content="index, follow" />
+
+  {/* Open Graph */}
+  <meta
+    property="og:title"
+    content="NAF Software Integrationen – Sichere API-Anbindung"
+  />
+  <meta
+    property="og:description"
+    content="Sichere API-Integrationen für die Anbindung von Verkaufsautomaten an ERP-, Zahlungs- und Enterprise-Systeme."
+  />
+  <meta
+    property="og:url"
+    content="https://vendinaf.com/de/software-integration"
+  />
+  <meta
+    property="og:type"
+    content="website"
+  />
+
+  {/* Twitter */}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta
+    name="twitter:title"
+    content="NAF Software Integrationen – Vending APIs"
+  />
+  <meta
+    name="twitter:description"
+    content="ERP-, Zahlungs- und Enterprise-Integrationen für Verkaufsautomaten über sichere Vending APIs."
+  />
+</Helmet>
+
         {/* HERO SECTION */}
         <Box sx={{ mt: {xs: 10,sm:14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
 

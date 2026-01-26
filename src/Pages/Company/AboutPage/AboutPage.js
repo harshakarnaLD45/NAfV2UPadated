@@ -33,7 +33,12 @@ function AboutPage() {
 
                 <meta
                     name="description"
-                    content="Learn about NAF Germany – pioneers in AI-powered vending machines and sustainable food solutions. Discover our story, team, and commitment to innovation in gastronomy."
+                    content="NAF Deutschland ist ein innovativer Anbieter von Verkaufsautomaten, der smarte Technologie, zuverlässige Hardware und nachhaltige Food-Systeme vereint.
+"
+                />
+
+                <meta name='keywords'
+                content='NAF Deutschland, Über NAF, Verkaufsautomaten Hersteller, innovative Verkaufsautomaten, smarte Automatenlösungen, Food Automaten, automatisierte Gastronomie, nachhaltige Verkaufsautomaten, KI Automaten, New Age of Food, Verkaufsautomaten Deutschland' 
                 />
 
                 <meta name="author" content="NAF Vending" />

@@ -14,6 +14,7 @@ import {
 import {
   ArrowDropDown,
 } from '@mui/icons-material';
+import { Helmet } from "react-helmet";
 import { useTranslation } from 'react-i18next';
 import { useNavigate, useParams } from 'react-router-dom';
 import AnimateButton from '../../../Components/CommonComponents/AnimateButton';
@@ -81,6 +82,44 @@ function NafAi() {
   return (
     <>
       <Box>
+
+   
+
+<Helmet htmlAttributes={{ lang: "de" }}>
+  <title>NAF AI – Intelligent & Sustainable Vending Solutions | NAF</title>
+
+  <link
+    rel="canonical"
+    href="https://vendinaf.com/de/nafai"
+  />
+
+  <meta
+    name="description"
+    content="NAF AI ist eine intelligente Automatisierungsschicht für Verkaufsautomaten, die smarte Workflows, Skalierbarkeit, Compliance und nahtlose Integration ermöglicht."
+  />
+  <meta name='keywords'
+    content='NAF AI, KI Verkaufsautomaten, intelligente Vending Automatisierung, smarte Automaten Software, KI Vending Lösungen, Workflow Automatisierung Automaten, Vending Intelligenz, automatisierte Verkaufsautomaten, DSGVO konforme KI, NAF Plattform' />
+
+  <meta name="robots" content="index, follow" />
+
+  {/* Open Graph */}
+  <meta property="og:title" content="NAF AI – Intelligent & Sustainable Vending Solutions | NAF" />
+  <meta
+    property="og:description"
+    content="Entdecken Sie die KI-Lösungen von NAF AI für optimierte Automatensteuerung, intelligente Services und nachhaltige Technologie."
+  />
+  <meta property="og:url" content="https://vendinaf.com/de/nafai" />
+  <meta property="og:type" content="website" />
+
+  {/* Twitter */}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="NAF AI – Intelligent & Sustainable Vending Solutions | NAF" />
+  <meta
+    name="twitter:description"
+    content="Lernen Sie NAF AI kennen – KI-gestützte Funktionen für moderne Verkaufsautomaten und smarte Service-Optimierung."
+  />
+</Helmet>
+
         {/* HERO SECTION */}
         <Box sx={{ mt: { xs: 10,sm:14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
 
