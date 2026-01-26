@@ -34,9 +34,9 @@ const NafParagrap = () => {
       }}
     >
       {/* Top banner section - mareq effect */}
-      <Box
+      <Box  className="section-container"
         sx={{
-          position: "relative",
+          position: "relative",p:0,
           height: { xs: "200px", sm: "280px", md: "351px" },
           borderRadius: "2.79px",
           overflow: "hidden",

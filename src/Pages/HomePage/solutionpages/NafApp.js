@@ -14,7 +14,7 @@ const NafApp = () => {
 
   return (
     <>
-      <Box className='section-container' >
+      <Box className='section-container' sx={{mb:0}} >
         <Box
           sx={{
             mt: 2,
