@@ -37,7 +37,7 @@ import MachineSmallIcon5 from '../../../assets/Home/MachineIcons/Machine1Icon5.s
 import MachineSmallIcon6 from '../../../assets/Home/MachineIcons/Machine1Icon6.svg'
 import Machine7SmallIcon1 from '../../../assets/Home/MachineIcons/Machine7Icon1.svg'
 import Machine7SmallIcon2 from '../../../assets/Home/MachineIcons/Machine7Icon2.svg'
-import {Flexibleicon, Quickdeloyment,Consistentquality,Brush,Threepersons,Personavialability} from "../../../Components/CustomIcons";
+import { Flexibleicon, Quickdeloyment, Consistentquality, Brush, Threepersons, Personavialability } from "../../../Components/CustomIcons";
 import '../HomePage.css';
 
 const HotelsPage = () => {
@@ -117,7 +117,7 @@ const HotelsPage = () => {
       img: Machine1,
       name: t('machines.PizzaMachine'),
       button: 'Explore Pizza',
-       route: 'products/pizza-machine',
+      route: 'products/pizza-machine',
       alt: 'NAF  Vending at Gas Stations & Rest Areas: 24/7 Convenience.',
       icons: [
         {
@@ -173,7 +173,7 @@ const HotelsPage = () => {
 
     {
       img: Machine6, name: t('machines.ReturnMachine'),
-       route: 'machine',
+      route: 'machine',
       alt: 'NAF  Automated Bowl Return Machine - Sustainable Vending Solution.', button: 'Return Machine', icons: [
 
       ]
@@ -186,42 +186,42 @@ const HotelsPage = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
-  
-const handleMachineNavigate = (route) => {
-  navigate(`/${lang}/${route}`);
-};
+
+  const handleMachineNavigate = (route) => {
+    navigate(`/${lang}/${route}`);
+  };
 
 
 
   return (
     <>
       {/* HERO SECTION */}
-      <Box sx={{ mt: { xs: 10,sm:14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
-            
-                      <Box className='solutions-hero-sec'
-                        sx={{
-                          width: '100%',
-                          height: { xs: '60vh', sm: '80vh', md: '80vh' },
-                          display: 'flex',
-                          flexDirection: 'column',
-                          justifyContent: { xs: 'center', sm: 'center', md: 'center' },
-                          alignItems: 'flex-start',
-            
-                          p: { xs: 1.5, sm: 4, md: 6 },
-                          boxSizing: 'border-box',
-                          overflow: 'hidden',
-                          background: `linear-gradient(
+      <Box className="section-container" sx={{ mt: { xs: 10, sm: 14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
+
+        <Box className='solutions-hero-sec'
+          sx={{
+            width: '100%',
+            height: { xs: '60vh', sm: '80vh', md: '80vh' },
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: { xs: 'center', sm: 'center', md: 'center' },
+            alignItems: 'flex-start',
+
+              p: { xs: 1.5, sm: 2.5, md: 6 },
+            boxSizing: 'border-box',
+            overflow: 'hidden',
+            background: `linear-gradient(
                                   270deg,
                                   rgba(0, 0, 0, 0.00) 32.78%,
                                   rgba(0, 0, 0, 0.50) 62.37%
                                 ), url(${hotel}) lightgray 50% / cover no-repeat`,
-                                }}
-                         
-                      
-                      >
+          }}
+
+
+        >
           <Box sx={{
 
-           width: { xs: '100%', sm: '70%', md: '45%' } 
+            width: { xs: '100%', sm: '70%', md: '45%' }
           }}>
 
             <Typography className="bodyRegularText3" sx={{ color: '#c2c2c4' }}>
@@ -242,7 +242,7 @@ const handleMachineNavigate = (route) => {
             <Box
               sx={{
                 mt: 4,
-              display: 'flex' ,
+                display: 'flex',
                 justifyContent: { sm: 'flex-start', md: 'flex-start' },
               }}
             >
@@ -253,7 +253,7 @@ const handleMachineNavigate = (route) => {
       </Box>
 
       {/* CONTENT SECTION */}
-      <Box sx={{ mt: 5, px: { xs: 2, sm: 6 }, py: 6 }}>
+      <Box className="section-container"  sx={{ mt: { xs: 8, md: 10 },}}>
         <Typography className="bodyRegularText3" sx={{ color: '#c2c2c4' }}>
           {t('hotels.introText1')}
         </Typography>
@@ -267,128 +267,130 @@ const handleMachineNavigate = (route) => {
       </Box>
 
       {/* FEATURES SECTION */}
-      <Box sx={{ mt: { xs: 8, md: 25 }, mb: 8 }}>
-        <Box sx={{  px: { xs: 2, sm: 6 },  }}>
-        <Typography
-          className="headings-h3"
-          sx={{
-            textAlign: 'center',
-            color: '#fcfcfc',
-            mb: 6,
-          }}
-        >
-          {t('hotels.advantagesTitle')}
-        </Typography>
+      <Box className="section-container" sx={{ pb: { xs: 4, sm: 8, md: 5, lg: 0 } }}>
+        <Box>
+          <Typography
+            className="headings-h3"
+            sx={{
+              textAlign: 'center',
+              color: '#fcfcfc',
+              mb: 6,
+            }}
+          >
+            {t('hotels.advantagesTitle')}
+          </Typography>
 
-        <Grid container alignItems="stretch"
-             rowSpacing={{ xs: 5, sm: 10, md: 8, xl: 2 }}
+          <Grid container alignItems="stretch"
+            rowSpacing={{ xs: 5, sm: 10, md: 8, xl: 2 }}
             columnSpacing={{ xs: 2, sm: 2, md: 3 }}
-        >
-          {[
-            {
-              title: t('hotels.advantage1Title'),
-              description:
-                t('hotels.advantage1Desc'),
+          >
+            {[
+              {
+                title: t('hotels.advantage1Title'),
+                description:
+                  t('hotels.advantage1Desc'),
                 icons: Personavialability,
-            
-                
-            },
-            {
-              title: t('hotels.advantage2Title'),
-              description:
-                t('hotels.advantage2Desc'),
+
+
+              },
+              {
+                title: t('hotels.advantage2Title'),
+                description:
+                  t('hotels.advantage2Desc'),
                 icons: Threepersons,
-            },
-            {
-              title: t('hotels.advantage3Title'),
-              description:
-                t('hotels.advantage3Desc'),
-                  icons: Brush,
-                },
-            {
-              title: t('hotels.advantage4Title'),
-              description:
-                t('hotels.advantage4Desc'),
-             icons: Consistentquality,
-                },
-            {
-              title: t('hotels.advantage5Title'),
-              description:
-                t('hotels.advantage5Desc'),
-            icons: Flexibleicon,
-                },
-            {
-              title: t('hotels.advantage6Title'),
-              description:
-                t('hotels.advantage6Desc'),
-           icons: Quickdeloyment,
-                },
-          ].map((feature, index) => (
-            <Grid sx={{ display: 'flex' }} item xs={12} sm={6} md={4} key={index}>
-              <Box 
-                sx={{
-                  height: { xs: '100%', sm: '100%', md: '100%', lg: '200px', xl: '200px' },
+              },
+              {
+                title: t('hotels.advantage3Title'),
+                description:
+                  t('hotels.advantage3Desc'),
+                icons: Brush,
+              },
+              {
+                title: t('hotels.advantage4Title'),
+                description:
+                  t('hotels.advantage4Desc'),
+                icons: Consistentquality,
+              },
+              {
+                title: t('hotels.advantage5Title'),
+                description:
+                  t('hotels.advantage5Desc'),
+                icons: Flexibleicon,
+              },
+              {
+                title: t('hotels.advantage6Title'),
+                description:
+                  t('hotels.advantage6Desc'),
+                icons: Quickdeloyment,
+              },
+            ].map((feature, index) => (
+              <Grid sx={{ display: 'flex' }} item xs={12} sm={6} md={4} key={index}>
+                <Box
+                  sx={{
+                    height: { xs: '100%', sm: '100%', md: '100%', lg: '200px', xl: '200px' },
                     p: { xs: 2, sm: 4, md: 2, xl: 4 },
-                    width:'100%',
+                    width: '100%',
                     // minHeight:{ xs: '100%', sm: '100%', md: '200px ', lg: '200px', xl: '200px' },
-                  backgroundColor: '#161616',
-                  border: '1px solid #393939',
-                  borderRadius: '24px',
-                  display:'flex',
-                  flexDirection:'column',
-                  justifyContent:'space-between',
-                }}
-              >
-                <Box  className="feature-icons" sx={{
-                  transform: { xs: 'scale(0.5)', sm: 'scale(1)' },
-                  transformOrigin: 'top left',
-                  '@media (max-width: 750px)': {
-                    transform: 'scale(0.5)',
-                  }
-                }} >
-                  {/* <img src={""} alt={machine.name} style={{ width: '100%', height: '180px', objectFit: 'cover' }} /> */}
-                   <feature.icons/>
+                    backgroundColor: '#161616',
+                    border: '1px solid #393939',
+                    borderRadius: '24px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    justifyContent: 'space-between',
+                  }}
+                >
+                  <Box className="feature-icons" sx={{
+                    transform: { xs: 'scale(0.5)', sm: 'scale(1)' },
+                    transformOrigin: 'top left',
+                    '@media (max-width: 750px)': {
+                      transform: 'scale(0.5)',
+                    }
+                  }} >
+                    {/* <img src={""} alt={machine.name} style={{ width: '100%', height: '180px', objectFit: 'cover' }} /> */}
+                    <feature.icons />
+                  </Box>
+
+                  <Box sx={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 1.5 }}>
+
+                    <Typography
+                      className="bodyMediumText1"
+                      sx={{ color: '#fcfcfc', }}
+                    >
+                      {feature.title}
+                    </Typography>
+
+                    <Typography
+                      className="bodyRegularText4"
+                      sx={{ color: '#c2c2c4', lineHeight: 1.6 }}
+                    >
+                      {feature.description}
+                    </Typography>
+                  </Box>
                 </Box>
+              </Grid>
+            ))}
+          </Grid>
 
-                <Box sx={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 1.5 }}>
-
-                  <Typography
-                    className="bodyMediumText1"
-                    sx={{ color: '#fcfcfc', }}
-                  >
-                    {feature.title}
-                  </Typography>
-
-                  <Typography
-                    className="bodyRegularText4"
-                    sx={{ color: '#c2c2c4', lineHeight: 1.6 }}
-                  >
-                    {feature.description}
-                  </Typography>
-                </Box>
-              </Box>
-            </Grid>
-          ))}
-        </Grid>
-
-        <Box sx={{ mt: { xs: 14,sm:16, md: 25 }, mb: 4 }}>
-          <Typography sx={{
-            display: 'flex',
-            flexDirection: 'column',
-            color: '#fcfcfc',
-            mb: 2
-
-          }} className='headings-h3'>
-            {t('hotels.suitableTitle')}
-          </Typography>
-          <Typography sx={{ color: '#c2c2c4' }} className='bodyRegularText3'>
-            {t('hotels.suitableSubtitle')}
-          </Typography>
+         
         </Box>
-</Box>
+      </Box>
 
-        {/* Swiper Machines */}
-        <Box sx={{  paddingLeft: { xs: 2, sm: 6 },   mt: { xs: 8, md: 5 }, mb: 8 }} className='machine-sec-homepage'>
+      {/* Swiper Machines */}
+        <Box className="section-container" sx={{ pr:0,}}>
+          <Box className="section-container" sx={{ mb: 4, pl: 0 }}>
+            <Typography sx={{
+              display: 'flex',
+              flexDirection: 'column',
+              color: '#fcfcfc',
+              mb: 2
+
+            }} className='headings-h3'>
+              {t('hotels.suitableTitle')}
+            </Typography>
+            <Typography sx={{ color: '#c2c2c4' }} className='bodyRegularText3'>
+              {t('hotels.suitableSubtitle')}
+            </Typography>
+          </Box>
           < Swiper
             modules={[FreeMode, Mousewheel]}
             spaceBetween={16}
@@ -505,15 +507,14 @@ const handleMachineNavigate = (route) => {
             ))}
           </Swiper>
         </Box>
-      </Box>
 
       {/*ProductEnqiryForm */}
-      <Box sx={{ mt: { xs: 8, md: 25 }, mb: 8 }} id="contact">
+       <Box className="section-container" id="contact" >
         <ProductEnquiryForm />
       </Box>
 
       {/* FAQ Section */}
-      <Box sx={{ mt: { xs: 10, md: 25 }, py: { xs: 6, md: 8 },  p: { xs: 1.5, sm: 4, md: 6 },  width: '100%',boxSizing:'border-box',}}>
+      <Box className="section-container" sx={{  width: '100%', boxSizing: 'border-box', }}>
         <Box sx={{ mb: { xs: 5, md: 7 }, textAlign: 'center' }}>
           <Typography className="headings-h2" sx={{ color: '#fcfcfc' }}>
             {t('hotels.faq.title')}
@@ -523,7 +524,7 @@ const handleMachineNavigate = (route) => {
           </Typography>
         </Box>
 
-        <Box sx={{ width: { xs: '90%', sm: '80%', md: '60%', lg: '40%' }, mx: 'auto' }}>
+        <Box sx={{ width: { xs: '100%', sm: '80%', md: '60%', lg: '40%' }, mx: 'auto' }}>
           {faqData.map((faq, index) => (
             <Accordion
               key={index}

@@ -418,8 +418,8 @@ const ProductEnquiryForm = () => {
         borderRadius: "12px",
         border: "1px solid #393939",
         maxWidth: "700px",
-        m: { xs: 1.5, sm: 6, md: "auto" },
-        marginTop : { xs: 4, md: 8 },
+        m: { xs: 0, sm: 6, md: "auto" },
+       
       }}
     >
       <Typography

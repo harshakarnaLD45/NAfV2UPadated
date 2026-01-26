@@ -192,7 +192,7 @@ const EventsPage = () => {
                           justifyContent: { xs: 'center', sm: 'center', md: 'center' },
                           alignItems: 'flex-start',
             
-                          p: { xs: 1.5, sm: 4, md: 6 },
+                           p: { xs: 1.5, sm: 2.5, md: 6 },
                           boxSizing: 'border-box',
                           overflow: 'hidden',
                           background: `linear-gradient(
@@ -222,7 +222,7 @@ const EventsPage = () => {
       </Box>
 
       {/* CONTENT */}
-      <Box sx={{ mt: { xs: 8, md: 10 }, px: { xs: 2, sm: 6 }, py: 6 }}>
+      <Box  className="section-container"  sx={{ mt: { xs: 8, md: 10 },}}>
         <Typography className="bodyRegularText3" sx={{ color: '#c2c2c4' }}>
           {t('events.content.paragraph1')}
         </Typography>
@@ -232,8 +232,8 @@ const EventsPage = () => {
       </Box>
 
       {/* ADVANTAGES */}
-      <Box sx={{mt: { xs: 8, md: 25 }, mb: 8 }}>
-        <Box sx={{  px: { xs: 2, sm: 6 },  }}>
+      <Box className="section-container" sx={{ pb: { xs: 4, sm: 8, md: 5, lg: 0 } }}>
+        <Box >
 
         <Typography className="headings-h3" sx={{ textAlign: 'center', color: '#fcfcfc', mb: 6 }}>
           {t('events.advantages.title')}
@@ -272,8 +272,11 @@ const EventsPage = () => {
         </Grid>
         </Box>
 
+      </Box>
         {/* MACHINES */}
-        <Box sx={{  px: { xs: 2, sm: 6 },  mt: { xs: 14, sm: 16, md: 35 }, }}>
+
+        <Box className="section-container" sx={{ pr:0,}}>
+        <Box className="section-container" sx={{ mb: 4, pl: 0 }}>
           <Typography className="headings-h3" sx={{ color: '#fcfcfc', mb: 2 }}>
             {t('events.machines.title')}
           </Typography>
@@ -281,8 +284,6 @@ const EventsPage = () => {
             {t('events.machines.description')}
           </Typography>
         </Box>
-
-        <Box sx={{  paddingLeft: { xs: 2, sm: 6 },   mt: { xs: 8, md: 5 }, mb: 8 }} className="machine-sec-homepage">
           <Swiper modules={[FreeMode, Mousewheel]} spaceBetween={16} slidesPerView={'auto'} freeMode grabCursor>
             {machines.map((machine, index) => (
               <SwiperSlide key={index} style={{ width: 'auto' }}>
@@ -301,21 +302,20 @@ const EventsPage = () => {
             ))}
           </Swiper>
         </Box>
-      </Box>
 
       {/* CONTACT FORM */}
-      <Box sx={{ mt: { xs: 8, md: 25 }, mb: 8 }} id="contact">
+      <Box className="section-container" id="contact" >
         <ProductEnquiryForm />
       </Box>
 
       {/* FAQ */}
-      <Box sx={{ mt: { xs: 10, md: 25 }, py: { xs: 6, md: 8 },  p: { xs: 1.5, sm: 4, md: 6 },  width: '100%',boxSizing:'border-box',
+      <Box className="section-container" sx={{   width: '100%',boxSizing:'border-box',
        overflow:'hidden'}}>
         <Box sx={{ mb: { xs: 5, md: 7 }, textAlign: 'center' }}>
           <Typography className="headings-h2" sx={{ color: '#fcfcfc' }}>{t('events.faq.title')}</Typography>
           <Typography className="bodyMediumText2" sx={{ color: '#C2C2C4' }}>{t('events.faq.subtitle')}</Typography>
         </Box>
-        <Box sx={{ width: { xs: '90%', sm: '80%', md: '60%', lg: '40%' }, mx: 'auto' }}>
+        <Box sx={{ width: { xs: '100%', sm: '80%', md: '60%', lg: '40%' }, mx: 'auto' }}>
           {faqData.map((faq, index) => (
             <Accordion key={index} expanded={expandedFaqIndex === index} onChange={() => setExpandedFaqIndex(expandedFaqIndex === index ? null : index)} sx={{ py: 2, border: '1px solid #393939', backgroundColor: 'transparent', color: '#C2C2C4', borderRadius: '12px !important', boxShadow: 'none', mb: 2, '&::before': { display: 'none' } }}>
               <AccordionSummary expandIcon={<ArrowDropDown sx={{ color: '#C2C2C4' }} />}>

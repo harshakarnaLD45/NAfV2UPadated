@@ -148,7 +148,7 @@ const [reusableBowlCount, setReusableBowlCount] = useState(1);
         },
         {
             image: MachineImage2,
-            title: t('machines.SnackMachine'),
+            title: t('machines.Snack'),
             subtitle: t('machines.AIOil'),
             description: t('machines.PizzaMachinesubtitle'),
             idealFor: [

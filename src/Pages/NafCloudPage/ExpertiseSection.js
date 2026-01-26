@@ -6,13 +6,13 @@ import CustomCloudSolutions from '../../assets/Solutions/Custom-cloudSolutions.s
 import CloudOptimization from '../../assets/Solutions/Cloud-optimization.svg';
 import ManagedCloudServices from '../../assets/Solutions/Managed-cloudServices.svg';
 import { useTranslation } from 'react-i18next';
-import './SolutionsPage.css';
+import './NafCloud.css';
 
 const ExpertiseSection = () => {
     const { t } = useTranslation();
 
     return (
-        <Box className="expertise-main-section" sx={{ position: 'relative' }}>
+        <Box className="section-container" sx={{ position: 'relative', p: 0 }}>
             <Box
                 sx={{
                     position: 'sticky',

@@ -10,7 +10,7 @@ const GetinTouch = () => {
 
     React.useEffect(() => {
    
-  }, [i18n.language]);
+  }, [i18n.language, t]);
 
   // Create content for both marquees
   const marqueeContent = (
@@ -42,8 +42,18 @@ const GetinTouch = () => {
   );
 
   // Create arrays for repeated content
-  const leftScrollContent = Array(10).fill(marqueeContent);
-  const rightScrollContent = Array(10).fill(marqueeContent);
+ const leftScrollContent = Array.from({ length: 10 }).map((_, i) => (
+  <React.Fragment key={`left-${i}`}>
+    {marqueeContent}
+  </React.Fragment>
+));
+
+const rightScrollContent = Array.from({ length: 10 }).map((_, i) => (
+  <React.Fragment key={`right-${i}`}>
+    {marqueeContent}
+  </React.Fragment>
+));
+
 
   return (
     <Box

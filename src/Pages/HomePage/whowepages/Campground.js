@@ -195,7 +195,7 @@ const CampGrounds = () => {
                       justifyContent: { xs: 'center', sm: 'center', md: 'center' },
                       alignItems: 'flex-start',
         
-                      p: { xs: 1.5, sm: 4, md: 6 },
+                      p: { xs: 1.5, sm: 2.5, md: 6 },
                       boxSizing: 'border-box',
                       overflow: 'hidden',
                       background: `linear-gradient(
@@ -234,7 +234,7 @@ const CampGrounds = () => {
       </Box>
 
       {/* CONTENT SECTION */}
-      <Box sx={{ mt: { xs: 8, md: 10 }, p: { xs: 1.5, sm: 4, md: 6 }, }}>
+      <Box  className="section-container"  sx={{ mt: { xs: 8, md: 10 },  }}>
         <Typography className="bodyRegularText3" sx={{ color: '#c2c2c4' }}>
           {t('campGrounds.content.paragraph1')}
         </Typography>
@@ -245,8 +245,8 @@ const CampGrounds = () => {
       </Box>
 
       {/* ADVANTAGES SECTION */}
-      <Box sx={{ mt: { xs: 8, md: 25 }, mb: 8 }}>
-         <Box sx={{  px: { xs: 2, sm: 6 },  }}>
+      <Box  className="section-container" sx={{ pb: { xs: 4, sm: 8, md: 5, lg: 0 } }}>
+         <Box>
         <Typography className="headings-h3" sx={{ textAlign: 'center', color: '#fcfcfc', mb: 6 }}>
           {t('campGrounds.advantages.title')}
         </Typography>
@@ -293,8 +293,11 @@ const CampGrounds = () => {
         </Grid>
         </Box>
 
-        {/* Machines Section */}
-        <Box sx={{  px: { xs: 2, sm: 6 },  mt: { xs: 14, sm: 16, md: 35 }, mb: 4 }}>
+        
+      </Box>
+      {/* Machines Section */}
+        <Box className="section-container" sx={{ pr:0,}}  >
+                  <Box className="section-container" sx={{ mb: 4, pl: 0 }}>
           <Typography sx={{ display: 'flex', flexDirection: 'column', color: '#fcfcfc', mb: 2 }} className="headings-h3">
             {t('campGrounds.machines.title')}
           </Typography>
@@ -303,7 +306,7 @@ const CampGrounds = () => {
           </Typography>
         </Box>
 
-        <Box sx={{  paddingLeft: { xs: 2, sm: 6 },   mt: { xs: 8, md: 5 }, mb: 8 }} className="machine-sec-homepage">
+        {/* <Box sx={{  paddingLeft: { xs: 2, sm: 6 },   mt: { xs: 8, md: 5 }, mb: 8 }} className="machine-sec-homepage"> */}
           <Swiper modules={[FreeMode, Mousewheel]} spaceBetween={16} slidesPerView={'auto'} freeMode={true} grabCursor={true}>
             {machines.map((machine, index) => (
               <SwiperSlide key={index} style={{ width: 'auto' }}>
@@ -349,18 +352,14 @@ const CampGrounds = () => {
             ))}
           </Swiper>
         </Box>
-      </Box>
 
       {/* Product Enquiry Form */}
-      <Box sx={{ mt: { xs: 8, md: 25 }, mb: 8 }} id="contact">
+      <Box className="section-container" id="contact">
         <ProductEnquiryForm />
       </Box>
 
       {/* FAQ Section */}
-      
-      <Box sx={{ mt: { xs: 10, md: 25 }, py: { xs: 6, md: 8 },
-       p: { xs: 1.5, sm: 4, md: 6 },  width: '100%',boxSizing:'border-box',
-       overflow:'hidden'  }}>
+      <Box  className="section-container" sx={{  width: '100%',boxSizing:'border-box', overflow:'hidden'  }}>
         <Box sx={{ mb: { xs: 5, md: 7 }, textAlign: 'center' }}>
           <Typography className="headings-h2" sx={{ color: '#fcfcfc' }}>
             {t('campGrounds.faq.title')}
@@ -370,7 +369,7 @@ const CampGrounds = () => {
           </Typography>
         </Box>
 
-        <Box sx={{ width: { xs: '90%', sm: '80%', md: '60%', lg: '40%' }, mx: 'auto' }}>
+        <Box sx={{ width: { xs: '100%', sm: '80%', md: '60%', lg: '40%' }, mx: 'auto' }}>
           {faqData.map((faq, index) => (
             <Accordion
               key={index}

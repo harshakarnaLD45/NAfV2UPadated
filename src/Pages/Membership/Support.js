@@ -38,6 +38,9 @@ const Support = () => {
             i18n.changeLanguage(lang);
         }
     }, [lang]);
+    useEffect(() => {
+        window.scrollTo(0, 0);
+      }, []);
 
     // Validation functions
     const validateEmail = (email) => {

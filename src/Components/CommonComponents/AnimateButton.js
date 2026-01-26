@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { color } from 'framer-motion';
 import { ArrowIcon } from '../CustomIcons.js';
-import "../../Pages/MachinesPage/MachinesPage.css";
+import "../../Pages/MachinesPage/AutomatsPage.css";
 
 function AnimateButton ({ text1, text2, route, getBtnColor, onClick }) {
     const { t } = useTranslation();

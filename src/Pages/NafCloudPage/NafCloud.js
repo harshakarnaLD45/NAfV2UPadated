@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react'
 import softwareHeroImg from '../../assets/Solutions/software-hero-svg.jpg'
 import { Box, Typography } from '@mui/material'
-import './SolutionsPage.css';
+import './NafCloud.css';
 import GridsSection from './GridsSection';
 import Specifications from './Specifications';
 import ExpertiseSection from './ExpertiseSection';
@@ -119,7 +119,7 @@ function NafCloud() {
                 </Box>
             </Box>
 
-            <Box className='soft-second-sec' sx={{ width: '100%', margin: '200px 0' }}>
+            <Box className="section-container" sx={{ width: '100%',p:0, margin: '200px 0' }}>
                 <Box className='software-intro-sec'>
                     <Typography className="herotitle headings-h2" variant="h2" sx={{ color: "#FCFCFC" }}>
                         {t('software.introducingcloud')}
@@ -133,7 +133,6 @@ function NafCloud() {
 
             <Specifications />
             <ExpertiseSection />
-             <ReadySection />
             <Box sx={{ mt: { xs: 8, md: 25 }, mb: 8 }} id="contact"></Box>
             <SolutionProductForm/>
                 

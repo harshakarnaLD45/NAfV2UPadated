@@ -1,4 +1,4 @@
-import React, { useState, } from 'react';
+import React, { useState, useEffect} from 'react';
 import '../../App.css';
 import './products.css';
 import VendImg from '../../assets/Home/Gourmet-machine.webp';
@@ -120,7 +120,9 @@ export default function GourmetVendingMachine() {
   const handleCustomQuote = () => {
     openModal("Gourmet Machine", "");
   };
-
+ useEffect(() => {
+        window.scrollTo(0, 0);
+      }, []);
 
   return (
     <div className="section-container main-container" style={{ height: '100%', display: 'block', flexDirection: 'column' }}>
@@ -313,7 +315,6 @@ export default function GourmetVendingMachine() {
           display: 'flex',
           flexDirection: { xs: 'column', md: 'row' },
           justifyContent: 'space-between',
-          // alignItems: 'flex-start',
           gap: { xs: 2, md: 3 },
 
         }} >
@@ -630,7 +631,7 @@ export default function GourmetVendingMachine() {
       </Box>
 
       {/* Accessories & Add-ons Section */}
-      <Box className="section-container" sx={{ p: 0 , width: '100%' }}>
+      <Box className="section-container" sx={{ p: 0 , mb:{xs:'140px', sm:'140px', md:'140px', lg:'240px'}, width: '100%' }}>
         <Box sx={{ mb: 4 }}>
           <Typography className='headings-h3' sx={{ color: '#fcfcfc', mb: 1, textAlign: 'center' }}>
             {t('products.gourmetMachine.accessories.title')}
@@ -728,6 +729,9 @@ export default function GourmetVendingMachine() {
           ))}
         </Grid>
       </Box>
+
+
+
       <Box className="section-container" sx={{ p: 0 , width: '100%', boxSizing: 'border-box' }}>
         <Box sx={{ mb: { xs: 3, md: 4 }, textAlign: 'center' }}>
           <Typography variant="h2" className='headings-h2' sx={{ color: '#fcfcfc', mb: 2, textAlign: 'center' }}>

@@ -143,11 +143,11 @@ function SoftwareIntegrationPage() {
         </Box>
 
         {/*Feature Overview*/}
-        <Box sx={{
+        <Box className="section-container" sx={{ 
           display: 'flex',
           flexDirection: 'column',
-           mt: { xs: 8,sm:12,  md: '200px' },
-          p: { xs: 3, sm: 4, md: 4 },
+          
+           mt: { xs: 8,sm:12,  md: '100px' },
         }} >
           <Typography sx={{ color: '#fcfcfc' }} className='headings-h3'>
             {t('softwareIntegrations.featureOverviewTitle')}
@@ -161,12 +161,9 @@ function SoftwareIntegrationPage() {
           </Typography>
         </Box>
 
-        <Box sx=
-          {{
+        <Box  className="section-container" sx={{ 
             display: 'flex',
             flexDirection: 'column',
-            mt: { xs: 8,sm:12,  md: '200px' },
-            p: { xs: 3, sm: 4, md: 4 },
 
           }} 
         >
@@ -234,12 +231,10 @@ function SoftwareIntegrationPage() {
           </Grid>
 
           {/*Benifits*/}
-          <Box sx={{ 
+          <Box  className="section-container" sx={{ p: 0 ,
               display: 'flex', 
             flexDirection: 'column',
-           
-            mt: { xs: 12,sm:18,  md: '200px' },
-            p: { xs: 1.5, sm: 2, md: 2},
+            mb:0
             }} >
             <Typography sx={{ color: '#fcfcfc', mb: 4 }} className='headings-h3'>
               {t('softwareIntegrations.benefitsTitle')}
@@ -306,11 +301,10 @@ function SoftwareIntegrationPage() {
           </Grid>
 
           {/* Industry compliance*/}
-          <Box sx={{ 
+          <Box  className="section-container" sx={{ p: 0 ,
               display: 'flex', 
             flexDirection: 'column',
-            mt: { xs: 12,sm:18,  md: '200px' },
-            p: { xs: 1.5, sm: 2, md: 2 },
+            mb:0
            
           }}>
             <Typography sx={{ color: '#fcfcfc' }} className='headings-h3'>
@@ -372,16 +366,15 @@ function SoftwareIntegrationPage() {
 
           {/*Form*/}
 
-          <Box id="contact" sx={{  mt: { xs: 8,sm:12,  md: '200px' },
-            }} >
+                  <Box className="section-container" id="contact" sx={{  p :0}}>
+        
             <SolutionProductForm />
           </Box>
 
 
           {/* FAQ Section */}
 
-          <Box sx={{  mt: { xs: 8,sm:12,  md: '200px' },
-            py: { xs: 6, md: 8 }, width: '100%' }} >
+          <Box  className="section-container" sx={{ p: 0, width: '100%' }} >
             <Box sx={{ mb: { xs: 5, md: 7 }, textAlign: 'center' }}>
               <Typography className="headings-h2" sx={{ color: '#fcfcfc' }}>
                 {t('softwareIntegrations.faqTitle')}

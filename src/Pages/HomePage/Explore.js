@@ -286,7 +286,7 @@ function Explore() {
 
       ]
     }, {
-      img: Machine2, name: t('machines.SnackMachine'),
+      img: Machine2, name: t('machines.Snack'),
       alt: 'NAF Germany Fries Vending Machine: Hot, Freshly Cooked Fries On-Demand.', button: 'Explore Cotton',
       icons: [
         {

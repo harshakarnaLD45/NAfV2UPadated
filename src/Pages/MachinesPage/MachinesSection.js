@@ -182,7 +182,7 @@ const MachinesSection = ({ selectedMachine }) => {
         },
         {
             image: MachineImage2,
-            title: t('machines.SnackMachine'),
+            title: t('machines.Snack'),
             subtitle: t('machines.AIOil'),
             description: t('machines.PizzaMachinesubtitle'),
 

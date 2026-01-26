@@ -6,7 +6,7 @@ function Specifications() {
   const { t } = useTranslation();
 
   return (
-    <Box>
+    <Box className="section-container" sx={{ p: 0 }}>
       <Typography
         className="headings-h2"
         variant="h4"

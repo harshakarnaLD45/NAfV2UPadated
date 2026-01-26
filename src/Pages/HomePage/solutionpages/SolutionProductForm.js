@@ -327,7 +327,7 @@ const SolutionProductForm = () => {
   ========================= */
   if (showSuccess) {
     return (
-      <Box
+      <Box className="section-container"
         sx={{
           position: 'fixed',
           top: 0,

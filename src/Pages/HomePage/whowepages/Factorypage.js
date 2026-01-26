@@ -196,36 +196,36 @@ const FactoryPage = () => {
   return (
     <>
       {/* HERO SECTION */}
-      <Box sx={{ mt: { xs: 10,sm:14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
-            
-                      <Box className='solutions-hero-sec'
-                        sx={{
-                          width: '100%',
-                          height: { xs: '60vh', sm: '80vh', md: '80vh' },
-                          display: 'flex',
-                          flexDirection: 'column',
-                          justifyContent: { xs: 'center', sm: 'center', md: 'center' },
-                          alignItems: 'flex-start',
-            
-                          p: { xs: 1.5, sm: 4, md: 6 },
-                          boxSizing: 'border-box',
-                          overflow: 'hidden',
-                          background: `linear-gradient(
+      <Box sx={{ mt: { xs: 10, sm: 14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
+
+        <Box className='solutions-hero-sec'
+          sx={{
+            width: '100%',
+            height: { xs: '60vh', sm: '80vh', md: '80vh' },
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: { xs: 'center', sm: 'center', md: 'center' },
+            alignItems: 'flex-start',
+
+            p: { xs: 1.5, sm: 2.5, md: 6 },
+            boxSizing: 'border-box',
+            overflow: 'hidden',
+            background: `linear-gradient(
                                   270deg,
                                   rgba(0, 0, 0, 0.00) 32.78%,
                                   rgba(0, 0, 0, 0.50) 62.37%
                                 ), url(${factory}) lightgray 50% / cover no-repeat`,
-                                }}
-                         
-                      
-                      >
+          }}
+
+
+        >
           <Box sx={{
 
-           width: { xs: '100%', sm: '70%', md: '45%' }
+            width: { xs: '100%', sm: '70%', md: '45%' }
           }}>
 
             <Typography className="bodyRegularText3" sx={{ color: '#c2c2c4' }}>
-              {t('factories.hero')}
+              {t('hotels.hero')}
             </Typography>
 
             <Typography className="headings-h3" sx={{ color: '#fcfcfc', mt: 1 }}>
@@ -242,7 +242,7 @@ const FactoryPage = () => {
             <Box
               sx={{
                 mt: 4,
-                display:  'flex' ,
+                display: 'flex',
                 justifyContent: { xs: 'flex-start', md: 'flex-start' },
               }}
             >
@@ -253,7 +253,7 @@ const FactoryPage = () => {
       </Box>
 
       {/* CONTENT SECTION */}
-      <Box sx={{  px: { xs: 2, sm: 6 }, mt: 5, py: 6 }}>
+      <Box className="section-container" sx={{ mt: { xs: 8, md: 10 }, }}>
         <Typography className="bodyRegularText3" sx={{ color: '#c2c2c4' }}>
           {t('factories.introText1')}
         </Typography>
@@ -269,102 +269,107 @@ const FactoryPage = () => {
       </Box>
 
       {/* FEATURES SECTION */}
-      <Box sx={{  mt: { xs: 8, md: 25 }, mb: 8 }}>
-         <Box sx={{  px: { xs: 2, sm: 6 },  }}>
-        <Typography
-          className="headings-h3"
-          sx={{
-            textAlign: 'center',
-            color: '#fcfcfc',
-            mb: 6,
-          }}
-        >
-          {t('factories.advantagesTitle')}
-        </Typography>
+      <Box className="section-container" sx={{ pb: { xs: 4, sm: 8, md: 5, lg: 0 } }}>
+        <Box>
+          <Typography
+            className="headings-h3"
+            sx={{
+              textAlign: 'center',
+              color: '#fcfcfc',
+              mb: 6,
+            }}
+          >
+            {t('factories.advantagesTitle')}
+          </Typography>
 
-        <Grid container alignItems="stretch"
-            rowSpacing={{ xs: 5, sm: 10, md: 3, lg:2 ,xl: 2 }}
-            columnSpacing={{ xs: 2, sm: 2, md: 2.5, lg: 2 ,xl: 2 }}
-        >
-          {[
-            {
-              title: t('factories.advantage1Title'),
-              description:
-                t('factories.advantage1Desc'),
-            },
-            {
-              title: t('factories.advantage2Title'),
-              description:
-                t('factories.advantage2Desc'),
-            },
-            {
-              title: t('factories.advantage3Title'),
-              description:
-                t('factories.advantage3Desc'),
-            },
-            {
-              title: t('factories.advantage4Title'),
-              description:
-                t('factories.advantage4Desc'),
-            },
-            {
-              title: t('factories.advantage5Title'),
-              description:
-                t('factories.advantage5Desc'),
+          <Grid container alignItems="stretch"
+            rowSpacing={{ xs: 5, sm: 10, md: 3, lg: 2, xl: 2 }}
+            columnSpacing={{ xs: 2, sm: 2, md: 2.5, lg: 2, xl: 2 }}
+          >
+            {[
+              {
+                title: t('factories.advantage1Title'),
+                description:
+                  t('factories.advantage1Desc'),
+              },
+              {
+                title: t('factories.advantage2Title'),
+                description:
+                  t('factories.advantage2Desc'),
+              },
+              {
+                title: t('factories.advantage3Title'),
+                description:
+                  t('factories.advantage3Desc'),
+              },
+              {
+                title: t('factories.advantage4Title'),
+                description:
+                  t('factories.advantage4Desc'),
+              },
+              {
+                title: t('factories.advantage5Title'),
+                description:
+                  t('factories.advantage5Desc'),
 
-            },
-            {
-              title: t('factories.advantage6Title'),
-              description:
-                t('factories.advantage6Desc'),
-            },
-          ].map((feature, index) => (
-            <Grid sx={{ display: 'flex' }} item xs={12} sm={6} md={4} key={index}>
-              <Box
-                sx={{
-                 height: { xs: '100%', sm: '100%', md: '200px', lg: '200px', xl: '250px' },
+              },
+              {
+                title: t('factories.advantage6Title'),
+                description:
+                  t('factories.advantage6Desc'),
+              },
+            ].map((feature, index) => (
+              <Grid sx={{ display: 'flex' }} item xs={12} sm={6} md={4} key={index}>
+                <Box
+                  sx={{
+                    height: { xs: '100%', sm: '100%', md: '200px', lg: '200px', xl: '250px' },
                     p: { xs: 2, sm: 4, md: 2, xl: 4 },
-                    width:'100%',
-                  backgroundColor: '#161616',
-                  border: '1px solid #393939',
-                  borderRadius: '24px',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  justifyContent: 'space-between',
+                    width: '100%',
+                    backgroundColor: '#161616',
+                    border: '1px solid #393939',
+                    borderRadius: '24px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    justifyContent: 'space-between',
 
-                  // p: "32px",
-                }}
-              >
-                <Box>
-                  {/* <img src={""} alt={machine.name} style={{ width: '100%', height: '180px', objectFit: 'cover' }} /> */}
-                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                    <circle cx="12" cy="12" r="12" fill="#FA7854" />
-                  </svg>
+                    // p: "32px",
+                  }}
+                >
+                  <Box>
+                    {/* <img src={""} alt={machine.name} style={{ width: '100%', height: '180px', objectFit: 'cover' }} /> */}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                      <circle cx="12" cy="12" r="12" fill="#FA7854" />
+                    </svg>
 
+                  </Box>
+
+                  <Box sx={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 1.5 }}>
+
+                    <Typography
+                      className="bodyMediumText1"
+                      sx={{ color: '#fcfcfc', }}
+                    >
+                      {feature.title}
+                    </Typography>
+
+                    <Typography
+                      className="bodyRegularText4"
+                      sx={{ color: '#c2c2c4', lineHeight: 1.6 }}
+                    >
+                      {feature.description}
+                    </Typography>
+                  </Box>
                 </Box>
+              </Grid>
+            ))}
+          </Grid>
 
-                <Box sx={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 1.5 }}>
+        </Box>
+      </Box>
 
-                  <Typography
-                    className="bodyMediumText1"
-                    sx={{ color: '#fcfcfc', }}
-                  >
-                    {feature.title}
-                  </Typography>
-
-                  <Typography
-                    className="bodyRegularText4"
-                    sx={{ color: '#c2c2c4', lineHeight: 1.6 }}
-                  >
-                    {feature.description}
-                  </Typography>
-                </Box>
-              </Box>
-            </Grid>
-          ))}
-        </Grid>
-
-        <Box sx={{ mt: { xs: 14, sm: 16, md: 35 }, mb: 4 }}>
+      {/* Swiper Machines */}
+      <Box className="section-container" sx={{ pr: 0, }}>
+        <Box className="section-container" sx={{ mb: 4, pl: 0 }}>
           <Typography sx={{
             display: 'flex',
             flexDirection: 'column',
@@ -378,135 +383,129 @@ const FactoryPage = () => {
             {t('factories.suitableSubtitle')}
           </Typography>
         </Box>
-        </Box>
-
-        {/* Swiper Machines */}
-        <Box sx={{  paddingLeft: { xs: 2, sm: 6 },   mt: { xs: 8, md: 5 }, mb: 8 }}  className='machine-sec-homepage'>
-          < Swiper
-            modules={[FreeMode, Mousewheel]}
-            spaceBetween={16}
-            slidesPerView={'auto'}
-            freeMode={true}
-            mousewheel={false}
-            grabCursor={true}
-          >
-            {machines.map((machine, index) => (
-              <SwiperSlide key={index} style={{ width: 'auto' }}>
-                <Box
-                  className="machine-card"
-                  sx={{
-                    position: 'relative',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    alignItems: 'center',
-                    borderRadius: '12px',
-                    background: '#262626',
-                    p: { xs: 1, sm: 2, md: 4 },
-                    cursor: 'grab',
-                    // overflow: 'hidden',
-                  }}
-                >
-                  <Box sx={{
-                    height: { xs: 320, sm: 400, md: 500, xl: 650 },
-                  }}>
+        < Swiper
+          modules={[FreeMode, Mousewheel]}
+          spaceBetween={16}
+          slidesPerView={'auto'}
+          freeMode={true}
+          mousewheel={false}
+          grabCursor={true}
+        >
+          {machines.map((machine, index) => (
+            <SwiperSlide key={index} style={{ width: 'auto' }}>
+              <Box
+                className="machine-card"
+                sx={{
+                  position: 'relative',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  borderRadius: '12px',
+                  background: '#262626',
+                  p: { xs: 1, sm: 2, md: 4 },
+                  cursor: 'grab',
+                  // overflow: 'hidden',
+                }}
+              >
+                <Box sx={{
+                  height: { xs: 320, sm: 400, md: 500, xl: 650 },
+                }}>
 
 
-                    {/* Machine image */}
-                    <Box sx={{ position: 'relative', height: '90%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                      {machine.name === t('machines.FriesMachine') ? (
-                        /* Coming Soon display for Fries Machine */
+                  {/* Machine image */}
+                  <Box sx={{ position: 'relative', height: '90%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    {machine.name === t('machines.FriesMachine') ? (
+                      /* Coming Soon display for Fries Machine */
+                      <Box
+                        sx={{
+                          width: '100%',
+                          minWidth: '450px',
+                          height: '100%',
+                          display: 'flex',
+                          alignItems: 'center',
+                          justifyContent: 'center',
+                          backgroundColor: '#262626',
+                          borderRadius: '8px',
+                          '@media (max-width: 1490px)': {
+                            minWidth: '350px',
+
+                          },
+                          '@media (max-width: 1090px)': {
+                            minWidth: '300px',
+
+                          },
+                          '@media (max-width: 550px)': {
+                            minWidth: '250px',
+
+                          },
+                        }}
+                      >
                         <Box
+                          className='bodyMediumText2'
                           sx={{
-                            width: '100%',
-                            minWidth: '450px',
-                            height: '100%',
-                            display: 'flex',
-                            alignItems: 'center',
-                            justifyContent: 'center',
-                            backgroundColor: '#262626',
-                            borderRadius: '8px',
-                            '@media (max-width: 1490px)': {
-                              minWidth: '350px',
-
-                            },
-                            '@media (max-width: 1090px)': {
-                              minWidth: '300px',
-
-                            },
-                            '@media (max-width: 550px)': {
-                              minWidth: '250px',
-
-                            },
+                            color: '#7FEE64',
+                            fontSize: { xs: '16px', sm: '18px', md: '20px' },
+                            fontWeight: 'bold',
+                            textAlign: 'center',
                           }}
                         >
-                          <Box
-                            className='bodyMediumText2'
-                            sx={{
-                              color: '#7FEE64',
-                              fontSize: { xs: '16px', sm: '18px', md: '20px' },
-                              fontWeight: 'bold',
-                              textAlign: 'center',
-                            }}
-                          >
-                            {t('Home.comingSoon')}
-                          </Box>
+                          {t('Home.comingSoon')}
                         </Box>
-                      ) : (
-                        /* Normal machine image for other machines */
-                        <Box
-                          component="img"
-                          src={machine.img}
-                          alt={machine.name}
-                          sx={{
-                            width: { xs: 200, sm: 250, md: 300, xl: 400 },
-                            height: '100%',
-                            p: { xs: 3, sm: 4, md: 5 },
-                            transition: 'transform 0.3s ease',
-                            cursor: 'grab',
-                            zIndex: 2,
-                            '&:hover': {
-                              transform: 'scale(1.05)',
-                            },
-                          }}
-                        />
-                      )}
-                    </Box>
-                  </Box>
-                  {/* Name and button */}
-                  <Box
-                    sx={{
-                      display: 'flex',
-                      justifyContent: 'space-between',
-                      alignItems: 'center',
-                      width: '100%',
-                      mt: 2,
-                      px: 1,
-                      gap: 2,
-                      zIndex: 2,
-                    }}
-                  >
-                    <Box>
-                      <h2 className='bodyMediumText2' style={{ color: '#fff' }}>
-                        {machine.name}
-                      </h2>
-                    </Box>
-                    <ArrowButton onClick={() => handleMachineNavigate(machine.route)} />
+                      </Box>
+                    ) : (
+                      /* Normal machine image for other machines */
+                      <Box
+                        component="img"
+                        src={machine.img}
+                        alt={machine.name}
+                        sx={{
+                          width: { xs: 200, sm: 250, md: 300, xl: 400 },
+                          height: '100%',
+                          p: { xs: 3, sm: 4, md: 5 },
+                          transition: 'transform 0.3s ease',
+                          cursor: 'grab',
+                          zIndex: 2,
+                          '&:hover': {
+                            transform: 'scale(1.05)',
+                          },
+                        }}
+                      />
+                    )}
                   </Box>
                 </Box>
-              </SwiperSlide>
-            ))}
-          </Swiper>
-        </Box>
+                {/* Name and button */}
+                <Box
+                  sx={{
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                    width: '100%',
+                    mt: 2,
+                    px: 1,
+                    gap: 2,
+                    zIndex: 2,
+                  }}
+                >
+                  <Box>
+                    <h2 className='bodyMediumText2' style={{ color: '#fff' }}>
+                      {machine.name}
+                    </h2>
+                  </Box>
+                  <ArrowButton onClick={() => handleMachineNavigate(machine.route)} />
+                </Box>
+              </Box>
+            </SwiperSlide>
+          ))}
+        </Swiper>
       </Box>
 
       {/*ProductEnquiryPage*/}
-
-      <Box sx={{ mt: { xs: 8, md: 25 }, mb: 8 }} id="contact">
+      <Box className="section-container" id="contact" >
         <ProductEnquiryForm />
       </Box>
 
       {/* FAQ Section */}
-      <Box sx={{ mt: { xs: 10, md: 25 }, py: { xs: 6, md: 8 }, width: '100%' }}>
+      <Box className="section-container" sx={{  width: '100%' }}>
         <Box sx={{ mb: { xs: 5, md: 7 }, textAlign: 'center' }}>
           <Typography className="headings-h2" sx={{ color: '#fcfcfc' }}>
             {t('factories.faq.title')}
@@ -516,7 +515,7 @@ const FactoryPage = () => {
           </Typography>
         </Box>
 
-        <Box sx={{ width: { xs: '90%', sm: '80%', md: '60%', lg: '40%' }, mx: 'auto' }}>
+        <Box sx={{ width: { xs: '100%', sm: '80%', md: '60%', lg: '40%' }, mx: 'auto' }}>
           {faqData.map((faq, index) => (
             <Accordion
               key={index}

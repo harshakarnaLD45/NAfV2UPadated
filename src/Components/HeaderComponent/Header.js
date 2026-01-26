@@ -58,46 +58,45 @@ const Header = () => {
   const handleLanguageMenuClose = () => {
     setLanguageAnchorEl(null);
   };
- const handleLanguageHoverOpen = (event) => {
+  // Single timeout-based hover intent handler for the language dropdown
+  const handleLanguageHoverIntent = (isOver) => {
     if (languageTimeoutRef.current) {
       clearTimeout(languageTimeoutRef.current);
       languageTimeoutRef.current = null;
     }
-    setIsMouseInDropdown(false);
+    
+    if (isOver) {
+      // Mouse is over either button or menu - ensure menu stays open
+      setIsMouseInDropdown(true);
+      // Clear any pending close timeouts
+      if (closeTimeoutRef.current) {
+        clearTimeout(closeTimeoutRef.current);
+        closeTimeoutRef.current = null;
+      }
+    } else {
+      // Mouse has left both button and menu - schedule closure
+      languageTimeoutRef.current = setTimeout(() => {
+        setLanguageAnchorEl(null);
+        setIsMouseInDropdown(false);
+      }, 200); // 200ms grace period to allow cursor travel
+    }
+  };
+
+  const handleLanguageHoverOpen = (event) => {
+    handleLanguageHoverIntent(true);
     setLanguageAnchorEl(event.currentTarget);
   };
 
   const handleLanguageHoverClose = () => {
-    if (languageTimeoutRef.current) {
-      clearTimeout(languageTimeoutRef.current);
-    }
-    
-    // Set timeout to close if not moving to dropdown
-    languageTimeoutRef.current = setTimeout(() => {
-      if (!isMouseInDropdown) {
-        setLanguageAnchorEl(null);
-        setIsMouseInDropdown(false);
-      }
-    }, 150); // Brief delay to allow movement to dropdown
+    handleLanguageHoverIntent(false);
   };
 
   const handleDropdownMouseEnter = () => {
-    setIsMouseInDropdown(true);
-    if (languageTimeoutRef.current) {
-      clearTimeout(languageTimeoutRef.current);
-      languageTimeoutRef.current = null;
-    }
+    handleLanguageHoverIntent(true);
   };
 
   const handleDropdownMouseLeave = () => {
-    setIsMouseInDropdown(false);
-    if (languageTimeoutRef.current) {
-      clearTimeout(languageTimeoutRef.current);
-    }
-    
-    // Close immediately when leaving the dropdown menu
-    setLanguageAnchorEl(null);
-    setIsMouseInDropdown(false);
+    handleLanguageHoverIntent(false);
   };
 
 
@@ -307,7 +306,7 @@ const Header = () => {
                   color: '#7FEE64'
                 }
               }}
-              onClick={() => handleNavigation(`/${currentLang}`)}
+              // onClick={() => handleNavigation(`/${currentLang}`)}
             >
               {t("Header.menuHome")}
               <Box
@@ -354,7 +353,10 @@ const Header = () => {
                       color: '#7FEE64'
                     }
                   }}
-                  onClick={() => handleNavigation(`/${currentLang}`)}
+                  onClick={() => {
+                    handleNavigation(`/${currentLang}`);
+                    setOpenDropdown(null);
+                  }}
                 >
                   {t("Header.homeDropdown.home")}
                 </Box>
@@ -470,6 +472,7 @@ const Header = () => {
                       onClick={() => {
                         if (!isDisabled) {
                           handleNavigation(automatsNavigation[item]);
+                          setOpenDropdown(null);
                         }
                       }}
                     >
@@ -559,7 +562,10 @@ const Header = () => {
                         color: '#7FEE64'
                       }
                     }}
-                    onClick={() => handleNavigation(solutionsNavigation[item])}
+                    onClick={() => {
+                      handleNavigation(solutionsNavigation[item]);
+                      setOpenDropdown(null);
+                    }}
                   >
                     {item}
                   </Box>
@@ -655,7 +661,6 @@ const Header = () => {
                 backgroundColor: '#333'
               }
             }}
-            onClick={handleLanguageMenuOpen}
             onMouseEnter={handleLanguageHoverOpen}
             onMouseLeave={handleLanguageHoverClose}
           >
@@ -881,7 +886,10 @@ const Header = () => {
                       color: '#7FEE64'
                     }
                   }}
-                  onClick={() => handleNavigation(`/${currentLang}/contact`)}
+                  onClick={() => {
+                    handleNavigation(`/${currentLang}/contact`);
+                    setOpenDropdown(null);
+                  }}
                 >
                   {t("Header.contactDropdown.bookDemo")}
                 </Box>

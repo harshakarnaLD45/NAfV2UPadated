@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Matter from 'matter-js';
-import styles from './MachinesPage.css';
+import styles from './AutomatsPage.css';
 import { useTranslation } from 'react-i18next';
 
 function PhysicsButtons({ selectedMachine, setSelectedMachine }) {
@@ -92,7 +92,7 @@ function PhysicsButtons({ selectedMachine, setSelectedMachine }) {
             // { id: 4, label: t('machines.IceCreamMachine'), width: 120, height: 40 },
             // { id: 5, label: t('machines.CandyMachine'), width: 160, height: 40 },
             // { id: 6, label: t('machines.BeerMachine'), width: 150, height: 40 },
-            { id: 4, label: t('machines.SnackMachine'), width: 150, height: 40 },
+            { id: 4, label: t('machines.Snack'), width: 150, height: 40 },
             { id: 5, label: t('machines.ReturnMachine'), width: 130, height: 40 },
             { id: 6, label: t('machines.GourmetMachine') + " " + t('machines.without'), width: 180, height: 40 },
         ];

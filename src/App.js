@@ -8,6 +8,7 @@ import Footer from './Components/FooterComponent/Footer';
 import PreloadLinkHandler from './Preload/PreLoadLinkHandler';
 import Preloader from './Preload/PreLoader';
 import CustomCursor from './Components/NoiseEffect/CustomCursor';
+import ProtectedRoute from './Components/ProtectedRoute';
 
 
 // home page Who we serve paths
@@ -40,9 +41,10 @@ import PizzaVendingMachine from './Pages/ProductsPage/PizzaVendingMachine';
 
 
 
-
-
 import Support from './Pages/Membership/Support';
+
+
+
 
 const HomePage = React.lazy(() => import('./Pages/HomePage/HomePage'));
 const NAFCloud = React.lazy(() => import('./Pages/NafCloudPage/NafCloud'));
@@ -50,6 +52,12 @@ const AboutPage = React.lazy(() => import('./Pages/Company/AboutPage/AboutPage')
 const ContactPage = React.lazy(() => import('./Pages/ContactPage/ContactPage'));
 const Menu = React.lazy(() => import('./Pages/Company/Menu/Menu'));
 const AutomatsPage = React.lazy(() => import('./Pages/MachinesPage/AutomatsPage'));
+const PrivacyPolicyPage = React.lazy(() => import('./Pages/PrivacyPolicy/privacypolicy'));
+const ImprintsPage = React.lazy(() => import('./Pages/PrivacyPolicy/imprints'));
+const TermsOfUsePage = React.lazy(() => import('./Pages/PrivacyPolicy/terms&policy'));
+const Membership = React.lazy(() => import('./Pages/Membership/MembershipPage'));
+const Dashboard = React.lazy(() => import('./Pages/Membership/DashboardPage'));
+const PaymentPage = React.lazy(() => import('./Pages/Membership/PaymentPage'));
 
 
 // const preloadHeavyPages = () => {
@@ -103,14 +111,14 @@ const LanguageWrapper = React.memo(() => {
         <Route path="company/about" element={<AboutPage />} />
         <Route path="company/menu" element={<Menu />} />
         <Route path="contact" element={<ContactPage />} />
-        {/* <Route path="membership" element={<Membership />} /> */}
+        <Route path="membership" element={<Membership />} />
         <Route path="support" element={<Support/>} />
-        {/* <Route path="/login" element={<Membership />} />
+        <Route path="/login" element={<Membership />} />
         <Route path="/dashboard" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
         <Route path="/payment/:machineNumber/:amount" element={<PaymentPage />} />
         <Route path="privacy-policy" element={<PrivacyPolicyPage />} />
         <Route path="terms-of-use" element={<TermsOfUsePage />} />
-        <Route path="imprint" element={<ImprintsPage />} /> */}
+        <Route path="imprint" element={<ImprintsPage />} />
         <Route path="*" element={<HomePage />} />
       </Routes>
 

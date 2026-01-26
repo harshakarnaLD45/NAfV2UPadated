@@ -129,7 +129,7 @@ function NafAi() {
                   justifyContent: { sm: 'flex-start', md: 'flex-start' },
                 }}
               >
-                <AnimateButton onClick={handleScrollToContact} />
+                <AnimateButton onClick={handleScrollToContact}/>
               </Box>
             </Box>
           </Box>
@@ -141,7 +141,6 @@ function NafAi() {
           flexDirection: 'column',
           
            mt: { xs: 8,sm:12,  md: '100px' },
-          // p: { xs: 3, sm: 4, md: 4 },
         }} >
           <Typography sx={{ color: '#fcfcfc' }} className='headings-h3'>
             {t("nafAI.featureOverviewTitle")}
@@ -283,13 +282,12 @@ function NafAi() {
                     backgroundColor: '#161616',
                     border: '1px solid #393939',
                     borderRadius: '24px',
-                    // p: "32px",
                     display: 'flex',
                     flexDirection: 'column',
                     justifyContent: 'space-between',
                   }}
                 >
-                  <Box sx={{}}>
+                  <Box>
 
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
                       <circle cx="12" cy="12" r="12" fill="#FA7854" />
@@ -375,13 +373,13 @@ function NafAi() {
           </Box>
 
           {/*Form*/}
-
-          <Box id="contact" sx={{  mt: { xs: 8,sm:12,  md: '200px' }, }}>
+          <Box className="section-container" id="contact" sx={{  p :0}}>
             <SolutionProductForm />
           </Box>
 
           {/* FAQ Section */}
-          <Box sx={{  mt: { xs: 8,sm:12,  md: '200px' }, py: { xs: 6, md: 8 }, width: '100%' }} >
+          <Box className="section-container" sx={{ p: 0, width: '100%' }}>
+
             <Box sx={{ mb: { xs: 5, md: 7 }, textAlign: 'center' }}>
               <Typography className="headings-h2" sx={{ color: '#fcfcfc' }}>
                 {t('nafAI.title')}

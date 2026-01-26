@@ -1,6 +1,6 @@
 import { Box, useMediaQuery, useTheme } from "@mui/material";
 import React, { useEffect, useState, lazy, Suspense, useRef } from "react";
-import "./MachinesPage.css";
+import "./AutomatsPage.css";
 
 import { useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";

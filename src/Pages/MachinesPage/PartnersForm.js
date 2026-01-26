@@ -20,7 +20,7 @@ import CustomSelect from './MantaincePage/CustomSelect';
 import axios from 'axios';
 import { useTranslation } from 'react-i18next';
 import { useNavigate, useParams } from 'react-router-dom';
-import './MachinesPage.css';
+import './AutomatsPage.css';
 
 function PartnersForm() {
     const navigate = useNavigate();
