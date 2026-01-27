@@ -8,6 +8,7 @@ import GooglePlay from '../../../assets/Home/Google Play.svg'
 import AppStore from '../../../assets/Home/App Store.svg'
 import NafAppImg from '../../../assets/Home/NafApp-img.png'
 const NafApp = () => {
+  
   const { t } = useTranslation();
   const { lang } = useParams();
 

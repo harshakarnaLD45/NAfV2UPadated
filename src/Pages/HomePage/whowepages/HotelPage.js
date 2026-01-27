@@ -196,7 +196,7 @@ const HotelsPage = () => {
   return (
     <>
       {/* HERO SECTION */}
-      <Box className="section-container" sx={{ mt: { xs: 10, sm: 14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
+      <Box  sx={{ mt: { xs: 10, sm: 14, md: 16 }, width: '100%', boxSizing: 'border-box' }}>
 
         <Box className='solutions-hero-sec'
           sx={{
